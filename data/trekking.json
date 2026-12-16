@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:30:23Z",
+ "updated": "2026-12-16T23:47:53Z",
  "ui": {
   "es": {
    "menu": "Trekking",
@@ -184,6 +184,14 @@
    "sources": [
     "https://www.rutadelosparques.org/en/?p=67",
     "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/"
+   ],
+   "photos": [
+    [
+     "trek/t-cascadas-escondidas-1",
+     "Bas Wallet",
+     "CC BY 2.0",
+     "Waterfalls_in_Pumalin_Park.jpg"
+    ]
    ]
   },
   {
@@ -220,6 +228,20 @@
    "sources": [
     "https://www.interpatagonia.com/chaiten/volcan-chaiten-sendero-al-crater.html",
     "https://www.rutadelosparques.org/en/?p=67"
+   ],
+   "photos": [
+    [
+     "trek/t-volcan-chaiten-1",
+     "Martt91193",
+     "CC BY-SA 4.0",
+     "Volcán_Chaitén_.jpg"
+    ],
+    [
+     "trek/t-volcan-chaiten-2",
+     "Sam Beebe",
+     "CC BY-SA 2.0",
+     "Volcán_Chaitén-Sam_Beebe-Ecotrust.jpg"
+    ]
    ]
   },
   {

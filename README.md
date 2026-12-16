@@ -9,6 +9,7 @@ Datos públicos de **Recorre Carretera Austral**, la audioguía por GPS de la Ca
 | `data/howto.json` | «¿Cómo llego a la Carretera Austral?»: rutas desde Puerto Montt, tramos con horarios y reservas, consejos y videos de YouTube. |
 | `data/fishing.json` | Pesca: ríos y lagos con especies, temporada, acceso y reglas; especies, moscas y señuelos, reglas de Sernapesca y videos. Las fotos (`photos`) son archivos que ya trae la app en `img/`. |
 | `data/trekking.json` | Trekking: senderos con distancia, duración, dificultad, horarios y cuidados según CONAF; equipamiento, reglas y videos. Las fotos también vienen en la app. |
+| `data/hunting.json` | Caza: animales cazables, dañinos y protegidos, temporadas y cuotas de la Zona Austral, armas y métodos permitidos, permiso del SAG y áreas donde no se caza, según el Reglamento de la Ley de Caza. |
 | `tools/` | Actualizador de fiestas y revisor de fuentes y videos (Node, sin dependencias) y sus pruebas. |
 
 ## Cómo se mantienen al día

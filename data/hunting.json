@@ -1,0 +1,1318 @@
+{
+ "updated": "2026-12-16T23:47:53Z",
+ "ui": {
+  "es": {
+   "menu": "Caza",
+   "icon": "🦆",
+   "hello": "Caza en la Patagonia",
+   "t1": "Caza",
+   "t2": "legal y",
+   "t3": "responsable",
+   "spots": "Dónde tramitar y dónde no cazar",
+   "viewAll": "Ver en el mapa",
+   "map": "Mapa: SAG y áreas protegidas",
+   "species": "Animales",
+   "gear": "Armas permitidas y métodos",
+   "rules": "Permiso, temporada y reglas",
+   "licence": "Solicitar el permiso de caza (SAG)",
+   "videos": "Videos",
+   "office": "Oficina SAG",
+   "closed": "Área protegida",
+   "access": "Dirección",
+   "spotRules": "Reglas",
+   "origin": {
+    "season": "Con temporada",
+    "pest": "Dañina",
+    "protected": "Protegida"
+   },
+   "kind": {
+    "small": "Caza menor",
+    "big": "Caza mayor",
+    "gear": "Equipo",
+    "banned": "Prohibido"
+   },
+   "pending": "Estamos verificando especies, temporadas y reglas con el SAG. Aparecerán aquí en la próxima actualización.",
+   "note": "Según el Reglamento de la Ley de Caza (texto vigente en la BCN) y el SAG; confirma en el SAG antes de cazar."
+  },
+  "en": {
+   "menu": "Hunting",
+   "icon": "🦆",
+   "hello": "Hunting in Patagonia",
+   "t1": "Hunt",
+   "t2": "legally and",
+   "t3": "responsibly",
+   "spots": "Where to apply and where not to hunt",
+   "viewAll": "See on the map",
+   "map": "Map: SAG and protected areas",
+   "species": "Animals",
+   "gear": "Permitted weapons and methods",
+   "rules": "Licence, season and rules",
+   "licence": "Apply for a hunting licence (SAG)",
+   "videos": "Videos",
+   "office": "SAG office",
+   "closed": "Protected area",
+   "access": "Address",
+   "spotRules": "Rules",
+   "origin": {
+    "season": "Open season",
+    "pest": "Pest",
+    "protected": "Protected"
+   },
+   "kind": {
+    "small": "Small game",
+    "big": "Big game",
+    "gear": "Gear",
+    "banned": "Banned"
+   },
+   "pending": "We are checking species, seasons and rules with SAG. They will appear here in the next update.",
+   "note": "Based on the Hunting Law Regulation (current text at the BCN) and SAG; confirm with SAG before hunting."
+  },
+  "pt": {
+   "menu": "Caça",
+   "icon": "🦆",
+   "hello": "Caça na Patagônia",
+   "t1": "Caça",
+   "t2": "legal e",
+   "t3": "responsável",
+   "spots": "Onde tramitar e onde não caçar",
+   "viewAll": "Ver no mapa",
+   "map": "Mapa: SAG e áreas protegidas",
+   "species": "Animais",
+   "gear": "Armas permitidas e métodos",
+   "rules": "Permissão, temporada e regras",
+   "licence": "Solicitar a permissão de caça (SAG)",
+   "videos": "Vídeos",
+   "office": "Escritório SAG",
+   "closed": "Área protegida",
+   "access": "Endereço",
+   "spotRules": "Regras",
+   "origin": {
+    "season": "Com temporada",
+    "pest": "Nociva",
+    "protected": "Protegida"
+   },
+   "kind": {
+    "small": "Caça menor",
+    "big": "Caça maior",
+    "gear": "Equipamento",
+    "banned": "Proibido"
+   },
+   "pending": "Estamos verificando espécies, temporadas e regras com o SAG. Aparecerão aqui na próxima atualização.",
+   "note": "Segundo o Regulamento da Lei de Caça (texto vigente na BCN) e o SAG; confirme no SAG antes de caçar."
+  }
+ },
+ "spots": [
+  {
+   "id": "h-sag-aysen",
+   "name": "SAG Aysén (Dirección Regional)",
+   "town": "Coyhaique",
+   "type": "office",
+   "lat": -45.585,
+   "lng": -72.06,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Examen",
+     "Carné de caza"
+    ],
+    "en": [
+     "Exam",
+     "Hunting licence"
+    ],
+    "pt": [
+     "Exame",
+     "Carteira de caça"
+    ]
+   },
+   "desc": {
+    "es": "Oficina regional del Servicio Agrícola y Ganadero. Aquí se rinde el examen y se retira el carné de caza si vives en la zona; también hay oficinas sectoriales en Puerto Aysén y Chile Chico.",
+    "en": "Regional office of the Agriculture and Livestock Service (SAG). Residents take the exam and collect the hunting licence here; there are also sector offices in Puerto Aysén and Chile Chico.",
+    "pt": "Escritório regional do Serviço Agrícola e Pecuário (SAG). Aqui moradores fazem o exame e retiram a carteira de caça; também há escritórios setoriais em Puerto Aysén e Chile Chico."
+   },
+   "access": {
+    "es": "Avenida Ogana 1060, Coyhaique.",
+    "en": "Avenida Ogana 1060, Coyhaique.",
+    "pt": "Avenida Ogana 1060, Coyhaique."
+   },
+   "rules": {
+    "es": "El examen se rinde en la oficina del SAG que corresponde a tu domicilio. Pide hora antes.",
+    "en": "The exam is taken at the SAG office for your home address. Book a slot first.",
+    "pt": "O exame é feito no escritório do SAG correspondente ao seu domicílio. Agende antes."
+   },
+   "sources": [
+    "https://www.sag.gob.cl/tramites/solicitud-de-permiso-de-caza-menor-y-mayor"
+   ]
+  },
+  {
+   "id": "h-pumalin",
+   "name": "Parque Nacional Pumalín Douglas Tompkins",
+   "town": "Chaitén",
+   "type": "closed",
+   "lat": -42.75,
+   "lng": -72.55,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/"
+   ],
+   "photos": [
+    [
+     "trek/t-cascadas-escondidas-1",
+     "Bas Wallet",
+     "CC BY 2.0",
+     "Waterfalls_in_Pumalin_Park.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "h-queulat",
+   "name": "Parque Nacional Queulat",
+   "town": "Puyuhuapi",
+   "type": "closed",
+   "lat": -44.46,
+   "lng": -72.55,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-queulat/"
+   ],
+   "photos": [
+    [
+     "trek/t-ventisquero-colgante-1",
+     "Huincul",
+     "CC BY-SA 4.0",
+     "Ventisquero_colgante_Queulat._Parque_nacional_Queulat_(Chile).jpg"
+    ],
+    [
+     "trek/t-ventisquero-colgante-2",
+     "Lin linao",
+     "CC BY-SA 4.0",
+     "Ventisquero_Queulat_desde_la_laguna_Témpanos.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "h-simpson",
+   "name": "Reserva Nacional Río Simpson",
+   "town": "Coyhaique – Puerto Aysén",
+   "type": "closed",
+   "lat": -45.53,
+   "lng": -72.33,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/reserva-nacional-rio-simpson/"
+   ],
+   "photos": [
+    [
+     "fish/simpson-1",
+     "Hayleen E. Cid A",
+     "CC BY-SA 3.0",
+     "Río_Simpson.jpg"
+    ],
+    [
+     "fish/simpson-2",
+     "Lin linao",
+     "CC BY-SA 3.0",
+     "Río_Simpson_en_Coyhaique.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "h-coyhaique",
+   "name": "Reserva Nacional Coyhaique",
+   "town": "Coyhaique",
+   "type": "closed",
+   "lat": -45.53,
+   "lng": -72.03,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/reserva-nacional-coyhaique/"
+   ],
+   "photos": [
+    [
+     "trek/t-las-piedras-1",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Reserva_Nacional_Coyhaique_05.jpg"
+    ],
+    [
+     "trek/t-las-piedras-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Senderos_Reserva_Nacional_Coyhaique_09.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "h-castillo",
+   "name": "Parque Nacional Cerro Castillo",
+   "town": "Villa Cerro Castillo",
+   "type": "closed",
+   "lat": -46.05,
+   "lng": -72.1,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-cerro-castillo/"
+   ],
+   "photos": [
+    [
+     "trek/t-laguna-castillo-1",
+     "Fotogalilea",
+     "CC BY-SA 4.0",
+     "Laguna_Cerro_Castillo.jpg"
+    ],
+    [
+     "trek/t-laguna-castillo-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Laguna_del_Castillo_Parque_Nacional_Cerro_Castillo_11.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "h-patagonia",
+   "name": "Parque Nacional Patagonia",
+   "town": "Cochrane – Chile Chico",
+   "type": "closed",
+   "lat": -47.13,
+   "lng": -72.48,
+   "approx": true,
+   "tags": {
+    "es": [
+     "Prohibido cazar"
+    ],
+    "en": [
+     "No hunting"
+    ],
+    "pt": [
+     "Caça proibida"
+    ]
+   },
+   "rules": {
+    "es": "Prohibida la caza y la captura en parques nacionales, reservas nacionales y monumentos naturales (art. 10 del Reglamento de la Ley de Caza). Solo el SAG puede autorizar excepciones con fines científicos o de control, con permiso de CONAF.",
+    "en": "Hunting and trapping are banned in national parks, national reserves and natural monuments (art. 10 of the Hunting Law Regulation). Only SAG can authorise exceptions for research or control, with CONAF's permission.",
+    "pt": "A caça e a captura são proibidas em parques nacionais, reservas nacionais e monumentos naturais (art. 10 do Regulamento da Lei de Caça). Só o SAG pode autorizar exceções para pesquisa ou controle, com permissão da CONAF."
+   },
+   "desc": {
+    "es": "Área silvestre protegida administrada por CONAF: aquí no se puede cazar.",
+    "en": "Protected wild area managed by CONAF: hunting is not allowed here.",
+    "pt": "Área silvestre protegida administrada pela CONAF: aqui não se pode caçar."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-patagonia/"
+   ],
+   "photos": [
+    [
+     "trek/t-lagunas-altas-1",
+     "ZedPlusIxe",
+     "CC BY-SA 4.0",
+     "Guanacos_in_Chacabuco_valley_Chilean_Patagonia.jpg"
+    ],
+    [
+     "trek/t-lagunas-altas-2",
+     "Gonzalo Lastra",
+     "CC BY-SA 4.0",
+     "Valle_de_Chacabuco,_Parque_Patagonia.jpg"
+    ]
+   ]
+  }
+ ],
+ "species": [
+  {
+   "id": "caiquen",
+   "name": {
+    "es": "Caiquén",
+    "en": "Upland goose",
+    "pt": "Ganso-de-magalhães"
+   },
+   "sci": "Chloephaga picta",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 ago · 10 por jornada",
+    "en": "1 Apr–31 Aug · 10 per day",
+    "pt": "1 abr–31 ago · 10 por jornada"
+   },
+   "id_tips": {
+    "es": "Ganso grande. El macho es blanco con el dorso barrado; la hembra, café rojiza con barras negras.",
+    "en": "Large goose. The male is white with a barred back; the female is reddish brown with black bars.",
+    "pt": "Ganso grande. O macho é branco com o dorso barrado; a fêmea, marrom-avermelhada com barras pretas."
+   },
+   "where": {
+    "es": "Praderas, vegas y orillas de lagos.",
+    "en": "Meadows, wet grasslands and lake shores.",
+    "pt": "Pradarias, várzeas e margens de lagos."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/caiquen-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Upland_goose_(Chloephaga_picta_picta)_female_and_male_Leona_Amarga.jpg"
+   ]
+  },
+  {
+   "id": "jergon-grande",
+   "name": {
+    "es": "Pato jergón grande",
+    "en": "Yellow-billed pintail",
+    "pt": "Marreca-parda"
+   },
+   "sci": "Anas georgica",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 jul · 10 por jornada",
+    "en": "1 Apr–31 Jul · 10 per day",
+    "pt": "1 abr–31 jul · 10 por jornada"
+   },
+   "id_tips": {
+    "es": "Pato café moteado, con pico amarillo y cola puntiaguda.",
+    "en": "Mottled brown duck with a yellow bill and pointed tail.",
+    "pt": "Pato marrom mosqueado, com bico amarelo e cauda pontuda."
+   },
+   "where": {
+    "es": "Lagunas, ríos lentos y vegas.",
+    "en": "Lagoons, slow rivers and wet meadows.",
+    "pt": "Lagoas, rios lentos e várzeas."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/jergon-grande-1",
+    "Hugo Hulsberg",
+    "CC0",
+    "Anas_georgica_georgica_244573500.jpg"
+   ]
+  },
+  {
+   "id": "jergon-chico",
+   "name": {
+    "es": "Pato jergón chico",
+    "en": "Yellow-billed teal",
+    "pt": "Marreca-pardinha"
+   },
+   "sci": "Anas flavirostris",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 jul · 5 por jornada",
+    "en": "1 Apr–31 Jul · 5 per day",
+    "pt": "1 abr–31 jul · 5 por jornada"
+   },
+   "id_tips": {
+    "es": "Más pequeño, cabeza gris moteada y pico amarillo.",
+    "en": "Smaller, with a speckled grey head and yellow bill.",
+    "pt": "Menor, cabeça cinza mosqueada e bico amarelo."
+   },
+   "where": {
+    "es": "Lagunas y ríos.",
+    "en": "Lagoons and rivers.",
+    "pt": "Lagoas e rios."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/jergon-chico-1",
+    "Peterwchen",
+    "CC BY-SA 4.0",
+    "Anas_flavirostris-oxyptera.jpg"
+   ]
+  },
+  {
+   "id": "pato-real",
+   "name": {
+    "es": "Pato real",
+    "en": "Chiloé wigeon",
+    "pt": "Marreca-de-chiloé"
+   },
+   "sci": "Mareca sibilatrix",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 jul · 5 por jornada",
+    "en": "1 Apr–31 Jul · 5 per day",
+    "pt": "1 abr–31 jul · 5 por jornada"
+   },
+   "id_tips": {
+    "es": "Cara blanca, cabeza verde metálico y flancos canela.",
+    "en": "White face, metallic green head and cinnamon flanks.",
+    "pt": "Face branca, cabeça verde metálico e flancos canela."
+   },
+   "where": {
+    "es": "Lagos y lagunas con vegetación.",
+    "en": "Lakes and lagoons with vegetation.",
+    "pt": "Lagos e lagoas com vegetação."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ]
+  },
+  {
+   "id": "yeco",
+   "name": {
+    "es": "Yeco",
+    "en": "Neotropic cormorant",
+    "pt": "Biguá"
+   },
+   "sci": "Phalacrocorax brasilianus",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 ago · 10 por jornada",
+    "en": "1 Apr–31 Aug · 10 per day",
+    "pt": "1 abr–31 ago · 10 por jornada"
+   },
+   "id_tips": {
+    "es": "Ave negra de cuello largo que bucea para pescar.",
+    "en": "Black, long-necked bird that dives for fish.",
+    "pt": "Ave preta de pescoço longo que mergulha para pescar."
+   },
+   "where": {
+    "es": "Costa, fiordos, ríos y lagos.",
+    "en": "Coast, fjords, rivers and lakes.",
+    "pt": "Costa, fiordes, rios e lagos."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/yeco-1",
+    "Hans Hillewaert",
+    "CC BY-SA 3.0",
+    "Phalacrocorax_brasilianus_(Costa_Rica).jpg"
+   ]
+  },
+  {
+   "id": "codorniz",
+   "name": {
+    "es": "Codorniz",
+    "en": "California quail",
+    "pt": "Codorna-da-califórnia"
+   },
+   "sci": "Callipepla californica",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 ago · 10 por jornada",
+    "en": "1 Apr–31 Aug · 10 per day",
+    "pt": "1 abr–31 ago · 10 por jornada"
+   },
+   "id_tips": {
+    "es": "Introducida. Gris con penacho negro curvo en la cabeza.",
+    "en": "Introduced. Grey with a curved black crest on the head.",
+    "pt": "Introduzida. Cinza com topete preto curvo na cabeça."
+   },
+   "where": {
+    "es": "Matorrales y campos cerca de cultivos.",
+    "en": "Scrub and fields near crops.",
+    "pt": "Matagais e campos perto de plantações."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/codorniz-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "California_quail_(Callipepla_californica)_male_Tricao.jpg"
+   ]
+  },
+  {
+   "id": "zorzal",
+   "name": {
+    "es": "Zorzal",
+    "en": "Austral thrush",
+    "pt": "Sabiá-austral"
+   },
+   "sci": "Turdus falcklandii",
+   "origin": "season",
+   "size": {
+    "es": "1 abr–31 ago · 5 por jornada",
+    "en": "1 Apr–31 Aug · 5 per day",
+    "pt": "1 abr–31 ago · 5 por jornada"
+   },
+   "id_tips": {
+    "es": "Café con pico y patas amarillas.",
+    "en": "Brown with a yellow bill and legs.",
+    "pt": "Marrom com bico e patas amarelos."
+   },
+   "where": {
+    "es": "Bosques, jardines y huertos.",
+    "en": "Forests, gardens and orchards.",
+    "pt": "Florestas, jardins e pomares."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/zorzal-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Austral_thrush_(Turdus_falcklandii_magellanicus)_Leona_Amarga.jpg"
+   ]
+  },
+  {
+   "id": "liebre",
+   "name": {
+    "es": "Liebre",
+    "en": "European hare",
+    "pt": "Lebre-europeia"
+   },
+   "sci": "Lepus europaeus",
+   "origin": "pest",
+   "size": {
+    "es": "Todo el año, sin límite",
+    "en": "All year, no limit",
+    "pt": "O ano todo, sem limite"
+   },
+   "id_tips": {
+    "es": "Introducida y declarada dañina: se puede cazar todo el año.",
+    "en": "Introduced and declared a pest: it can be hunted all year.",
+    "pt": "Introduzida e declarada nociva: pode ser caçada o ano todo."
+   },
+   "where": {
+    "es": "Estepa y praderas.",
+    "en": "Steppe and meadows.",
+    "pt": "Estepe e pradarias."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/liebre-1",
+    "Hans Hillewaert",
+    "CC BY-SA 4.0",
+    "Lepus_europaeus_(Uitkerke).jpg"
+   ]
+  },
+  {
+   "id": "conejo",
+   "name": {
+    "es": "Conejo",
+    "en": "European rabbit",
+    "pt": "Coelho-europeu"
+   },
+   "sci": "Oryctolagus cuniculus",
+   "origin": "pest",
+   "size": {
+    "es": "Todo el año, sin límite",
+    "en": "All year, no limit",
+    "pt": "O ano todo, sem limite"
+   },
+   "id_tips": {
+    "es": "Introducido y dañino. Se permite usar huaches (lazos) para capturarlo.",
+    "en": "Introduced pest. Snares (huaches) are allowed to catch it.",
+    "pt": "Introduzido e nocivo. É permitido usar laços (huaches) para capturá-lo."
+   },
+   "where": {
+    "es": "Praderas y matorrales.",
+    "en": "Meadows and scrub.",
+    "pt": "Pradarias e matagais."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/conejo-1",
+    "Walter Baxter",
+    "CC BY-SA 2.0",
+    "A_wild_rabbit_(Oryctolagus_cuniculus)_-_geograph.org.uk_-_6631592.jpg"
+   ]
+  },
+  {
+   "id": "jabali",
+   "name": {
+    "es": "Jabalí",
+    "en": "Wild boar",
+    "pt": "Javali"
+   },
+   "sci": "Sus scrofa",
+   "origin": "pest",
+   "size": {
+    "es": "Todo el año, sin límite",
+    "en": "All year, no limit",
+    "pt": "O ano todo, sem limite"
+   },
+   "id_tips": {
+    "es": "Invasor y dañino: destruye praderas y bosques. Es caza mayor: exige carné de caza mayor y arma de más de 6 mm.",
+    "en": "Invasive pest that destroys meadows and forests. It is big game: you need a big-game licence and a firearm over 6 mm.",
+    "pt": "Invasor e nocivo: destrói pradarias e florestas. É caça maior: exige carteira de caça maior e arma acima de 6 mm."
+   },
+   "where": {
+    "es": "Bosques y matorrales.",
+    "en": "Forests and scrub.",
+    "pt": "Florestas e matagais."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/jabali-1",
+    "Michael Gäbler",
+    "CC BY 3.0",
+    "A_young_wild_boar_in_his_environment.jpg"
+   ]
+  },
+  {
+   "id": "ciervo-rojo",
+   "name": {
+    "es": "Ciervo rojo",
+    "en": "Red deer",
+    "pt": "Cervo-vermelho"
+   },
+   "sci": "Cervus elaphus",
+   "origin": "pest",
+   "size": {
+    "es": "Todo el año, sin límite",
+    "en": "All year, no limit",
+    "pt": "O ano todo, sem limite"
+   },
+   "id_tips": {
+    "es": "Los ciervos exóticos están declarados dañinos. Caza mayor. No confundir con el huemul, que está protegido.",
+    "en": "Exotic deer are declared pests. Big game. Don't confuse it with the protected huemul.",
+    "pt": "Os cervos exóticos são declarados nocivos. Caça maior. Não confundir com o huemul, que é protegido."
+   },
+   "where": {
+    "es": "Bosques y valles cordilleranos.",
+    "en": "Forests and mountain valleys.",
+    "pt": "Florestas e vales da cordilheira."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/ciervo-rojo-1",
+    "derivative work: Massimo Catarinella Red_deer_stag.jpg: Mehm",
+    "CC BY-SA 3.0",
+    "RedDeerStag.jpg"
+   ]
+  },
+  {
+   "id": "vison",
+   "name": {
+    "es": "Visón",
+    "en": "American mink",
+    "pt": "Vison-americano"
+   },
+   "sci": "Neovison vison",
+   "origin": "pest",
+   "size": {
+    "es": "Todo el año, sin límite",
+    "en": "All year, no limit",
+    "pt": "O ano todo, sem limite"
+   },
+   "id_tips": {
+    "es": "Invasor y dañino: depreda aves, peces y gallinas.",
+    "en": "Invasive pest that preys on birds, fish and poultry.",
+    "pt": "Invasor e nocivo: preda aves, peixes e galinhas."
+   },
+   "where": {
+    "es": "Orillas de ríos y lagos.",
+    "en": "River and lake banks.",
+    "pt": "Margens de rios e lagos."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/vison-1",
+    "Patrick Reijnders",
+    "CC BY-SA 3.0",
+    "American_Mink.jpg"
+   ]
+  },
+  {
+   "id": "huemul",
+   "name": {
+    "es": "Huemul",
+    "en": "Huemul (South Andean deer)",
+    "pt": "Huemul (cervo-andino)"
+   },
+   "sci": "Hippocamelus bisulcus",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "Ciervo nativo en peligro de extinción y emblema de Chile. Cazarlo es delito. Si lo ves, mantén distancia.",
+    "en": "Endangered native deer and national emblem of Chile. Hunting it is a crime. If you see one, keep your distance.",
+    "pt": "Cervo nativo ameaçado de extinção e emblema do Chile. Caçá-lo é crime. Se o vir, mantenha distância."
+   },
+   "where": {
+    "es": "Bosques y laderas cordilleranas.",
+    "en": "Forests and mountain slopes.",
+    "pt": "Florestas e encostas da cordilheira."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/huemul-1",
+    "Natalia Reyes Escobar",
+    "CC BY-SA 4.0",
+    "Huemul_Parque_Nacional_Patagonia.jpg"
+   ]
+  },
+  {
+   "id": "puma",
+   "name": {
+    "es": "Puma",
+    "en": "Puma",
+    "pt": "Puma"
+   },
+   "sci": "Puma concolor",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "Protegido. Si un puma ataca a tu ganado, avisa al SAG.",
+    "en": "Protected. If a puma attacks your livestock, report it to SAG.",
+    "pt": "Protegido. Se um puma atacar seu gado, avise o SAG."
+   },
+   "where": {
+    "es": "Estepa, bosques y montaña.",
+    "en": "Steppe, forests and mountains.",
+    "pt": "Estepe, florestas e montanha."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/puma-1",
+    "ArgentinaTurismo",
+    "CC BY 4.0",
+    "Puma_Parque_Patagonia_-_Franco_Bucci.jpg"
+   ]
+  },
+  {
+   "id": "pudu",
+   "name": {
+    "es": "Pudú",
+    "en": "Pudú",
+    "pt": "Pudu"
+   },
+   "sci": "Pudu puda",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "El ciervo más pequeño del mundo. Protegido.",
+    "en": "The world's smallest deer. Protected.",
+    "pt": "O menor cervo do mundo. Protegido."
+   },
+   "where": {
+    "es": "Bosque lluvioso del norte de Aysén.",
+    "en": "Rainforest in northern Aysén.",
+    "pt": "Floresta chuvosa do norte de Aysén."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/pudu-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Southern_pudu_(Pudu_puda)_male_Chiloe.jpg"
+   ]
+  },
+  {
+   "id": "culpeo",
+   "name": {
+    "es": "Zorro culpeo",
+    "en": "Culpeo fox",
+    "pt": "Raposa-culpeo"
+   },
+   "sci": "Lycalopex culpaeus",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "Protegido en Aysén.",
+    "en": "Protected in Aysén.",
+    "pt": "Protegida em Aysén."
+   },
+   "where": {
+    "es": "Estepa y bosques.",
+    "en": "Steppe and forests.",
+    "pt": "Estepe e florestas."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/culpeo-1",
+    "CARLOS TEIXIDOR CADENAS",
+    "CC BY-SA 4.0",
+    "Lycalopex_culpaeus_magellanicus,_o_zorro_culpeo_patagónico,_en_el_Parque_nacional_Torres_del_Paine,_Chile.jpg"
+   ]
+  },
+  {
+   "id": "guanaco",
+   "name": {
+    "es": "Guanaco",
+    "en": "Guanaco",
+    "pt": "Guanaco"
+   },
+   "sci": "Lama guanicoe",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "Camélido nativo protegido.",
+    "en": "Protected native camelid.",
+    "pt": "Camelídeo nativo protegido."
+   },
+   "where": {
+    "es": "Estepa (Chacabuco, Chile Chico).",
+    "en": "Steppe (Chacabuco, Chile Chico).",
+    "pt": "Estepe (Chacabuco, Chile Chico)."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/guanaco-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Guanaco_(Lama_guanicoe)_Leona_Amarga_3.jpg"
+   ]
+  },
+  {
+   "id": "condor",
+   "name": {
+    "es": "Cóndor andino",
+    "en": "Andean condor",
+    "pt": "Condor-andino"
+   },
+   "sci": "Vultur gryphus",
+   "origin": "protected",
+   "size": {
+    "es": "Prohibido cazar",
+    "en": "Hunting banned",
+    "pt": "Caça proibida"
+   },
+   "id_tips": {
+    "es": "Ave nacional, protegida.",
+    "en": "National bird, protected.",
+    "pt": "Ave nacional, protegida."
+   },
+   "where": {
+    "es": "Cordillera y estepa.",
+    "en": "Mountains and steppe.",
+    "pt": "Cordilheira e estepe."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/condor-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Andean_condor_(Vultur_gryphus)_male_Farellones.jpg"
+   ]
+  },
+  {
+   "id": "canquen",
+   "name": {
+    "es": "Canquén",
+    "en": "Ashy-headed goose",
+    "pt": "Ganso-de-cabeça-cinza"
+   },
+   "sci": "Chloephaga poliocephala",
+   "origin": "protected",
+   "size": {
+    "es": "Cuota 0 en Aysén",
+    "en": "Quota 0 in Aysén",
+    "pt": "Cota 0 em Aysén"
+   },
+   "id_tips": {
+    "es": "Cabeza gris y pecho castaño. Su cuota en Aysén es cero: no se puede cazar aquí.",
+    "en": "Grey head and chestnut breast. Its quota in Aysén is zero: it cannot be hunted here.",
+    "pt": "Cabeça cinza e peito castanho. Sua cota em Aysén é zero: não pode ser caçado aqui."
+   },
+   "where": {
+    "es": "Vegas y bosques abiertos.",
+    "en": "Wet meadows and open forest.",
+    "pt": "Várzeas e florestas abertas."
+   },
+   "sources": [
+    "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/canquen-1",
+    "Alex Proimos from Sydney, Australia",
+    "CC BY 2.0",
+    "Chloephaga_poliocephala_-Patagonia-8.jpg"
+   ]
+  }
+ ],
+ "gear": [
+  {
+   "name": {
+    "es": "Escopetas calibre 10 o menor",
+    "en": "Shotguns, 10 gauge or smaller",
+    "pt": "Espingardas calibre 10 ou menor"
+   },
+   "kind": "small",
+   "when": {
+    "es": "De acción manual o de repetición de no más de cinco tiros (art. 23).",
+    "en": "Manual action or repeaters holding no more than five shots (art. 23).",
+    "pt": "De ação manual ou de repetição de no máximo cinco tiros (art. 23)."
+   }
+  },
+  {
+   "name": {
+    "es": "Rifles calibre .22",
+    "en": ".22 rifles",
+    "pt": "Rifles calibre .22"
+   },
+   "kind": "small",
+   "when": {
+    "es": "De acción manual o de repetición (art. 23).",
+    "en": "Manual action or repeating (art. 23).",
+    "pt": "De ação manual ou de repetição (art. 23)."
+   }
+  },
+  {
+   "name": {
+    "es": "Rifles de aire comprimido, ballestas y arcos",
+    "en": "Air rifles, crossbows and bows",
+    "pt": "Rifles de ar comprimido, bestas e arcos"
+   },
+   "kind": "small",
+   "when": {
+    "es": "También autorizados para caza menor (art. 23).",
+    "en": "Also allowed for small game (art. 23).",
+    "pt": "Também autorizados para caça menor (art. 23)."
+   }
+  },
+  {
+   "name": {
+    "es": "Armas de fuego de más de 6 mm",
+    "en": "Firearms over 6 mm",
+    "pt": "Armas de fogo acima de 6 mm"
+   },
+   "kind": "big",
+   "when": {
+    "es": "Para caza mayor (jabalí, ciervo rojo): tiro a tiro o de repetición, nunca de uso bélico (art. 24 y Ley 17.798).",
+    "en": "For big game (wild boar, red deer): single-shot or repeating, never military weapons (art. 24 and Law 17.798).",
+    "pt": "Para caça maior (javali, cervo-vermelho): tiro a tiro ou de repetição, nunca de uso bélico (art. 24 e Lei 17.798)."
+   }
+  },
+  {
+   "name": {
+    "es": "Arma inscrita a tu nombre",
+    "en": "Firearm registered in your name",
+    "pt": "Arma registrada em seu nome"
+   },
+   "kind": "gear",
+   "when": {
+    "es": "Toda arma de fuego se inscribe en la autoridad fiscalizadora (Carabineros) según la Ley 17.798. El carné de caza no reemplaza esa inscripción.",
+    "en": "Every firearm must be registered with the local authority (Carabineros) under Law 17.798. The hunting licence does not replace that registration.",
+    "pt": "Toda arma de fogo deve ser registrada na autoridade fiscalizadora (Carabineros) pela Lei 17.798. A carteira de caça não substitui esse registro."
+   }
+  },
+  {
+   "name": {
+    "es": "Ropa de color visible",
+    "en": "High-visibility clothing",
+    "pt": "Roupa de cor visível"
+   },
+   "kind": "gear",
+   "when": {
+    "es": "Recomendado: chaleco o gorro naranja para que otros cazadores te vean.",
+    "en": "Recommended: an orange vest or hat so other hunters can see you.",
+    "pt": "Recomendado: colete ou gorro laranja para que outros caçadores o vejam."
+   }
+  },
+  {
+   "name": {
+    "es": "Trampas, lazos, redes y cepos",
+    "en": "Traps, snares, nets and leg-hold traps",
+    "pt": "Armadilhas, laços, redes e armadilhas de mola"
+   },
+   "kind": "banned",
+   "when": {
+    "es": "Prohibidos. Excepciones: huaches para conejo, liebre y castor, y trampas autorizadas por el SAG para animales dañinos.",
+    "en": "Banned. Exceptions: snares for rabbit, hare and beaver, and SAG-approved traps for pest species.",
+    "pt": "Proibidos. Exceções: laços para coelho, lebre e castor, e armadilhas autorizadas pelo SAG para espécies nocivas."
+   }
+  },
+  {
+   "name": {
+    "es": "Venenos y fuego",
+    "en": "Poison and fire",
+    "pt": "Venenos e fogo"
+   },
+   "kind": "banned",
+   "when": {
+    "es": "Prohibido usar veneno fuera del radio urbano y usar fuego para cazar o sacar animales de su guarida, incluso dañinos.",
+    "en": "Poison is banned outside urban areas, and fire may never be used to hunt or flush animals from their dens, even pests.",
+    "pt": "É proibido usar veneno fora da área urbana e usar fogo para caçar ou tirar animais da toca, mesmo os nocivos."
+   }
+  },
+  {
+   "name": {
+    "es": "Focos, vehículos, señuelos y cebaderos",
+    "en": "Spotlights, vehicles, decoys and bait",
+    "pt": "Holofotes, veículos, chamarizes e cevas"
+   },
+   "kind": "banned",
+   "when": {
+    "es": "Prohibidos, salvo focos para dañinos de hábitos nocturnos, señuelos para patos y cebaderos para dañinos.",
+    "en": "Banned, except spotlights for nocturnal pests, decoys for ducks and bait for pests.",
+    "pt": "Proibidos, exceto holofotes para nocivos noturnos, chamarizes para patos e cevas para nocivos."
+   }
+  }
+ ],
+ "rules": {
+  "licence": {
+   "es": "Permiso (carné de caza), paso a paso:\n1) Solicítalo en línea en el sitio del SAG y paga la tarifa.\n2) Rinde el examen presencial en la oficina del SAG de tu domicilio: aprobar el 70 % para caza menor y el 85 % para caza mayor. Si repruebas, puedes repetirlo dos veces en el año.\n3) Retira el carné en la misma oficina. Vale hasta el 31 de diciembre del año siguiente.\nRequisitos: ser mayor de 18 años y tener cédula de identidad o pasaporte.\nTuristas extranjeros con permiso de caza vigente en su país: el SAG puede validarlo solo para cazar dentro de cotos de caza.",
+   "en": "Licence (hunting card), step by step:\n1) Apply online on the SAG website and pay the fee.\n2) Take the in-person exam at the SAG office for your home address: pass 70% for small game and 85% for big game. If you fail, you can retake it twice in the year.\n3) Collect the card at the same office. It is valid until 31 December of the following year.\nRequirements: over 18, with an ID card or passport.\nForeign visitors with a valid hunting licence from home: SAG can validate it for hunting inside game reserves (cotos) only.",
+   "pt": "Permissão (carteira de caça), passo a passo:\n1) Solicite online no site do SAG e pague a taxa.\n2) Faça o exame presencial no escritório do SAG do seu domicílio: acertar 70 % para caça menor e 85 % para caça maior. Se reprovar, pode repetir duas vezes no ano.\n3) Retire a carteira no mesmo escritório. Vale até 31 de dezembro do ano seguinte.\nRequisitos: ter mais de 18 anos e documento de identidade ou passaporte.\nTuristas estrangeiros com licença de caça válida no seu país: o SAG pode validá-la só para caçar dentro de cotos de caça."
+  },
+  "season": {
+   "es": "Zona Austral (Aysén y Magallanes), cuota máxima por jornada y cazador:\n• 1 abr–31 ago: caiquén 10, yeco 10, codorniz 10, zorzal 5.\n• 1 abr–31 jul: pato jergón grande 10, pato real 5, pato jergón chico 5, traro 3, jilguero 2.\n• 1 mar–31 ago: faisán, sin límite.\n• Canquén y pato juarjual: cuota 0 en Aysén.\nDañinas, todo el año y sin límite: liebre, conejo, jabalí, ciervos exóticos, visón, castor y rata almizclera.",
+   "en": "Southern Zone (Aysén and Magallanes), maximum bag per day per hunter:\n• 1 Apr–31 Aug: upland goose 10, cormorant 10, quail 10, thrush 5.\n• 1 Apr–31 Jul: yellow-billed pintail 10, Chiloé wigeon 5, yellow-billed teal 5, crested caracara 3, siskin 2.\n• 1 Mar–31 Aug: pheasant, no limit.\n• Ashy-headed goose and crested duck: quota 0 in Aysén.\nPests, all year with no limit: hare, rabbit, wild boar, exotic deer, mink, beaver and muskrat.",
+   "pt": "Zona Austral (Aysén e Magallanes), cota máxima por jornada e caçador:\n• 1 abr–31 ago: ganso-de-magalhães 10, biguá 10, codorna 10, sabiá 5.\n• 1 abr–31 jul: marreca-parda 10, marreca-de-chiloé 5, marreca-pardinha 5, carcará 3, pintassilgo 2.\n• 1 mar–31 ago: faisão, sem limite.\n• Ganso-de-cabeça-cinza e pato-de-crista: cota 0 em Aysén.\nNocivas, o ano todo e sem limite: lebre, coelho, javali, cervos exóticos, vison, castor e rato-almiscarado."
+  },
+  "where": {
+   "es": "Solo en tierra propia o ajena con permiso expreso del dueño.\nProhibido en parques y reservas nacionales, monumentos naturales, santuarios, zonas urbanas, aeropuertos, en y desde caminos públicos.\nDistancias mínimas: caza menor a 400 m de cualquier vivienda o poblado; caza mayor a 1.000 m de poblados, viviendas, caminos públicos, vías navegables e instalaciones con personas.",
+   "en": "Only on your own land or someone else's with the owner's express permission.\nBanned in national parks and reserves, natural monuments, sanctuaries, urban areas, airports, and on or from public roads.\nMinimum distances: small game 400 m from any house or village; big game 1,000 m from villages, houses, public roads, navigable waters and places with people.",
+   "pt": "Só em terra própria ou alheia com permissão expressa do dono.\nProibido em parques e reservas nacionais, monumentos naturais, santuários, zonas urbanas, aeroportos, nas e a partir das estradas públicas.\nDistâncias mínimas: caça menor a 400 m de qualquer casa ou povoado; caça maior a 1.000 m de povoados, casas, estradas públicas, vias navegáveis e instalações com pessoas."
+  },
+  "other": {
+   "es": "Prohibido cazar de noche (salvo animales dañinos), en dormideros, aguadas y sitios de nidificación o crianza, perseguir animales en vehículo y usar hondas o boleadoras (salvo dañinos).",
+   "en": "Hunting at night (except pests), at roosts, watering holes and nesting or breeding sites, chasing animals with vehicles, and using slings or bolas (except for pests) are all banned.",
+   "pt": "É proibido caçar à noite (salvo nocivos), em dormitórios, bebedouros e locais de ninho ou criação, perseguir animais com veículos e usar fundas ou boleadeiras (salvo nocivos)."
+  },
+  "protected": {
+   "es": "Todas las especies nativas protegidas del artículo 4 del reglamento no se pueden cazar ni capturar, entre ellas el huemul, el puma, el pudú, el guanaco, el zorro culpeo y el cóndor.",
+   "en": "None of the protected native species in article 4 of the regulation may be hunted or trapped, including the huemul, puma, pudú, guanaco, culpeo fox and condor.",
+   "pt": "Nenhuma das espécies nativas protegidas do artigo 4 do regulamento pode ser caçada ou capturada, entre elas o huemul, o puma, o pudu, o guanaco, a raposa-culpeo e o condor."
+  },
+  "fines": {
+   "es": "Ley de Caza 19.473:\n• Cazar fuera de temporada: multa de 1 a 25 UTM, retención de las armas por 6 meses y suspensión del permiso.\n• Cazar especies prohibidas: prisión, multa de 3 a 50 UTM y comiso de armas.",
+   "en": "Hunting Law 19.473:\n• Hunting out of season: fine of 1 to 25 UTM, firearms withheld for 6 months and licence suspended.\n• Hunting banned species: prison, a fine of 3 to 50 UTM and confiscation of weapons.",
+   "pt": "Lei de Caça 19.473:\n• Caçar fora de temporada: multa de 1 a 25 UTM, retenção das armas por 6 meses e suspensão da permissão.\n• Caçar espécies proibidas: prisão, multa de 3 a 50 UTM e confisco das armas."
+  },
+  "licence_url": "https://www.sag.gob.cl/tramites/solicitud-de-permiso-de-caza-menor-y-mayor",
+  "sources": [
+   "https://www.bcn.cl/leychile/navegar?idNorma=128106",
+   "https://www.bcn.cl/leychile/navegar?idNorma=30840",
+   "https://www.chileatiende.gob.cl/fichas/2554-permiso-para-la-caza-mayor-y-menor-de-especies-de-fauna-silvestre-autorizadas"
+  ]
+ },
+ "videos": [
+  {
+   "id": "KgDGP0ZwaLw",
+   "title": "Conferencia Ley de Caza - REDAVES y SAG - 1 de junio 2023",
+   "channel": "REDAVES CHILE",
+   "spot": null,
+   "about": {
+    "es": "Charla del SAG sobre la Ley de Caza y sus cambios.",
+    "en": "SAG talk on the Hunting Law and its changes.",
+    "pt": "Palestra do SAG sobre a Lei de Caça e suas mudanças."
+   }
+  },
+  {
+   "id": "Mvv5C4bAlzk",
+   "title": "¿Cómo obtener el permiso de caza menor y mayor en Chile? Prueba de caza SAG",
+   "channel": "Preguntale a Sheylan",
+   "spot": null,
+   "about": {
+    "es": "Explica el trámite y el examen del SAG.",
+    "en": "Explains the SAG application and exam.",
+    "pt": "Explica o trâmite e o exame do SAG."
+   }
+  },
+  {
+   "id": "TdXPEE_NPHg",
+   "title": "El visón: una amenaza",
+   "channel": "sagminagri",
+   "spot": null,
+   "about": {
+    "es": "Video del SAG sobre el visón, especie invasora y dañina.",
+    "en": "SAG video on mink, an invasive pest species.",
+    "pt": "Vídeo do SAG sobre o vison, espécie invasora e nociva."
+   }
+  },
+  {
+   "id": "yz2ehQ2iJ9c",
+   "title": "SAG alerta por visón",
+   "channel": "sagminagri",
+   "spot": null,
+   "about": {
+    "es": "El SAG explica el daño que causa el visón.",
+    "en": "SAG explains the damage mink cause.",
+    "pt": "O SAG explica os danos causados pelo vison."
+   }
+  },
+  {
+   "id": "rPQF17ei0eI",
+   "title": "El jabalí en la Patagonia: una problemática creciente",
+   "channel": "Sur Salvaje",
+   "spot": null,
+   "about": {
+    "es": "Cómo el jabalí invade la Patagonia.",
+    "en": "How wild boar are invading Patagonia.",
+    "pt": "Como o javali invade a Patagônia."
+   }
+  },
+  {
+   "id": "37cZxkbqsPU",
+   "title": "Huemules de Aysén. Recomendaciones para su cuidado.",
+   "channel": "Huemules Aysén",
+   "spot": null,
+   "about": {
+    "es": "Cómo cuidar al huemul, especie protegida.",
+    "en": "How to protect the huemul, a protected species.",
+    "pt": "Como cuidar do huemul, espécie protegida."
+   }
+  },
+  {
+   "id": "Uf2Rm3cU_xM",
+   "title": "El huemul está en peligro de extinción",
+   "channel": "DW Español",
+   "spot": null,
+   "about": {
+    "es": "Reportaje sobre la conservación del huemul en Chile y Argentina.",
+    "en": "Report on huemul conservation in Chile and Argentina.",
+    "pt": "Reportagem sobre a conservação do huemul no Chile e na Argentina."
+   }
+  },
+  {
+   "id": "fXM4f3MLNaU",
+   "title": "Documental «Aysén Territorio de Conservación»",
+   "channel": "Ministerio del Medio Ambiente",
+   "spot": null,
+   "about": {
+    "es": "Documental oficial sobre la fauna y las áreas protegidas de Aysén.",
+    "en": "Official documentary on Aysén's wildlife and protected areas.",
+    "pt": "Documentário oficial sobre a fauna e as áreas protegidas de Aysén."
+   }
+  }
+ ]
+}

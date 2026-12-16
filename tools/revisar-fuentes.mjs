@@ -1,6 +1,6 @@
 // Revisa las fuentes de los datos que la app descarga al abrirse (data/*.json): que cada enlace siga respondiendo y
 // que cada video de YouTube siga disponible. Los videos borrados o que ya no se pueden incrustar se quitan de
-// data/howto.json, data/fishing.json y data/trekking.json (así la app no muestra un reproductor roto); los enlaces caídos solo se informan, para revisarlos a
+// data/howto.json, data/fishing.json, data/trekking.json y data/hunting.json (así la app no muestra un reproductor roto); los enlaces caídos solo se informan, para revisarlos a
 // mano. Lo corre la GitHub Action «Actualizar datos». Sin inteligencia artificial ni tokens.
 // Uso local: node tools/revisar-fuentes.mjs
 import { appendFileSync, readFileSync, writeFileSync } from "node:fs";
@@ -11,7 +11,7 @@ const DATA = join(dirname(fileURLToPath(import.meta.url)), "..", "data");
 const read = f => JSON.parse(readFileSync(join(DATA, f), "utf8"));
 const UA = { "User-Agent": "Mozilla/5.0 (compatible; recorre-carretera-austral/1.0; revisión de fuentes)" };
 
-// { url: ["dónde se usa", …] } para fiestas, servicios, rutas, pesca y trekking
+// { url: ["dónde se usa", …] } para fiestas, servicios, rutas, pesca, trekking y caza
 export function collectSources(events, services, howto, ...guides) {
   const out = {};
   const add = (url, where) => url && (out[url] ||= []).push(where);
@@ -34,8 +34,8 @@ async function status(url) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const howto = read("howto.json"), fishing = read("fishing.json"), trekking = read("trekking.json");
-  const sources = collectSources(read("events.json"), read("services.json"), howto, fishing, trekking);
+  const howto = read("howto.json"), fishing = read("fishing.json"), trekking = read("trekking.json"), hunting = read("hunting.json");
+  const sources = collectSources(read("events.json"), read("services.json"), howto, fishing, trekking, hunting);
   const broken = [];
   const urls = Object.keys(sources);
   for (let i = 0; i < urls.length; i += 4) { // de a 4, para no cargar los sitios
@@ -45,7 +45,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }));
   }
   const gone = [];
-  for (const [file, data] of [["howto.json", howto], ["fishing.json", fishing], ["trekking.json", trekking]]) {
+  for (const [file, data] of [["howto.json", howto], ["fishing.json", fishing], ["trekking.json", trekking], ["hunting.json", hunting]]) {
     const before = gone.length;
     for (const v of data.videos) { // oEmbed: 401 = ya no se puede incrustar, 404 = privado o borrado
       const s = await status(`https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=${v.id}&format=json`);
@@ -59,7 +59,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   const text = `### Fuentes\n${urls.length} enlaces revisados, ${broken.length} con problemas (revisar a mano; algunos sitios bloquean a GitHub).\n\n`
     + broken.map(b => `- ${b}`).join("\n")
-    + `\n\n### Videos\n${howto.videos.length + fishing.videos.length + trekking.videos.length + gone.length} revisados, ${gone.length} quitados por no estar disponibles.\n`
+    + `\n\n### Videos\n${howto.videos.length + fishing.videos.length + trekking.videos.length + hunting.videos.length + gone.length} revisados, ${gone.length} quitados por no estar disponibles.\n`
     + gone.map(v => `- ${v.id}: ${v.title}`).join("\n") + "\n";
   console.log(text);
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, text);
