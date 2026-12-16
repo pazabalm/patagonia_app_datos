@@ -1,0 +1,457 @@
+{
+ "updated": "2026-12-16T18:00:00Z",
+ "events": [
+  {
+   "place": "Puerto Ibáñez",
+   "at": "ibanez",
+   "name": "Festival Internacional de Jineteadas y Folclore",
+   "month": 1,
+   "day": 15,
+   "match": "jineteadas y folclor",
+   "when": {
+    "es": "Mediados de enero, tres días (2027: 15–17 ene)",
+    "en": "Mid-January, three days (2027: 15–17 Jan)",
+    "pt": "Meados de janeiro, três dias (2027: 15–17 jan)"
+   },
+   "desc": {
+    "es": "Tres días de jineteadas con tropillas de Chile y Argentina, payadores, artistas folclóricos y feria artesanal junto al lago.",
+    "en": "Three days of bronc riding with horse troops from Chile and Argentina, payadores, folk artists and a craft fair by the lake.",
+    "pt": "Três dias de gineteadas com tropilhas do Chile e da Argentina, payadores, artistas folclóricos e feira de artesanato junto ao lago."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2025/12/29/puerto-ibanez-festival-internacional-de-jineteadas-y-folclor-se-realizara-desde-el-16-de-enero/",
+    "https://aysenpatagonia.cl/eventos"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Villa Cerro Castillo",
+   "at": "castillo",
+   "name": "Encuentro Costumbrista de Villa Cerro Castillo",
+   "month": 1,
+   "day": 23,
+   "match": "rescatando tradiciones|costumbrista",
+   "when": {
+    "es": "Fines de enero (2027: 23–24 ene)",
+    "en": "Late January (2027: 23–24 Jan)",
+    "pt": "Fim de janeiro (2027: 23–24 jan)"
+   },
+   "desc": {
+    "es": "Fiesta costumbrista que cumplió 20 años en 2026, una de las más conocidas de Aysén, al pie del cerro Castillo.",
+    "en": "A costumbrista festival that turned 20 in 2026, one of the best known in Aysén, below Cerro Castillo.",
+    "pt": "Festa costumbrista que completou 20 anos em 2026, uma das mais conhecidas de Aysén, ao pé do Cerro Castillo."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2025/12/29/puerto-ibanez-festival-internacional-de-jineteadas-y-folclor-se-realizara-desde-el-16-de-enero/",
+    "https://www.diarioregionalaysen.cl/noticia/actualidad/2026/03/municipio-cierra-temporada-estival-2026-con-foco-en-la-identidad-y-el-desarrollo-territorial-en-rio-ibanez"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Chaitén",
+   "at": "chaiten",
+   "name": "Fiesta del Bandeo",
+   "month": 1,
+   "day": 24,
+   "when": {
+    "es": "Fines de enero (2026: 24–25 ene)",
+    "en": "Late January (2026: 24–25 Jan)",
+    "pt": "Fim de janeiro (2026: 24–25 jan)"
+   },
+   "desc": {
+    "es": "Fiesta campesina en Chaitén Viejo con domaduras y música en vivo, parte del verano costumbrista.",
+    "en": "Country festival at Chaitén Viejo with horse-breaking displays and live music, part of the costumbrista summer.",
+    "pt": "Festa camponesa em Chaitén Viejo com domas e música ao vivo, parte do verão costumbrista."
+   },
+   "sources": [
+    "https://loslagos.travel/panoramas/verano-chaiten-2026-calendario-actividades/"
+   ]
+  },
+  {
+   "place": "Palena",
+   "at": "palena",
+   "name": "Rodeo Oficial de Palena",
+   "month": 1,
+   "day": 24,
+   "when": {
+    "es": "Fines de enero (2026: 24–25 ene)",
+    "en": "Late January (2026: 24–25 Jan)",
+    "pt": "Fim de janeiro (2026: 24–25 jan)"
+   },
+   "desc": {
+    "es": "Fin de semana de tradición huasa en la medialuna, con clubes de rodeo y público de todo el valle del Palena.",
+    "en": "A weekend of huaso tradition at the medialuna arena, with rodeo clubs and crowds from across the Palena valley.",
+    "pt": "Fim de semana de tradição huasa na medialuna, com clubes de rodeio e público de todo o vale do Palena."
+   },
+   "sources": [
+    "https://municipalidadpalena.cl/enero-2026-alto-palena-vive-un-verano-autentico-en-comunidad/"
+   ]
+  },
+  {
+   "place": "Puerto Río Tranquilo",
+   "at": "tranquilo",
+   "name": "Festival Costumbrista de Jineteadas Chewel-Che",
+   "month": 1,
+   "day": 29,
+   "match": "chewel",
+   "when": {
+    "es": "Fines de enero o febrero (2027: 29–31 ene)",
+    "en": "Late January or February (2027: 29–31 Jan)",
+    "pt": "Fim de janeiro ou fevereiro (2027: 29–31 jan)"
+   },
+   "desc": {
+    "es": "Jineteadas, música, payas, bailes y comida patagona en el Fundo El Salto, camino a Exploradores.",
+    "en": "Bronc riding, music, improvised payas, dances and Patagonian food at Fundo El Salto on the Exploradores road.",
+    "pt": "Gineteadas, música, payas, danças e comida patagônica no Fundo El Salto, na estrada para Exploradores."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/agenda/festival-costumbrista-de-jineteadas-chewel-che.html",
+    "https://aysenpatagonia.cl/eventos"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Puerto Cisnes",
+   "at": "cisnes",
+   "name": "Fiesta del Pescao Frito y Gran Minga Cisnense",
+   "month": 1,
+   "day": 29,
+   "match": "pescad|pescao",
+   "when": {
+    "es": "Último fin de semana de enero (2027: 29–30 ene)",
+    "en": "Last weekend of January (2027: 29–30 Jan)",
+    "pt": "Último fim de semana de janeiro (2027: 29–30 jan)"
+   },
+   "desc": {
+    "es": "Feria de pescado frito y minga solidaria: una casa donada se arrastra por mar y tierra hasta la familia que la recibe, con música.",
+    "en": "Fried-fish fair and solidarity minga: a donated house is towed by sea and land to the family receiving it, with music.",
+    "pt": "Feira de peixe frito e minga solidária: uma casa doada é rebocada por mar e terra até a família que a recebe, com música."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2026/01/28/puerto-cisnes-este-viernes-comienza-tradicional-fiesta-del-pescao-frito/",
+    "https://aysenpatagonia.cl/eventos"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Caleta Tortel",
+   "at": "tortel",
+   "name": "Fiesta del Madereo",
+   "month": 1,
+   "day": 30,
+   "match": "madere",
+   "when": {
+    "es": "Fines de enero o inicios de febrero (2026: 30–31 ene)",
+    "en": "Late January or early February (2026: 30–31 Jan)",
+    "pt": "Fim de janeiro ou início de fevereiro (2026: 30–31 jan)"
+   },
+   "desc": {
+    "es": "Homenaje a los madereros del ciprés: balsa de postes por el río Baker, oficios, artesanía y música. Entrada libre.",
+    "en": "Tribute to the cypress loggers: a raft of posts down the Baker River, trades, crafts and music. Free entry.",
+    "pt": "Homenagem aos madeireiros do cipreste: balsa de postes pelo rio Baker, ofícios, artesanato e música. Entrada gratuita."
+   },
+   "sources": [
+    "https://www.diarioregionalaysen.cl/noticia/panoramas-y-cultura/2026/01/tortel-invita-a-vivir-la-xi-version-de-la-fiesta-del-madereo"
+   ]
+  },
+  {
+   "place": "Cochrane",
+   "at": "cochrane",
+   "name": "Encuentro Costumbrista de Cochrane",
+   "month": 2,
+   "day": 5,
+   "match": "encuentro costumbrista",
+   "when": {
+    "es": "Primera quincena de febrero (2027: 5–7 feb)",
+    "en": "First half of February (2027: 5–7 Feb)",
+    "pt": "Primeira quinzena de fevereiro (2027: 5–7 fev)"
+   },
+   "desc": {
+    "es": "Fiesta campera en el Parque Costumbrista: jineteadas, asados, artesanía, música y comida local como la torta frita gigante.",
+    "en": "Country festival at the Parque Costumbrista: bronc riding, asados, crafts, music and local food such as a giant torta frita.",
+    "pt": "Festa campeira no Parque Costumbrista: gineteadas, assados, artesanato, música e comida local, como uma torta frita gigante."
+   },
+   "sources": [
+    "https://aysenpatagonia.cl/eventos",
+    "https://www.radiosantamaria.cl/2024/01/12/cochrane-presenta-parrilla-de-actividades-para-temporada-estival-2024/"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Hornopirén",
+   "at": "hornopiren",
+   "name": "Semana Cordillerana",
+   "month": 2,
+   "day": 10,
+   "when": {
+    "es": "Segunda semana de febrero",
+    "en": "Second week of February",
+    "pt": "Segunda semana de fevereiro"
+   },
+   "desc": {
+    "es": "Semana del pueblo con concurso de tallado en madera, feria costumbrista, festival de la voz y coronación de reina.",
+    "en": "Town week with a wood-carving contest, costumbrista fair, song festival and a queen's coronation.",
+    "pt": "Semana da vila com concurso de entalhe em madeira, feira costumbrista, festival da voz e coroação da rainha."
+   },
+   "sources": [
+    "https://www.soychile.cl/puerto-montt/sociedad/2026/02/11/939734/semana-cordillerana-hualaihue-exito.html"
+   ]
+  },
+  {
+   "place": "Coyhaique",
+   "at": "coyhaique",
+   "name": "Expo Patagonia",
+   "month": 2,
+   "day": 10,
+   "match": "expo patagonia",
+   "when": {
+    "es": "Mediados de febrero (2027: 10–14 feb)",
+    "en": "Mid-February (2027: 10–14 Feb)",
+    "pt": "Meados de fevereiro (2027: 10–14 fev)"
+   },
+   "desc": {
+    "es": "Gran feria regional en el Parque Urbano con cientos de emprendedores, gastronomía, artesanía y festival de música.",
+    "en": "Major regional fair at the Parque Urbano with hundreds of local producers, food, crafts and a music festival.",
+    "pt": "Grande feira regional no Parque Urbano com centenas de empreendedores, gastronomia, artesanato e festival de música."
+   },
+   "sources": [
+    "https://www.cnnchile.com/cultura/expo-patagonia-2026-en-coyhaique-festival-supera-expectativas-y-cierra-con-127-mil-asistentes_20260216/",
+    "https://aysenpatagonia.cl/eventos"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Puerto Guadal",
+   "at": "guadal",
+   "name": "Fiesta Costumbrista y Festival de Puerto Guadal",
+   "month": 2,
+   "day": 12,
+   "match": "costumbrista|festival de puerto guadal",
+   "when": {
+    "es": "Cerca del segundo fin de semana de febrero (2027: 12–13 feb)",
+    "en": "Around the second weekend of February (2027: 12–13 Feb)",
+    "pt": "Por volta do segundo fim de semana de fevereiro (2027: 12–13 fev)"
+   },
+   "desc": {
+    "es": "Semana aniversario de la «perla del lago» con fiesta costumbrista, feria y festival de música.",
+    "en": "Anniversary week of the 'pearl of the lake' with a costumbrista fair, market stalls and a music festival.",
+    "pt": "Semana de aniversário da 'pérola do lago' com festa costumbrista, feira e festival de música."
+   },
+   "sources": [
+    "https://eldivisadero.cl/_noticia/Este-fin-de-semana-se-vive-el-Festival-de-Puerto-Guadal-2026-con-destacada-parrilla-de-artistas/ODE4NjQ=",
+    "https://aysenpatagonia.cl/eventos"
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "place": "Villa Amengual",
+   "at": "amengual",
+   "name": "Fiesta Costumbrista y Jineteadas de Villa Amengual",
+   "month": 2,
+   "day": 13,
+   "match": "costumbrista|jineteadas|amengualina",
+   "when": {
+    "es": "Mediados de febrero (2027: 12–14 feb)",
+    "en": "Mid-February (2027: 12–14 Feb)",
+    "pt": "Meados de fevereiro (2027: 12–14 fev)"
+   },
+   "desc": {
+    "es": "Coronación de reina, show musical, jineteadas y rodeo de series libres en la cancha del pueblo.",
+    "en": "Queen's coronation, music show, bronc riding and an open-series rodeo at the village ground.",
+    "pt": "Coroação da rainha, show musical, gineteadas e rodeio de séries livres na cancha do povoado."
+   },
+   "sources": [
+    "https://www.diarioregionalaysen.cl/noticia/actualidad/2026/02/no-te-pierdas-las-fiestas-costumbristas-en-villa-amengual-y-la-tapera",
+    "https://aysenpatagonia.cl/eventos"
+   ]
+  },
+  {
+   "place": "Futaleufú",
+   "at": "futaleufu",
+   "name": "Semana de Futaleufú (aniversario)",
+   "month": 2,
+   "day": 14,
+   "when": {
+    "es": "Febrero, segunda o tercera semana (2026: cierre 14 feb)",
+    "en": "February, second or third week (2026: closing 14 Feb)",
+    "pt": "Fevereiro, segunda ou terceira semana (2026: encerramento 14 fev)"
+   },
+   "desc": {
+    "es": "Semana aniversario familiar abierta a turistas, con actividades comunitarias y fiesta de cierre.",
+    "en": "A family anniversary week open to visitors, with community events and a closing party.",
+    "pt": "Semana de aniversário familiar aberta a turistas, com atividades comunitárias e festa de encerramento."
+   },
+   "sources": [
+    "https://www.futaleufu.cl/2026/01/16/tu-organizacion-puede-ser-la-anfitriona-postula-para-organizar-la-fiesta-de-cierre-de-la-semana-de-futaleufu-2026/"
+   ]
+  },
+  {
+   "place": "Bahía Murta",
+   "at": "murta",
+   "name": "Fiesta del Arreo",
+   "month": 2,
+   "day": 15,
+   "match": "arreo",
+   "when": {
+    "es": "Febrero o marzo, varía (2027: desde el 13 mar)",
+    "en": "February or March, varies (2027: from 13 Mar)",
+    "pt": "Fevereiro ou março, varia (2027: a partir de 13 mar)"
+   },
+   "desc": {
+    "es": "Recrea la vida de los colonos con arreo de animales, faenas camperas, productos locales y artesanía.",
+    "en": "Recreates settler life with livestock drives, ranch work, local produce and crafts.",
+    "pt": "Recria a vida dos colonos com condução de gado, lides campeiras, produtos locais e artesanato."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/bahia-murta/",
+    "https://aysenpatagonia.cl/eventos"
+   ]
+  },
+  {
+   "place": "La Junta",
+   "at": "junta",
+   "name": "Semana Juntina (aniversario)",
+   "month": 2,
+   "day": 20,
+   "match": "juntina|aniversario de la junta",
+   "when": {
+    "es": "Segunda mitad de febrero (2026: cierre 20–21 feb)",
+    "en": "Second half of February (2026: closing 20–21 Feb)",
+    "pt": "Segunda metade de fevereiro (2026: encerramento 20–21 fev)"
+   },
+   "desc": {
+    "es": "Semana aniversario del pueblo con actividades comunitarias y fiesta de cierre con conciertos gratuitos.",
+    "en": "The town's anniversary week with community activities and a closing party with free concerts.",
+    "pt": "Semana de aniversário do povoado com atividades comunitárias e festa de encerramento com shows gratuitos."
+   },
+   "sources": [
+    "https://eldivisadero.cl/_noticia/La-Junta-se-viste-de-fiesta-para-el-cierre-de-su-63-aniversario-con-Los-Charros-de-Luchito-y-Rafael-y-La-Mary/ODE5NTc="
+   ]
+  },
+  {
+   "place": "Villa O'Higgins",
+   "at": "ohiggins",
+   "name": "Encuentro Costumbrista «Tropeando pa' no olvidar»",
+   "month": 2,
+   "day": 20,
+   "match": "tropeando",
+   "when": {
+    "es": "Febrero, fin de semana variable (2026: 20–21 feb)",
+    "en": "February, weekend varies (2026: 20–21 Feb)",
+    "pt": "Fevereiro, fim de semana variável (2026: 20–21 fev)"
+   },
+   "desc": {
+    "es": "Desfile de pioneros, jineteadas, asados, carreras a la chilena, esquila y bailes campesinos al final de la Carretera Austral.",
+    "en": "Pioneers' parade, bronc riding, asados, Chilean horse races, sheep shearing and country dances at the end of the Carretera Austral.",
+    "pt": "Desfile de pioneiros, gineteadas, assados, corridas chilenas, tosquia e bailes campeiros no fim da Carretera Austral."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2026/02/20/villa-ohiggins-el-ultimo-rincon-de-la-carretera-austral-se-prepara-para-el-encuentro-costumbrista-tropeando-pa-no-olvidar/"
+   ]
+  },
+  {
+   "place": "Palena",
+   "at": "palena",
+   "name": "Semana de Palena y Carnaval de Carros Alegóricos",
+   "month": 2,
+   "day": 27,
+   "when": {
+    "es": "Fines de febrero (2026: carnaval 27 feb)",
+    "en": "Late February (2026: carnival 27 Feb)",
+    "pt": "Fim de fevereiro (2026: carnaval 27 fev)"
+   },
+   "desc": {
+    "es": "Semana aniversario con elección de rey y reina, competencias y carnaval nocturno de carros y comparsas en la plaza.",
+    "en": "Anniversary week with a king and queen contest, competitions and a night carnival of floats and troupes in the plaza.",
+    "pt": "Semana de aniversário com eleição de rei e rainha, competições e carnaval noturno de carros e grupos na praça."
+   },
+   "sources": [
+    "https://municipalidadpalena.cl/bases-carnaval-de-carros-alegoricos-y-comparsas-2026/"
+   ]
+  },
+  {
+   "place": "Villa Mañihuales",
+   "at": "manihuales",
+   "name": "Fiesta del Maqui «Entre Maqui y Tradiciones»",
+   "month": 2,
+   "day": 28,
+   "match": "maqui",
+   "when": {
+    "es": "Fines de febrero o inicios de marzo (2026: 28 feb–1 mar)",
+    "en": "Late February or early March (2026: 28 Feb–1 Mar)",
+    "pt": "Fim de fevereiro ou início de março (2026: 28 fev–1 mar)"
+   },
+   "desc": {
+    "es": "Asados al palo en el Club de Rodeo, feria de artesanos y productores en torno al maqui y música campera.",
+    "en": "Spit-roasted asados at the rodeo club, a crafts and producers' fair built around the maqui berry, and country music.",
+    "pt": "Assados no espeto no clube de rodeio, feira de artesãos e produtores em torno do maqui e música campeira."
+   },
+   "sources": [
+    "https://eldivisadero.cl/_noticia/II-Fiesta-del-Maqui-Ma%C3%B1ihuales-llen%C3%B3-el-recinto-en-torno-al-maqui-y-sus-costumbres/ODIwNDg="
+   ]
+  },
+  {
+   "place": "Cochrane",
+   "at": "cochrane",
+   "name": "Aniversario de Cochrane y Festival de Jineteadas «Coraje y Amistad»",
+   "month": 3,
+   "day": 13,
+   "match": "aniversario|coraje",
+   "when": {
+    "es": "Mediados de marzo (2027: desde el 12 mar)",
+    "en": "Mid-March (2027: from 12 Mar)",
+    "pt": "Meados de março (2027: a partir de 12 mar)"
+   },
+   "desc": {
+    "es": "Aniversario de la ciudad con desfile, jineteadas nocturnas, tropillas de toda la región, música y tradiciones.",
+    "en": "Town anniversary with a parade, night-time bronc riding, horse troops from across the region, music and traditions.",
+    "pt": "Aniversário da cidade com desfile, gineteadas noturnas, tropilhas de toda a região, música e tradições."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2026/03/13/cochrane-celebraran-72-aniversario-con-jineteadas-nocturnas-musica-y-tradiciones/"
+   ]
+  },
+  {
+   "place": "Puyuhuapi",
+   "at": "puyuhuapi",
+   "name": "Fiesta Costumbrista «Entre Curanto y Kuchen»",
+   "month": 4,
+   "day": 3,
+   "match": "curanto",
+   "when": {
+    "es": "Marzo o abril, cerca de Semana Santa (2026: 3–4 abr)",
+    "en": "March or April, around Easter (2026: 3–4 Apr)",
+    "pt": "Março ou abril, perto da Páscoa (2026: 3–4 abr)"
+   },
+   "desc": {
+    "es": "Une las raíces chilotas y alemanas del pueblo: curanto, kuchen, artesanía, folclore y música en vivo.",
+    "en": "Brings together the village's Chilote and German roots: curanto, kuchen, crafts, folk and live music.",
+    "pt": "Une as raízes chilotas e alemãs do povoado: curanto, kuchen, artesanato, folclore e música ao vivo."
+   },
+   "sources": [
+    "https://www.diarioregionalaysen.cl/noticia/panoramas-y-cultura/2026/03/puyuhuapi-se-prepara-para-saborear-la-tradicion-con-la-fiesta-entre-curanto-y-kuchen"
+   ]
+  },
+  {
+   "place": "Coyhaique",
+   "at": "coyhaique",
+   "name": "Entre Mate y Cueca (Fiestas Patrias)",
+   "month": 9,
+   "day": 18,
+   "match": "mate y cueca",
+   "when": {
+    "es": "17 al 20 de septiembre",
+    "en": "17–20 September",
+    "pt": "17 a 20 de setembro"
+   },
+   "desc": {
+    "es": "Fonda patagona del Parque Urbano: carpas en vez de ramadas, cueca, chamamé, asados, artesanía local y concurso de empanadas.",
+    "en": "Patagonian-style national-day fair at the Parque Urbano: tents, cueca, chamamé, asados, local crafts and an empanada contest.",
+    "pt": "Festa pátria patagônica no Parque Urbano: tendas, cueca, chamamé, assados, artesanato local e concurso de empanadas."
+   },
+   "sources": [
+    "https://www.radiosantamaria.cl/2026/09/17/coyhaique-aysen-y-cochrane-alistan-fondas-y-actividades-para-fiestas-patrias/"
+   ]
+  }
+ ]
+}

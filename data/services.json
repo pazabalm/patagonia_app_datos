@@ -1,0 +1,1259 @@
+{
+ "updated": "2026-12-16T18:00:00Z",
+ "items": {
+  "hospital": [
+   {
+    "name": "Hospital de Chaitén Dr. Pedro Jiménez Romero",
+    "town": "Chaitén",
+    "lat": -42.9187,
+    "lng": -72.7102,
+    "approx": false,
+    "type": "Hospital",
+    "phone": null,
+    "sources": [
+     "https://www.isl.gob.cl/centros_medicos/hospital-de-chaiten/"
+    ]
+   },
+   {
+    "name": "Hospital de Futaleufú",
+    "town": "Futaleufú",
+    "lat": -43.1833,
+    "lng": -71.8691,
+    "approx": false,
+    "type": "Hospital · urgencia",
+    "phone": "+56 65 232 6801",
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/hospital-de-futaleufu/"
+    ]
+   },
+   {
+    "name": "Hospital de Palena",
+    "town": "Palena",
+    "lat": -43.6175,
+    "lng": -71.8082,
+    "approx": false,
+    "type": "Hospital",
+    "phone": "+56 65 274 1337",
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/hospital-de-palena/"
+    ]
+   },
+   {
+    "name": "Hospital Dr. Jorge Ibar Bruce",
+    "town": "Puerto Cisnes",
+    "lat": -44.7263,
+    "lng": -72.6807,
+    "approx": false,
+    "type": "Hospital",
+    "phone": null,
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/hospital-jorge-ibar-bruce-de-puerto-cisnes",
+     "https://www.serviciosaludaysen.cl/index.php/pto-cisnes/"
+    ]
+   },
+   {
+    "name": "Hospital de Puerto Aysén",
+    "town": "Puerto Aysén",
+    "lat": -45.4089,
+    "lng": -72.6841,
+    "approx": false,
+    "type": "Hospital · urgencia 24 h",
+    "phone": null,
+    "sources": [
+     "https://www.isl.gob.cl/centros_medicos/hospital-de-puerto-aysen/",
+     "https://www.serviciosaludaysen.cl/index.php/pto-aysen/"
+    ]
+   },
+   {
+    "name": "Hospital Regional Coyhaique",
+    "town": "Coyhaique",
+    "lat": -45.568,
+    "lng": -72.074,
+    "approx": false,
+    "type": "Hospital regional · alta complejidad",
+    "phone": "+56 67 226 2001",
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/hospital-regional-de-coyhaique/",
+     "https://www.serviciosaludaysen.cl/index.php/hospital-coyhaique/"
+    ]
+   },
+   {
+    "name": "Hospital Dr. Leopoldo Ortega Rodríguez",
+    "town": "Chile Chico",
+    "lat": -46.5415,
+    "lng": -71.7246,
+    "approx": false,
+    "type": "Hospital",
+    "phone": "+56 67 226 1300",
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/hospital-dr-leopoldo-ortega-rodriguez/",
+     "https://www.serviciosaludaysen.cl/index.php/chile-chico/"
+    ]
+   },
+   {
+    "name": "Hospital Lord Cochrane",
+    "town": "Cochrane",
+    "lat": -47.2554,
+    "lng": -72.5703,
+    "approx": false,
+    "type": "Hospital · urgencia 24 h",
+    "phone": "+56 67 226 1330",
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/hospital-cochrane/",
+     "https://www.superdesalud.gob.cl/registro/hospital-de-cochrane/"
+    ]
+   }
+  ],
+  "health": [
+   {
+    "name": "CESFAM Hornopirén",
+    "town": "Hornopirén",
+    "lat": -41.9626,
+    "lng": -72.469,
+    "approx": false,
+    "type": "CESFAM",
+    "phone": null,
+    "sources": [
+     "https://www.minsal.cl/comuna-de-hualaihue-contara-con-un-nuevo-recinto-de-salud/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Villa Santa Lucía",
+    "town": "Villa Santa Lucía",
+    "lat": -43.4156,
+    "lng": -72.3672,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.minsal.cl/salud-mantiene-desplegados-recursos-en-villa-santa-lucia/"
+    ]
+   },
+   {
+    "name": "CESFAM La Junta",
+    "town": "La Junta",
+    "lat": -43.9713,
+    "lng": -72.4062,
+    "approx": false,
+    "type": "CESFAM",
+    "phone": null,
+    "sources": [
+     "https://www.superdesalud.gob.cl/registro/centro-de-salud-familiar-la-junta/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Puyuhuapi",
+    "town": "Puyuhuapi",
+    "lat": -44.3235,
+    "lng": -72.5571,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-puyuhuapi/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Villa Amengual",
+    "town": "Villa Amengual",
+    "lat": -44.7481,
+    "lng": -72.2104,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-villa-amengual/"
+    ]
+   },
+   {
+    "name": "CECOSF Villa Mañihuales",
+    "town": "Villa Mañihuales",
+    "lat": -45.172,
+    "lng": -72.1459,
+    "approx": false,
+    "type": "CECOSF",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/pto-aysen/"
+    ]
+   },
+   {
+    "name": "CESFAM Puerto Aysén",
+    "town": "Puerto Aysén",
+    "lat": -45.4055,
+    "lng": -72.7023,
+    "approx": false,
+    "type": "CESFAM",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/pto-aysen/"
+    ]
+   },
+   {
+    "name": "CECOSF Ribera Sur",
+    "town": "Puerto Aysén",
+    "lat": -45.4112,
+    "lng": -72.6929,
+    "approx": false,
+    "type": "CECOSF",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/pto-aysen/"
+    ]
+   },
+   {
+    "name": "CECOSF Puerto Chacabuco",
+    "town": "Puerto Chacabuco",
+    "lat": -45.4617,
+    "lng": -72.8165,
+    "approx": false,
+    "type": "CECOSF",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/pto-aysen/"
+    ]
+   },
+   {
+    "name": "CESFAM Víctor Domingo Silva",
+    "town": "Coyhaique",
+    "lat": -45.5828,
+    "lng": -72.0604,
+    "approx": false,
+    "type": "CESFAM",
+    "phone": "+56 67 226 1230",
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/cesfam-victor-domingo-silva/"
+    ]
+   },
+   {
+    "name": "CESFAM Dr. Alejandro Gutiérrez (con SAPU)",
+    "town": "Coyhaique",
+    "lat": -45.5798,
+    "lng": -72.0464,
+    "approx": false,
+    "type": "CESFAM · urgencia SAPU",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/coyhaique/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Balmaceda",
+    "town": "Balmaceda",
+    "lat": -45.909,
+    "lng": -71.698,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-balmaceda/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Cerro Castillo",
+    "town": "Villa Cerro Castillo",
+    "lat": -46.1209,
+    "lng": -72.1607,
+    "approx": true,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-cerro-castillorio-ibanez/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Puerto Ibáñez",
+    "town": "Puerto Ibáñez",
+    "lat": -46.292,
+    "lng": -71.9338,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-puerto-ibanez/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Bahía Murta",
+    "town": "Puerto Murta",
+    "lat": -46.4584,
+    "lng": -72.6745,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-bahia-murta/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Río Tranquilo",
+    "town": "Puerto Río Tranquilo",
+    "lat": -46.6236,
+    "lng": -72.6772,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-rio-tranquilo/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Puerto Guadal",
+    "town": "Puerto Guadal",
+    "lat": -46.8444,
+    "lng": -72.7022,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": "+56 9 7398 3605",
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-puerto-guadal/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Puerto Bertrand",
+    "town": "Puerto Bertrand",
+    "lat": -47.0169,
+    "lng": -72.8292,
+    "approx": false,
+    "type": "Posta de Salud Rural · lun a vie",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-puerto-bertrand/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Caleta Tortel",
+    "town": "Caleta Tortel",
+    "lat": -47.7959,
+    "lng": -73.5323,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": "+56 9 9824 1609",
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-caleta-tortel/"
+    ]
+   },
+   {
+    "name": "Posta de Salud Rural Villa O'Higgins",
+    "town": "Villa O'Higgins",
+    "lat": -48.4697,
+    "lng": -72.5607,
+    "approx": false,
+    "type": "Posta de Salud Rural",
+    "phone": null,
+    "sources": [
+     "https://www.serviciosaludaysen.cl/index.php/psr-villa-ohiggins/"
+    ]
+   }
+  ],
+  "pharmacy": [
+   {
+    "name": "Farmacia Austral",
+    "town": "Hornopirén",
+    "lat": -41.9656,
+    "lng": -72.4705,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": null,
+    "sources": [
+     "https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php",
+     "https://www.rutadelosparques.org/hornopiren/"
+    ]
+   },
+   {
+    "name": "Farmacia Municipal Chaitén",
+    "town": "Chaitén",
+    "lat": -42.9139,
+    "lng": -72.7107,
+    "approx": false,
+    "type": "Farmacia comunal · lun a vie",
+    "phone": null,
+    "sources": [
+     "https://www.interpatagonia.com/chaiten/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Farmacia Futaleufú",
+    "town": "Futaleufú",
+    "lat": -43.1865,
+    "lng": -71.8679,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 9 3892 4699",
+    "sources": [
+     "https://www.interpatagonia.com/chaiten/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Almacén Farmacéutico Pa tus Males",
+    "town": "La Junta",
+    "lat": -43.972,
+    "lng": -72.405,
+    "approx": true,
+    "type": "Almacén farmacéutico",
+    "phone": null,
+    "sources": [
+     "https://www.interpatagonia.com/lajunta/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Farmapatagonia",
+    "town": "Villa Mañihuales",
+    "lat": -45.1728,
+    "lng": -72.1471,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/1444479084"
+    ]
+   },
+   {
+    "name": "Farmacias del Dr. Simi",
+    "town": "Puerto Aysén",
+    "lat": -45.4053,
+    "lng": -72.6978,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 2 2871 7007",
+    "sources": [
+     "https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php",
+     "https://www.interpatagonia.com/puertoaisen/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Cruz Verde",
+    "town": "Puerto Aysén",
+    "lat": -45.4052,
+    "lng": -72.6972,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 67 233 2543",
+    "sources": [
+     "https://www.interpatagonia.com/puertoaisen/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Farmacias Ahumada",
+    "town": "Puerto Aysén",
+    "lat": -45.4034,
+    "lng": -72.6925,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 600 222 4000",
+    "sources": [
+     "https://www.interpatagonia.com/puertoaisen/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Cruz Verde",
+    "town": "Coyhaique",
+    "lat": -45.5729,
+    "lng": -72.071,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 67 225 8386",
+    "sources": [
+     "https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php",
+     "https://www.interpatagonia.com/coihaique/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Farmacias Ahumada",
+    "town": "Coyhaique",
+    "lat": -45.5725,
+    "lng": -72.0706,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 600 222 4000",
+    "sources": [
+     "https://www.interpatagonia.com/coihaique/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Salcobrand",
+    "town": "Coyhaique",
+    "lat": -45.5722,
+    "lng": -72.0705,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 600 360 6000",
+    "sources": [
+     "https://www.interpatagonia.com/coihaique/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Farmacias del Dr. Simi",
+    "town": "Coyhaique",
+    "lat": -45.5724,
+    "lng": -72.0695,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 2 2871 7007",
+    "sources": [
+     "https://www.interpatagonia.com/coihaique/serviciosvarios.html"
+    ]
+   },
+   {
+    "name": "Cruz Verde",
+    "town": "Chile Chico",
+    "lat": -46.5399,
+    "lng": -71.7237,
+    "approx": false,
+    "type": "Farmacia",
+    "phone": "+56 9 7668 4836",
+    "sources": [
+     "https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php"
+    ]
+   },
+   {
+    "name": "Farmacia Cruz Verde",
+    "town": "Cochrane",
+    "lat": -47.2535,
+    "lng": -72.574,
+    "approx": false,
+    "type": "Farmacia · la última hacia el sur",
+    "phone": null,
+    "sources": [
+     "https://midas.minsal.cl/farmacia_v2/WS/getLocalesTurnos.php"
+    ]
+   },
+   {
+    "name": "Botica Tortel",
+    "town": "Caleta Tortel",
+    "lat": -47.8034,
+    "lng": -73.5375,
+    "approx": false,
+    "type": "Almacén farmacéutico municipal",
+    "phone": null,
+    "sources": [
+     "https://www.minsal.cl/inauguran-primer-almacen-farmaceutico-municipal-del-pais/"
+    ]
+   }
+  ],
+  "police": [
+   {
+    "name": "Tenencia Hornopirén",
+    "town": "Hornopirén",
+    "lat": -41.9669,
+    "lng": -72.4718,
+    "approx": false,
+    "type": "Tenencia",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/472808904"
+    ]
+   },
+   {
+    "name": "4ª Comisaría Chaitén",
+    "town": "Chaitén",
+    "lat": -42.9161,
+    "lng": -72.7095,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/3183752461"
+    ]
+   },
+   {
+    "name": "3ª Comisaría Futaleufú",
+    "town": "Futaleufú",
+    "lat": -43.1866,
+    "lng": -71.8673,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/504812902"
+    ]
+   },
+   {
+    "name": "5ª Comisaría Palena",
+    "town": "Palena",
+    "lat": -43.6183,
+    "lng": -71.8036,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/3579894293"
+    ]
+   },
+   {
+    "name": "Tenencia La Junta",
+    "town": "La Junta",
+    "lat": -43.9724,
+    "lng": -72.402,
+    "approx": false,
+    "type": "Tenencia",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/1717137942"
+    ]
+   },
+   {
+    "name": "Retén Puyuhuapi",
+    "town": "Puyuhuapi",
+    "lat": -44.3249,
+    "lng": -72.558,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/5972687254"
+    ]
+   },
+   {
+    "name": "Subcomisaría Puerto Cisnes",
+    "town": "Puerto Cisnes",
+    "lat": -44.7273,
+    "lng": -72.683,
+    "approx": false,
+    "type": "Subcomisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/1459807920"
+    ]
+   },
+   {
+    "name": "Retén Villa Mañihuales",
+    "town": "Villa Mañihuales",
+    "lat": -45.1775,
+    "lng": -72.1499,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/359220380"
+    ]
+   },
+   {
+    "name": "1ª Comisaría Puerto Aysén",
+    "town": "Puerto Aysén",
+    "lat": -45.4109,
+    "lng": -72.7019,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/2309011944"
+    ]
+   },
+   {
+    "name": "Retén Puerto Chacabuco",
+    "town": "Puerto Chacabuco",
+    "lat": -45.4617,
+    "lng": -72.819,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/388441993"
+    ]
+   },
+   {
+    "name": "1ª Comisaría Coyhaique",
+    "town": "Coyhaique",
+    "lat": -45.5697,
+    "lng": -72.0639,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/1209484422"
+    ]
+   },
+   {
+    "name": "Tenencia Balmaceda",
+    "town": "Balmaceda",
+    "lat": -45.9109,
+    "lng": -71.692,
+    "approx": false,
+    "type": "Tenencia",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/1429940535"
+    ]
+   },
+   {
+    "name": "Tenencia Puerto Ingeniero Ibáñez",
+    "town": "Puerto Ibáñez",
+    "lat": -46.2942,
+    "lng": -71.933,
+    "approx": false,
+    "type": "Tenencia",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/546925172"
+    ]
+   },
+   {
+    "name": "3ª Comisaría Chile Chico",
+    "town": "Chile Chico",
+    "lat": -46.54,
+    "lng": -71.7243,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/1092465610"
+    ]
+   },
+   {
+    "name": "Retén Puerto Río Tranquilo",
+    "town": "Puerto Río Tranquilo",
+    "lat": -46.6268,
+    "lng": -72.6756,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/318947868"
+    ]
+   },
+   {
+    "name": "Retén Puerto Guadal",
+    "town": "Puerto Guadal",
+    "lat": -46.8446,
+    "lng": -72.7014,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/3578104915"
+    ]
+   },
+   {
+    "name": "4ª Comisaría Cochrane",
+    "town": "Cochrane",
+    "lat": -47.2533,
+    "lng": -72.572,
+    "approx": false,
+    "type": "Comisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/318932188"
+    ]
+   },
+   {
+    "name": "Retén Caleta Tortel",
+    "town": "Caleta Tortel",
+    "lat": -47.8019,
+    "lng": -73.5377,
+    "approx": false,
+    "type": "Retén",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/874856953"
+    ]
+   },
+   {
+    "name": "Subcomisaría Villa O'Higgins",
+    "town": "Villa O'Higgins",
+    "lat": -48.4707,
+    "lng": -72.5602,
+    "approx": false,
+    "type": "Subcomisaría",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/way/445135733"
+    ]
+   }
+  ],
+  "atm": [
+   {
+    "name": "BancoEstado",
+    "town": "Futaleufú",
+    "lat": -43.1863,
+    "lng": -71.8659,
+    "approx": false,
+    "type": "Cajero BancoEstado",
+    "phone": null,
+    "sources": [
+     "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/red-de-atencion/sucursales-.html"
+    ]
+   },
+   {
+    "name": "BancoEstado",
+    "town": "Puerto Cisnes",
+    "lat": -44.7278,
+    "lng": -72.6813,
+    "approx": false,
+    "type": "Cajero BancoEstado",
+    "phone": null,
+    "sources": [
+     "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/inicio---bancoestado-corporativo/noticias/2018/noviembre/bancoestado-inaugura-sucursal-en-cisnes---bancoestado-corporativ.html"
+    ]
+   },
+   {
+    "name": "BancoEstado",
+    "town": "Puerto Aysén",
+    "lat": -45.4063,
+    "lng": -72.6969,
+    "approx": false,
+    "type": "Cajero BancoEstado · y otros bancos",
+    "phone": null,
+    "sources": [
+     "https://tasas.cl/atm/puerto-aysen"
+    ]
+   },
+   {
+    "name": "BancoEstado",
+    "town": "Coyhaique",
+    "lat": -45.5701,
+    "lng": -72.0649,
+    "approx": false,
+    "type": "Cajero BancoEstado · ~26 cajeros en la ciudad",
+    "phone": null,
+    "sources": [
+     "https://tasas.cl/atm/coyhaique"
+    ]
+   },
+   {
+    "name": "Santander · Aeródromo",
+    "town": "Balmaceda",
+    "lat": -45.9148,
+    "lng": -71.6918,
+    "approx": false,
+    "type": "Cajero Santander",
+    "phone": null,
+    "sources": [
+     "https://tasas.cl/atm/coyhaique"
+    ]
+   },
+   {
+    "name": "Santander · Copec",
+    "town": "Villa Cerro Castillo",
+    "lat": -46.1221,
+    "lng": -72.1631,
+    "approx": false,
+    "type": "Cajero Santander",
+    "phone": null,
+    "sources": [
+     "https://chocale.cl/2023/01/abren-la-primera-estacion-de-servicio-en-villa-cerro-castillo-en-aysen/"
+    ]
+   },
+   {
+    "name": "BancoEstado",
+    "town": "Chile Chico",
+    "lat": -46.5387,
+    "lng": -71.7292,
+    "approx": false,
+    "type": "Cajero BancoEstado",
+    "phone": null,
+    "sources": [
+     "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/red-de-atencion/sucursales-.html"
+    ]
+   },
+   {
+    "name": "BancoEstado",
+    "town": "Cochrane",
+    "lat": -47.2541,
+    "lng": -72.5721,
+    "approx": false,
+    "type": "Cajero BancoEstado · el último hacia el sur",
+    "phone": null,
+    "sources": [
+     "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/red-de-atencion/sucursales-.html"
+    ]
+   }
+  ],
+  "mechanic": [
+   {
+    "name": "Baaltech Automotriz",
+    "town": "Chaitén",
+    "lat": -42.9165,
+    "lng": -72.7094,
+    "approx": true,
+    "type": "Taller mecánico",
+    "phone": "+56 9 9832 3886",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulca Donde Larra",
+    "town": "Futaleufú",
+    "lat": -43.1855,
+    "lng": -71.8671,
+    "approx": true,
+    "type": "Vulcanización",
+    "phone": "+56 9 8576 6130",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización El Valle",
+    "town": "Futaleufú",
+    "lat": -43.1855,
+    "lng": -71.8671,
+    "approx": true,
+    "type": "Vulcanización",
+    "phone": "+56 9 7418 4072",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización y Soldaduras Huaiqui",
+    "town": "La Junta",
+    "lat": -43.9778,
+    "lng": -72.4042,
+    "approx": false,
+    "type": "Vulcanización",
+    "phone": "+56 9 9319 3381",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/",
+     "https://www.openstreetmap.org/node/5195226125"
+    ]
+   },
+   {
+    "name": "Taller Donde Robin",
+    "town": "La Junta",
+    "lat": -43.9761,
+    "lng": -72.4041,
+    "approx": false,
+    "type": "Taller y vulcanización",
+    "phone": "+56 9 7891 3026",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/",
+     "https://www.openstreetmap.org/node/5195232123"
+    ]
+   },
+   {
+    "name": "Punto Automotriz",
+    "town": "Puerto Cisnes",
+    "lat": -44.7293,
+    "lng": -72.6743,
+    "approx": false,
+    "type": "Taller mecánico",
+    "phone": "+56 9 7764 4762",
+    "sources": [
+     "https://www.openstreetmap.org/node/13034080670"
+    ]
+   },
+   {
+    "name": "Gomería D&V",
+    "town": "Puerto Aysén",
+    "lat": -45.4122,
+    "lng": -72.6905,
+    "approx": false,
+    "type": "Vulcanización",
+    "phone": null,
+    "sources": [
+     "https://vulca.mundotuerca.cl/gomeria-dv-puerto-aysen-aysen/"
+    ]
+   },
+   {
+    "name": "ADM Automotriz y neumáticos",
+    "town": "Puerto Aysén",
+    "lat": -45.4116,
+    "lng": -72.6915,
+    "approx": true,
+    "type": "Taller y vulcanización",
+    "phone": "+56 67 233 6071",
+    "sources": [
+     "https://www.tallermecanicorys.cl/aysen/aysen/adm-automotriz-y-venta-de-neumaticos/"
+    ]
+   },
+   {
+    "name": "Ruta Gomería Móvil",
+    "town": "Puerto Aysén",
+    "lat": -45.4033,
+    "lng": -72.695,
+    "approx": true,
+    "type": "Vulcanización a domicilio",
+    "phone": "+56 9 9776 7546",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización Austral",
+    "town": "Coyhaique",
+    "lat": -45.5815,
+    "lng": -72.0637,
+    "approx": false,
+    "type": "Vulcanización · lun a sáb",
+    "phone": "+56 9 8226 4271",
+    "sources": [
+     "https://vulcanizacion24h.cl/coyhaique/vulcanizacion-austral/"
+    ]
+   },
+   {
+    "name": "Don Milton",
+    "town": "El Blanco",
+    "lat": -45.8,
+    "lng": -71.95,
+    "approx": true,
+    "type": "Vulcanización",
+    "phone": "+56 9 4444 4952",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización Penequita",
+    "town": "Villa Cerro Castillo",
+    "lat": -46.1218,
+    "lng": -72.1618,
+    "approx": false,
+    "type": "Vulcanización",
+    "phone": "+56 9 9764 6631",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/",
+     "https://www.openstreetmap.org/node/4724781589"
+    ]
+   },
+   {
+    "name": "Vulcanización Río Tranquilo",
+    "town": "Puerto Río Tranquilo",
+    "lat": -46.6253,
+    "lng": -72.673,
+    "approx": true,
+    "type": "Vulcanización",
+    "phone": "+56 9 7386 7467",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización y Lubricentro San Sebastián",
+    "town": "Chile Chico",
+    "lat": -46.5414,
+    "lng": -71.7246,
+    "approx": true,
+    "type": "Taller y vulcanización",
+    "phone": "+56 9 4214 0990",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   },
+   {
+    "name": "Vulcanización don Segua",
+    "town": "Cochrane",
+    "lat": -47.251,
+    "lng": -72.5621,
+    "approx": false,
+    "type": "Vulcanización · todos los días",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/6997483686"
+    ]
+   },
+   {
+    "name": "Gomería Don Pillo",
+    "town": "Cochrane",
+    "lat": -47.2559,
+    "lng": -72.5694,
+    "approx": false,
+    "type": "Vulcanización",
+    "phone": "+56 9 8724 9333",
+    "sources": [
+     "https://www.openstreetmap.org/node/13278895159"
+    ]
+   },
+   {
+    "name": "Taller Mecánico Alfa",
+    "town": "Cochrane",
+    "lat": -47.256,
+    "lng": -72.5717,
+    "approx": false,
+    "type": "Taller y vulcanización",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/6267108988"
+    ]
+   },
+   {
+    "name": "Vulcanización detrás de Copec",
+    "town": "Villa O'Higgins",
+    "lat": -48.4686,
+    "lng": -72.5604,
+    "approx": true,
+    "type": "Vulcanización",
+    "phone": "+56 9 7315 0306",
+    "sources": [
+     "https://shepherd.cl/vulcanizaciones-carreteraaustral-neumaticos/"
+    ]
+   }
+  ],
+  "ferry": [
+   {
+    "name": "Rampa Hornopirén",
+    "town": "Hornopirén",
+    "lat": -41.9716,
+    "lng": -72.4715,
+    "approx": false,
+    "type": "Barcaza a Leptepu · Somarco",
+    "phone": "+56 65 221 7413",
+    "sources": [
+     "https://www.barcazas.cl/informacion-de-ruta/",
+     "https://www.somarco.cl/"
+    ]
+   },
+   {
+    "name": "Rampa Pichicolo",
+    "town": "Pichicolo",
+    "lat": -42.0065,
+    "lng": -72.5959,
+    "approx": false,
+    "type": "Barcaza a Caleta Gonzalo · Naviera Austral",
+    "phone": "600 401 9000",
+    "sources": [
+     "https://www.navieraustral.cl/pichicolo-caleta-gonzalo/"
+    ]
+   },
+   {
+    "name": "Rampa Leptepu",
+    "town": "Leptepu",
+    "lat": -42.4887,
+    "lng": -72.4373,
+    "approx": false,
+    "type": "Llegada desde Hornopirén",
+    "phone": null,
+    "sources": [
+     "https://www.barcazas.cl/informacion-de-ruta/"
+    ]
+   },
+   {
+    "name": "Rampa Fiordo Largo",
+    "town": "Fiordo Largo",
+    "lat": -42.5447,
+    "lng": -72.5232,
+    "approx": true,
+    "type": "Barcaza a Caleta Gonzalo",
+    "phone": null,
+    "sources": [
+     "https://www.barcazas.cl/informacion-de-ruta/"
+    ]
+   },
+   {
+    "name": "Rampa Caleta Gonzalo",
+    "town": "Caleta Gonzalo",
+    "lat": -42.5587,
+    "lng": -72.604,
+    "approx": false,
+    "type": "Barcazas a Hornopirén y Pichicolo",
+    "phone": null,
+    "sources": [
+     "https://www.barcazas.cl/informacion-de-ruta/",
+     "https://www.navieraustral.cl/pichicolo-caleta-gonzalo/"
+    ]
+   },
+   {
+    "name": "Terminal Naviera Austral Chaitén",
+    "town": "Chaitén",
+    "lat": -42.9149,
+    "lng": -72.7091,
+    "approx": false,
+    "type": "Ferry a Puerto Montt, Castro y Quellón",
+    "phone": "600 401 9000",
+    "sources": [
+     "https://www.navieraustral.cl/puertomontt-chaiten/"
+    ]
+   },
+   {
+    "name": "Muelle Puerto Cisnes",
+    "town": "Puerto Cisnes",
+    "lat": -44.7257,
+    "lng": -72.6881,
+    "approx": false,
+    "type": "Ferry a Quellón y Melinka",
+    "phone": "600 401 9000",
+    "sources": [
+     "https://www.navieraustral.cl/quellon-melinka-puerto-cisnes/"
+    ]
+   },
+   {
+    "name": "Puerto Chacabuco",
+    "town": "Puerto Chacabuco",
+    "lat": -45.4644,
+    "lng": -72.8252,
+    "approx": false,
+    "type": "Ferry Ruta Cordillera a Quellón",
+    "phone": "600 401 9000",
+    "sources": [
+     "https://www.navieraustral.cl/ruta-cordillera/"
+    ]
+   },
+   {
+    "name": "Embarcadero Puerto Ibáñez",
+    "town": "Puerto Ibáñez",
+    "lat": -46.2951,
+    "lng": -71.9264,
+    "approx": false,
+    "type": "Barcaza a Chile Chico (2 h)",
+    "phone": null,
+    "sources": [
+     "https://www.navieraustral.cl/lago-general-carrera/"
+    ]
+   },
+   {
+    "name": "Muelle Chile Chico",
+    "town": "Chile Chico",
+    "lat": -46.5359,
+    "lng": -71.7323,
+    "approx": false,
+    "type": "Barcaza a Puerto Ibáñez (2 h)",
+    "phone": null,
+    "sources": [
+     "https://www.navieraustral.cl/lago-general-carrera/"
+    ]
+   },
+   {
+    "name": "Rampa Puerto Yungay",
+    "town": "Puerto Yungay",
+    "lat": -47.9352,
+    "lng": -73.3234,
+    "approx": false,
+    "type": "Barcaza a Río Bravo (camino a Villa O'Higgins)",
+    "phone": null,
+    "sources": [
+     "https://www.rutadelosparques.org/en/puerto-yungay/"
+    ]
+   },
+   {
+    "name": "Rampa Río Bravo",
+    "town": "Río Bravo",
+    "lat": -47.9678,
+    "lng": -73.2236,
+    "approx": false,
+    "type": "Llegada desde Puerto Yungay",
+    "phone": null,
+    "sources": [
+     "https://www.openstreetmap.org/node/1089035908"
+    ]
+   }
+  ]
+ },
+ "notes": {
+  "pharmacy": {
+   "es": "Sin farmacia: Villa Cerro Castillo, Puerto Ibáñez, Río Tranquilo, Guadal, Bertrand, Villa O'Higgins, Puyuhuapi, Villa Amengual y Palena. Compra lo necesario en Coyhaique, Chile Chico o Cochrane.",
+   "en": "No pharmacy in Villa Cerro Castillo, Puerto Ibáñez, Río Tranquilo, Guadal, Bertrand, Villa O'Higgins, Puyuhuapi, Villa Amengual or Palena. Stock up in Coyhaique, Chile Chico or Cochrane.",
+   "pt": "Sem farmácia: Villa Cerro Castillo, Puerto Ibáñez, Río Tranquilo, Guadal, Bertrand, Villa O'Higgins, Puyuhuapi, Villa Amengual e Palena. Compre o necessário em Coyhaique, Chile Chico ou Cochrane."
+  },
+  "police": {
+   "es": "Emergencias: llama al 133 (Carabineros) o al 131 (ambulancia). Sin unidad en Villa Cerro Castillo, Villa Amengual, Villa Santa Lucía, Bahía Murta, Puerto Bertrand y Puerto Yungay.",
+   "en": "Emergencies: call 133 (Carabineros police) or 131 (ambulance). No police unit in Villa Cerro Castillo, Villa Amengual, Villa Santa Lucía, Bahía Murta, Puerto Bertrand or Puerto Yungay.",
+   "pt": "Emergências: ligue 133 (Carabineros) ou 131 (ambulância). Sem posto policial em Villa Cerro Castillo, Villa Amengual, Villa Santa Lucía, Bahía Murta, Puerto Bertrand e Puerto Yungay."
+  },
+  "atm": {
+   "es": "Lleva efectivo: Cochrane es el último cajero hacia el sur. Sin cajero en Palena, Puyuhuapi, Villa Amengual, Mañihuales, Puerto Ibáñez, Bahía Murta, Guadal, Bertrand, Tortel y Villa O'Higgins.",
+   "en": "Carry cash: Cochrane has the last ATM heading south. No ATM in Palena, Puyuhuapi, Villa Amengual, Mañihuales, Puerto Ibáñez, Bahía Murta, Guadal, Bertrand, Tortel or Villa O'Higgins.",
+   "pt": "Leve dinheiro: Cochrane tem o último caixa eletrônico rumo ao sul. Sem caixa em Palena, Puyuhuapi, Villa Amengual, Mañihuales, Puerto Ibáñez, Bahía Murta, Guadal, Bertrand, Tortel e Villa O'Higgins."
+  },
+  "ferry": {
+   "es": "En temporada alta reserva con anticipación. La barcaza Puerto Ibáñez–Chile Chico cambia de operador el 5 de enero de 2027: confirma horarios.",
+   "en": "Book ahead in high season. The Puerto Ibáñez–Chile Chico ferry changes operator on 5 January 2027: check timetables.",
+   "pt": "Na alta temporada reserve com antecedência. A balsa Puerto Ibáñez–Chile Chico muda de operador em 5 de janeiro de 2027: confirme os horários."
+  },
+  "mechanic": {
+   "es": "Las estaciones Copec de la ruta tienen aire para neumáticos. Sin taller ubicado en Hornopirén, Palena, Villa Amengual, Puerto Ibáñez, Puerto Bertrand ni Caleta Tortel: lleva rueda de repuesto.",
+   "en": "Copec stations on the route have tyre air. No workshop found in Hornopirén, Palena, Villa Amengual, Puerto Ibáñez, Puerto Bertrand or Caleta Tortel: carry a spare wheel.",
+   "pt": "Os postos Copec da rota têm ar para pneus. Sem oficina em Hornopirén, Palena, Villa Amengual, Puerto Ibáñez, Puerto Bertrand ou Caleta Tortel: leve estepe."
+  }
+ }
+}

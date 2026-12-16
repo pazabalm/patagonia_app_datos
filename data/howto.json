@@ -1,0 +1,206 @@
+{
+ "updated": "2026-12-16T19:00:00Z",
+ "ui": {
+  "es": {
+   "menu": "¿Cómo llego a la Carretera Austral?",
+   "title": "¿Cómo llego?",
+   "intro": "La Carretera Austral (Ruta 7) empieza en Puerto Montt y sigue más de 1.200 km hacia el sur. Elige cómo llegar y toca «Ver el viaje».",
+   "play": "Ver el viaje",
+   "pause": "Pausa",
+   "replay": "Ver de nuevo",
+   "arrived": "¡Llegaste!",
+   "total": "Total aprox.",
+   "ferry": "barcaza",
+   "ferries": "barcazas",
+   "book": "Reservas y horarios",
+   "tips": "Antes de salir",
+   "videos": "Videos del camino",
+   "needNet": "Los videos necesitan conexión a internet.",
+   "watchYT": "Ver en YouTube",
+   "sources": "Fuentes",
+   "note": "Horarios de la temporada 2026–2027 según los operadores; cambian seguido: confírmalos antes de viajar.",
+   "pending": "Estamos verificando rutas, horarios de barcazas y videos con fuentes oficiales. Aparecerán aquí en la próxima actualización."
+  },
+  "en": {
+   "menu": "How do I get to the Carretera Austral?",
+   "title": "Getting there",
+   "intro": "The Carretera Austral (Route 7) starts in Puerto Montt and runs over 1,200 km south. Choose how to get there and tap «Watch the trip».",
+   "play": "Watch the trip",
+   "pause": "Pause",
+   "replay": "Watch again",
+   "arrived": "You made it!",
+   "total": "Total approx.",
+   "ferry": "ferry",
+   "ferries": "ferries",
+   "book": "Bookings and timetables",
+   "tips": "Before you go",
+   "videos": "Videos of the route",
+   "needNet": "Videos need an internet connection.",
+   "watchYT": "Watch on YouTube",
+   "sources": "Sources",
+   "note": "2026–2027 season timetables from the operators; they change often: check them before you travel.",
+   "pending": "We are checking routes, ferry timetables and videos with official sources. They will appear here in the next update."
+  },
+  "pt": {
+   "menu": "Como chego à Carretera Austral?",
+   "title": "Como chegar",
+   "intro": "A Carretera Austral (Rota 7) começa em Puerto Montt e segue mais de 1.200 km rumo ao sul. Escolha como chegar e toque em «Ver a viagem».",
+   "play": "Ver a viagem",
+   "pause": "Pausar",
+   "replay": "Ver de novo",
+   "arrived": "Você chegou!",
+   "total": "Total aprox.",
+   "ferry": "balsa",
+   "ferries": "balsas",
+   "book": "Reservas e horários",
+   "tips": "Antes de sair",
+   "videos": "Vídeos do caminho",
+   "needNet": "Os vídeos precisam de conexão com a internet.",
+   "watchYT": "Ver no YouTube",
+   "sources": "Fontes",
+   "note": "Horários da temporada 2026–2027 segundo os operadores; mudam com frequência: confirme antes de viajar.",
+   "pending": "Estamos verificando rotas, horários das balsas e vídeos com fontes oficiais. Vão aparecer aqui na próxima atualização."
+  }
+ },
+ "routes": [],
+ "tips": {
+  "es": [],
+  "en": [],
+  "pt": []
+ },
+ "videos": [
+  {
+   "id": "Z9OqaWwLdFo",
+   "title": "Todos los tramos: ripio, asfalto y ferry de la CARRETERA AUSTRAL #chile #carreteraaustral",
+   "channel": "Viajando con Piti & Emi",
+   "topic": "overview",
+   "lang": "es",
+   "year": 2023,
+   "about": {
+    "es": "Explica con mapas todos los tramos de la Carretera Austral: dónde hay asfalto, dónde hay ripio y dónde hay que tomar ferry.",
+    "en": "Uses maps to explain every section of the Carretera Austral: where it is paved, where it is gravel and where you need to take a ferry.",
+    "pt": "Explica com mapas todos os trechos da Carretera Austral: onde há asfalto, onde há cascalho e onde é preciso pegar balsa."
+   }
+  },
+  {
+   "id": "kimradFTsss",
+   "title": "Carretera Austral #1 | Chile (Caleta La Arena-Caleta Puelche)",
+   "channel": "¿Qué Ver y Hacer?",
+   "topic": "arena-puelche",
+   "lang": "es",
+   "year": 2022,
+   "about": {
+    "es": "Muestra el primer cruce en barcaza de la Carretera Austral, de Caleta La Arena a Caleta Puelche por el estuario de Reloncaví, al sur de Puerto Montt.",
+    "en": "Shows the first ferry crossing of the Carretera Austral, from Caleta La Arena to Caleta Puelche across the Reloncaví Estuary, south of Puerto Montt.",
+    "pt": "Mostra a primeira travessia de balsa da Carretera Austral, de Caleta La Arena a Caleta Puelche pelo estuário de Reloncaví, ao sul de Puerto Montt."
+   },
+   "start": 65
+  },
+  {
+   "id": "Fa0q3eRGmVw",
+   "title": "Cómo viajar desde Hornopirén a Caleta Gonzalo (Chaitén)",
+   "channel": "Chilean Travelers",
+   "topic": "bimodal",
+   "lang": "es",
+   "year": 2025,
+   "about": {
+    "es": "Guía práctica para cruzar en vehículo de Hornopirén a Caleta Gonzalo y seguir a Chaitén, incluida la compra anticipada del pasaje de las barcazas.",
+    "en": "Practical guide to taking your vehicle from Hornopirén to Caleta Gonzalo and on to Chaitén, including booking the ferry tickets in advance.",
+    "pt": "Guia prático para atravessar de veículo de Hornopirén a Caleta Gonzalo e seguir até Chaitén, incluindo a compra antecipada das passagens das balsas."
+   }
+  },
+  {
+   "id": "_BF2S4t1Nlk",
+   "title": "Navega entre Puerto Montt y Chaitén | Zarpes diarios",
+   "channel": "Naviera Austral",
+   "topic": "puertomontt-chaiten",
+   "lang": "es",
+   "year": 2024,
+   "about": {
+    "es": "Spot oficial de Naviera Austral sobre el ferry Puerto Montt–Chaitén: unas 9 horas de navegación, pasajes en navieraustral.cl y embarque una hora antes del zarpe.",
+    "en": "Official Naviera Austral clip about the Puerto Montt–Chaitén ferry: about 9 hours at sea, tickets at navieraustral.cl and boarding one hour before departure.",
+    "pt": "Vídeo oficial da Naviera Austral sobre o ferry Puerto Montt–Chaitén: cerca de 9 horas de navegação, passagens em navieraustral.cl e embarque uma hora antes da partida."
+   }
+  },
+  {
+   "id": "0K2t59T40x8",
+   "title": "Así se llega a la CARRETERA AUSTRAL 🇨🇱 | De Puerto Montt a Chaitén en barco NAVIERA AUSTRAL",
+   "channel": "Belaiza Andrade",
+   "topic": "puertomontt-chaiten",
+   "lang": "es",
+   "year": 2024,
+   "about": {
+    "es": "Una viajera nacida en Chaitén muestra el viaje nocturno de unas 10 horas en el ferry de Naviera Austral desde Puerto Montt, con los servicios a bordo y el puente de mando.",
+    "en": "A traveller born in Chaitén shows the roughly 10-hour overnight Naviera Austral ferry from Puerto Montt, with the on-board services and a visit to the bridge.",
+    "pt": "Uma viajante nascida em Chaitén mostra a viagem noturna de cerca de 10 horas no ferry da Naviera Austral desde Puerto Montt, com os serviços a bordo e a ponte de comando."
+   }
+  },
+  {
+   "id": "HzB_oRPsqD8",
+   "title": "🛫 Recorrimos el nuevo aeropuerto de Balmaceda y te mostramos sus principales novedades",
+   "channel": "El Divisadero TV",
+   "topic": "plane",
+   "lang": "es",
+   "year": 2026,
+   "about": {
+    "es": "Recorrido, poco antes de su apertura en octubre de 2026, por el nuevo terminal del aeropuerto de Balmaceda, puerta aérea de Coyhaique y de la Región de Aysén.",
+    "en": "Tour of the new terminal at Balmaceda airport, the air gateway to Coyhaique and the Aysén Region, filmed shortly before it opened in October 2026.",
+    "pt": "Visita ao novo terminal do aeroporto de Balmaceda, porta aérea de Coyhaique e da Região de Aysén, gravada pouco antes da inauguração em outubro de 2026."
+   }
+  },
+  {
+   "id": "nUmh314Js-Q",
+   "title": "🚗💨 VIAJAR DE ESQUEL A FUTALEUFÚ : cruzamos la frontera por paisajes soñados 💙 ¡TODA LA INFO! 📍",
+   "channel": "Fanaticos XND",
+   "topic": "argentina",
+   "lang": "es",
+   "year": 2025,
+   "about": {
+    "es": "Viaje en auto de Esquel (Argentina) a Futaleufú cruzando el paso fronterizo Futaleufú, con datos prácticos y paisajes del río y del lago Espolón.",
+    "en": "Road trip from Esquel (Argentina) to Futaleufú through the Futaleufú border crossing, with practical tips and views of the river and Lago Espolón.",
+    "pt": "Viagem de carro de Esquel (Argentina) a Futaleufú pela fronteira de Futaleufú, com dicas práticas e paisagens do rio e do lago Espolón."
+   },
+   "start": 113
+  },
+  {
+   "id": "waUkY_UmSSY",
+   "title": "Cómo llegar a Futaleufú",
+   "channel": "Muni Futaleufú",
+   "topic": "argentina",
+   "lang": "es",
+   "year": 2021,
+   "about": {
+    "es": "Mapa animado oficial de la Municipalidad de Futaleufú con los caminos para llegar, incluido el paso desde Argentina.",
+    "en": "Official animated map from the Municipality of Futaleufú showing the roads to get there, including the crossing from Argentina.",
+    "pt": "Mapa animado oficial da Prefeitura de Futaleufú com os caminhos para chegar, incluindo a passagem desde a Argentina."
+   }
+  },
+  {
+   "id": "fYozvI4YMPA",
+   "title": "CHILE CHICO: La ciudad del SOL🌞 ¿Como llegar y Que hacer? 🔴Circuito Valle Lunar",
+   "channel": "Cristobal en ruta",
+   "topic": "lago-general-carrera",
+   "lang": "es",
+   "year": 2022,
+   "about": {
+    "es": "Explica cómo llegar a Chile Chico y muestra la travesía en barcaza por el Lago General Carrera entre Puerto Ibáñez y Chile Chico, antes de recorrer los alrededores.",
+    "en": "Explains how to reach Chile Chico and shows the ferry crossing of Lago General Carrera between Puerto Ibáñez and Chile Chico, before exploring the surroundings.",
+    "pt": "Explica como chegar a Chile Chico e mostra a travessia de balsa pelo Lago General Carrera entre Puerto Ibáñez e Chile Chico, antes de explorar os arredores."
+   },
+   "start": 149
+  },
+  {
+   "id": "MZxsl4E_Uds",
+   "title": "CARRETERA AUSTRAL - La ruta más hermosa del mundo | TVN Chile",
+   "channel": "TVN Chile",
+   "topic": "overview",
+   "lang": "es",
+   "year": 2024,
+   "about": {
+    "es": "Documental de TVN que recorre los 1.247 km de la Ruta 7, de Puerto Montt a Villa O'Higgins, pasando por Hornopirén, Chaitén, Futaleufú, Puyuhuapi, el Lago General Carrera y Caleta Tortel.",
+    "en": "TVN documentary covering the 1,247 km of Route 7 from Puerto Montt to Villa O'Higgins, via Hornopirén, Chaitén, Futaleufú, Puyuhuapi, Lago General Carrera and Caleta Tortel.",
+    "pt": "Documentário da TVN que percorre os 1.247 km da Rota 7, de Puerto Montt a Villa O'Higgins, passando por Hornopirén, Chaitén, Futaleufú, Puyuhuapi, o Lago General Carrera e Caleta Tortel."
+   }
+  }
+ ]
+}
