@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:00:00Z",
+ "updated": "2026-12-16T21:30:00Z",
  "ui": {
   "es": {
    "menu": "¿Cómo llego a la Carretera Austral?",
@@ -19,7 +19,8 @@
    "watchYT": "Ver en YouTube",
    "sources": "Fuentes",
    "note": "Horarios de la temporada 2026–2027 según los operadores; cambian seguido: confírmalos antes de viajar.",
-   "pending": "Estamos verificando rutas, horarios de barcazas y videos con fuentes oficiales. Aparecerán aquí en la próxima actualización."
+   "pending": "Estamos verificando rutas, horarios de barcazas y videos con fuentes oficiales. Aparecerán aquí en la próxima actualización.",
+   "alternatives": "Alternativas"
   },
   "en": {
    "menu": "How do I get to the Carretera Austral?",
@@ -39,7 +40,8 @@
    "watchYT": "Watch on YouTube",
    "sources": "Sources",
    "note": "2026–2027 season timetables from the operators; they change often: check them before you travel.",
-   "pending": "We are checking routes, ferry timetables and videos with official sources. They will appear here in the next update."
+   "pending": "We are checking routes, ferry timetables and videos with official sources. They will appear here in the next update.",
+   "alternatives": "Alternatives"
   },
   "pt": {
    "menu": "Como chego à Carretera Austral?",
@@ -59,14 +61,1847 @@
    "watchYT": "Ver no YouTube",
    "sources": "Fontes",
    "note": "Horários da temporada 2026–2027 segundo os operadores; mudam com frequência: confirme antes de viajar.",
-   "pending": "Estamos verificando rotas, horários das balsas e vídeos com fontes oficiais. Vão aparecer aqui na próxima atualização."
+   "pending": "Estamos verificando rotas, horários das balsas e vídeos com fontes oficiais. Vão aparecer aqui na próxima atualização.",
+   "alternatives": "Alternativas"
   }
  },
- "routes": [],
+ "routes": [
+  {
+   "id": "land",
+   "name": {
+    "es": "En auto por la Ruta 7 con barcazas",
+    "en": "By car on Route 7 with ferries",
+    "pt": "De carro pela Rota 7 com balsas"
+   },
+   "summary": {
+    "es": "De Puerto Montt a Chaitén por la Carretera Austral: barcaza La Arena–Puelche y Ruta Bimodal Hornopirén–Caleta Gonzalo (Somarco). Compra la bimodal con anticipación.",
+    "en": "Puerto Montt to Chaitén on the Carretera Austral: La Arena–Puelche ferry plus the Hornopirén–Caleta Gonzalo Ruta Bimodal (Somarco). Buy the bimodal in advance.",
+    "pt": "De Puerto Montt a Chaitén pela Carretera Austral: balsa La Arena–Puelche e Rota Bimodal Hornopirén–Caleta Gonzalo (Somarco). Compre a bimodal com antecedência."
+   },
+   "legs": [
+    {
+     "mode": "car",
+     "from": "Puerto Montt",
+     "to": "Caleta La Arena",
+     "km": 46,
+     "time": {
+      "es": "≈45 min",
+      "en": "≈45 min",
+      "pt": "≈45 min"
+     },
+     "path": [
+      [
+       -41.4693,
+       -72.9424
+      ],
+      [
+       -41.4833,
+       -72.8256
+      ],
+      [
+       -41.5297,
+       -72.7368
+      ],
+      [
+       -41.6004,
+       -72.7015
+      ],
+      [
+       -41.6159,
+       -72.6576
+      ],
+      [
+       -41.6913,
+       -72.6421
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 7 asfaltada por la costa del seno de Reloncaví, junto al P. N. Alerce Andino, hasta la rampa de Caleta La Arena.",
+      "en": "Paved Route 7 along the Reloncaví Sound, past Alerce Andino National Park, to the Caleta La Arena ferry ramp.",
+      "pt": "Rota 7 asfaltada pela costa do seno de Reloncaví, junto ao P. N. Alerce Andino, até a rampa de Caleta La Arena."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://chile.travel/atractivos/hornopiren/",
+      "https://www.rutadelosparques.org/en/?p=99"
+     ],
+     "notes": "45 km per the official Aysén guide and chile.travel; paved per Ruta de los Parques. Path and time from OSRM routing on OpenStreetMap (45.7 km, ~45 min)."
+    },
+    {
+     "mode": "ferry",
+     "from": "Caleta La Arena",
+     "to": "Caleta Puelche",
+     "km": 6,
+     "time": {
+      "es": "≈30 min de cruce",
+      "en": "≈30 min crossing",
+      "pt": "≈30 min de travessia"
+     },
+     "path": [
+      [
+       -41.6913,
+       -72.6421
+      ],
+      [
+       -41.739,
+       -72.647
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Barcaza subsidiada de Transportes del Estuario por el estuario de Reloncaví. No se reserva: se embarca por orden de llegada. Auto $11.510; pasajeros gratis.",
+      "en": "Subsidised Transportes del Estuario ferry across the Reloncaví Estuary. No booking: first come, first served. Car CLP 11,510; passengers free.",
+      "pt": "Balsa subsidiada da Transportes del Estuario pelo estuário de Reloncaví. Sem reserva: embarque por ordem de chegada. Carro CLP 11.510; passageiros grátis."
+     },
+     "schedule": {
+      "es": "Salidas diarias durante toda la jornada; próximos zarpes en testuario.cl/horarios. El cruce puede variar por clima y demanda.",
+      "en": "Daily departures throughout the day; next sailings at testuario.cl/horarios. Crossing time varies with weather and traffic.",
+      "pt": "Saídas diárias ao longo do dia; próximas saídas em testuario.cl/horarios. A travessia varia com o clima e a demanda."
+     },
+     "book": "https://ventas.testuario.cl/",
+     "sources": [
+      "https://testuario.cl/",
+      "https://testuario.cl/la-ruta/",
+      "https://testuario.cl/tarifas/",
+      "https://testuario.cl/condiciones-comerciales/",
+      "https://testuario.cl/horarios/",
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Los-Lagos-2026v2.pdf"
+     ],
+     "notes": "Fares valid since 1 Mar 2026 (VAT incl.): motorcycle CLP 8,280, bicycle 3,130, car with trailer 31,860. Online purchase gives no guaranteed space or priority; ticket valid 7 days. Exact departure times load dynamically on testuario.cl/horarios and could not be read; frequency not published as a number."
+    },
+    {
+     "mode": "car",
+     "from": "Caleta Puelche",
+     "to": "Hornopirén",
+     "km": 55,
+     "time": {
+      "es": "≈1 h",
+      "en": "≈1 h",
+      "pt": "≈1 h"
+     },
+     "path": [
+      [
+       -41.739,
+       -72.647
+      ],
+      [
+       -41.8053,
+       -72.7225
+      ],
+      [
+       -41.9552,
+       -72.6816
+      ],
+      [
+       -42.0109,
+       -72.6107
+      ],
+      [
+       -41.9535,
+       -72.5394
+      ],
+      [
+       -41.9716,
+       -72.4715
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 7 costera por Contao, Caleta Manzano y Pichicolo hasta Hornopirén, centro de servicios con combustible y cajero, y rampa de la Ruta Bimodal.",
+      "en": "Coastal Route 7 via Contao, Caleta Manzano and Pichicolo to Hornopirén, a service town with fuel and an ATM, and the Ruta Bimodal ramp.",
+      "pt": "Rota 7 costeira por Contao, Caleta Manzano e Pichicolo até Hornopirén, centro de serviços com combustível e caixa eletrônico, e rampa da Rota Bimodal."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://www.rutadelosparques.org/en/?p=99",
+      "https://www.barcazas.cl/informacion-de-ruta/"
+     ],
+     "notes": "Somarco: Hornopirén is ~3 h 45 min from Puerto Montt (incl. the La Arena ferry). Ruta de los Parques (undated) mentions some gravel sections. Distance/time from OSRM routing (55 km)."
+    },
+    {
+     "mode": "ferry",
+     "from": "Hornopirén",
+     "to": "Leptepú",
+     "km": 59,
+     "time": {
+      "es": "≈3 h 30 min",
+      "en": "≈3 h 30 min",
+      "pt": "≈3 h 30 min"
+     },
+     "path": [
+      [
+       -41.9716,
+       -72.4715
+      ],
+      [
+       -42.0126,
+       -72.4522
+      ],
+      [
+       -42.0805,
+       -72.4733
+      ],
+      [
+       -42.3039,
+       -72.4841
+      ],
+      [
+       -42.4147,
+       -72.4416
+      ],
+      [
+       -42.4886,
+       -72.4365
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta Bimodal de Somarco (subsidio MTT) por el fiordo Comau. Exige pasaje pagado: no hay reservas sin pago. Preséntate en la rampa 2 h antes del zarpe.",
+      "en": "Somarco's state-subsidised Ruta Bimodal along Comau Fjord. A paid ticket is required (no unpaid reservations). Be at the ramp 2 h before departure.",
+      "pt": "Rota Bimodal da Somarco (subsídio do MTT) pelo fiorde Comau. Exige passagem paga (não há reserva sem pagamento). Chegue à rampa 2 h antes da saída."
+     },
+     "schedule": {
+      "es": "Temporada alta (sep–abr), diario: Hornopirén 10:00 y 18:00 hacia Caleta Gonzalo; regreso desde Caleta Gonzalo 12:30 y 20:00. Sujeto a clima.",
+      "en": "High season (Sep–Apr), daily: Hornopirén 10:00 and 18:00 to Caleta Gonzalo; return from Caleta Gonzalo 12:30 and 20:00. Weather permitting.",
+      "pt": "Alta temporada (set–abr), diário: Hornopirén 10:00 e 18:00 até Caleta Gonzalo; volta de Caleta Gonzalo 12:30 e 20:00. Sujeito ao clima."
+     },
+     "book": "https://ecomerce.barcazas.cl/",
+     "sources": [
+      "https://www.barcazas.cl/",
+      "https://www.barcazas.cl/informacion-de-ruta/",
+      "https://www.barcazas.cl/politicas/",
+      "https://www.barcazas.cl/faq/",
+      "https://chile.travel/atractivos/hornopiren/",
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Los-Lagos-2026v2.pdf"
+     ],
+     "notes": "Subsidised non-resident fares (site, Sep 2026): car CLP 72,650 incl. driver, extra passenger 12,100, motorcycle 18,200, bicycle with rider 8,050. In 2025-26 extra commercial sailings ran 'on demand' from 11 Jan 2026 (Hornopirén 01:30; Caleta Gonzalo 03:30; car 81,900, 103,950 in February): NOT confirmed for 2026-27. One date change allowed up to 24 h before; max vehicle height 4.15-4.20 m. The FAQ gives 3 h 45 min sailing. Path follows the OpenStreetMap ferry line."
+    },
+    {
+     "mode": "car",
+     "from": "Leptepú",
+     "to": "Fiordo Largo",
+     "km": 10,
+     "time": {
+      "es": "≈15 min",
+      "en": "≈15 min",
+      "pt": "≈15 min"
+     },
+     "path": [
+      [
+       -42.4886,
+       -72.4365
+      ],
+      [
+       -42.5103,
+       -72.4508
+      ],
+      [
+       -42.5455,
+       -72.5234
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Tramo terrestre de la Ruta Bimodal: 10 km asfaltados (según Somarco) entre el desembarco en Leptepú y la rampa de Fiordo Largo.",
+      "en": "Road section of the Ruta Bimodal: 10 paved km (per Somarco) from the Leptepú landing to the Fiordo Largo ramp.",
+      "pt": "Trecho terrestre da Rota Bimodal: 10 km asfaltados (segundo a Somarco) entre o desembarque em Leptepú e a rampa de Fiordo Largo."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.barcazas.cl/informacion-de-ruta/",
+      "https://www.barcazas.cl/faq/"
+     ],
+     "notes": "Ruta de los Parques (older) described it as gravel; Somarco's current page says asphalt."
+    },
+    {
+     "mode": "ferry",
+     "from": "Fiordo Largo",
+     "to": "Caleta Gonzalo",
+     "km": 7,
+     "time": {
+      "es": "≈45 min",
+      "en": "≈45 min",
+      "pt": "≈45 min"
+     },
+     "path": [
+      [
+       -42.5455,
+       -72.5234
+      ],
+      [
+       -42.5587,
+       -72.604
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Segunda barcaza de la Ruta Bimodal, con el mismo pasaje de Somarco. Desembarca en Caleta Gonzalo, puerta norte del Parque Nacional Pumalín.",
+      "en": "Second Ruta Bimodal ferry, on the same Somarco ticket. Lands at Caleta Gonzalo, the northern gateway to Pumalín National Park.",
+      "pt": "Segunda balsa da Rota Bimodal, com a mesma passagem da Somarco. Desembarca em Caleta Gonzalo, porta norte do Parque Nacional Pumalín."
+     },
+     "schedule": {
+      "es": "Enlaza con los zarpes de Hornopirén (10:00 y 18:00). Hacia el norte: Caleta Gonzalo 12:30 y 20:00 (temporada alta).",
+      "en": "Connects with the Hornopirén sailings (10:00 and 18:00). Northbound: Caleta Gonzalo 12:30 and 20:00 (high season).",
+      "pt": "Conecta com as saídas de Hornopirén (10:00 e 18:00). Rumo ao norte: Caleta Gonzalo 12:30 e 20:00 (alta temporada)."
+     },
+     "book": "https://ecomerce.barcazas.cl/",
+     "sources": [
+      "https://www.barcazas.cl/informacion-de-ruta/",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Somarco gives 45 min; the official Aysén guide (2024) says 30 min. Normal season (May-Aug): only Hornopirén 10:00 and Caleta Gonzalo 12:30."
+    },
+    {
+     "mode": "car",
+     "from": "Caleta Gonzalo",
+     "to": "Chaitén",
+     "km": 56,
+     "time": {
+      "es": "≈1 h 30 min",
+      "en": "≈1 h 30 min",
+      "pt": "≈1 h 30 min"
+     },
+     "path": [
+      [
+       -42.5587,
+       -72.604
+      ],
+      [
+       -42.6982,
+       -72.5736
+      ],
+      [
+       -42.7433,
+       -72.5966
+      ],
+      [
+       -42.7988,
+       -72.638
+      ],
+      [
+       -42.8491,
+       -72.7951
+      ],
+      [
+       -42.9165,
+       -72.7084
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 7 por el Parque Nacional Pumalín Douglas Tompkins, con tramos de ripio. No hay cajero en Caleta Gonzalo; Chaitén tiene combustible y cajero.",
+      "en": "Route 7 through Pumalín Douglas Tompkins National Park, with gravel sections. No ATM at Caleta Gonzalo; Chaitén has fuel and an ATM.",
+      "pt": "Rota 7 pelo Parque Nacional Pumalín Douglas Tompkins, com trechos de cascalho. Não há caixa eletrônico em Caleta Gonzalo; Chaitén tem combustível e caixa."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.rutadelosparques.org/en/?p=99",
+      "https://www.biobiochile.cl/noticias/nacional/region-de-los-lagos/2026/04/20/carretera-austral-adjudican-mejoramiento-de-ruta-entre-caleta-gonzalo-y-puente-manuel-feliu.shtml"
+     ],
+     "notes": "Ruta de los Parques: ~34 mi (55 km), ~1.5 h, gravel being paved (undated). Improvement of 13 km from Caleta Gonzalo was awarded in Apr 2026: roadworks/delays possible in 2026-27 (unconfirmed). OSRM: 56.5 km."
+    },
+    {
+     "mode": "ferry",
+     "from": "Pichicolo",
+     "to": "Caleta Gonzalo",
+     "km": 77,
+     "time": {
+      "es": "≈5 h",
+      "en": "≈5 h",
+      "pt": "≈5 h"
+     },
+     "path": [
+      [
+       -42.0065,
+       -72.5959
+      ],
+      [
+       -42.055,
+       -72.5758
+      ],
+      [
+       -42.2798,
+       -72.8472
+      ],
+      [
+       -42.3241,
+       -72.8415
+      ],
+      [
+       -42.3724,
+       -72.7945
+      ],
+      [
+       -42.5587,
+       -72.604
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Alternativa a la bimodal: ferry directo de Naviera Austral (nave Klio) desde la rampa de Pichicolo, ≈15 km antes de Hornopirén, hasta Caleta Gonzalo.",
+      "en": "Alternative to the bimodal: Naviera Austral's direct ferry (ship Klio) from the Pichicolo ramp, ≈15 km before Hornopirén, to Caleta Gonzalo.",
+      "pt": "Alternativa à bimodal: balsa direta da Naviera Austral (navio Klio) da rampa de Pichicolo, ≈15 km antes de Hornopirén, até Caleta Gonzalo."
+     },
+     "schedule": {
+      "es": "Diario. 15–31 dic 2026: Pichicolo 08:00; Caleta Gonzalo 13:30. 1 ene–31 mar 2027: Pichicolo 08:00 y 19:00; Caleta Gonzalo 00:30 y 13:30.",
+      "en": "Daily. 15–31 Dec 2026: Pichicolo 08:00; Caleta Gonzalo 13:30. 1 Jan–31 Mar 2027: Pichicolo 08:00 and 19:00; Caleta Gonzalo 00:30 and 13:30.",
+      "pt": "Diário. 15–31 dez 2026: Pichicolo 08:00; Caleta Gonzalo 13:30. 1 jan–31 mar 2027: Pichicolo 08:00 e 19:00; Caleta Gonzalo 00:30 e 13:30."
+     },
+     "book": "https://www.navieraustral.cl/pichicolo-caleta-gonzalo/",
+     "sources": [
+      "https://www.navieraustral.cl/pichicolo-caleta-gonzalo/"
+     ],
+     "notes": "Alternative leg (replaces Hornopirén-Leptepú-Fiordo Largo-Caleta Gonzalo; Pichicolo is ~40 km from Caleta Puelche by road). Per leg: reclining seat CLP 35,000 (online), no seat 26,000 (Puerto Montt/Chaitén agencies only), car 135,200 plus the driver's ticket. Weather permitting. Sea path approximate.",
+     "alt": true
+    },
+    {
+     "mode": "ferry",
+     "from": "Pichicolo",
+     "to": "Caleta Gonzalo (vía Ayacara)",
+     "km": 82,
+     "time": {
+      "es": "≈5 h",
+      "en": "≈5 h",
+      "pt": "≈5 h"
+     },
+     "path": [
+      [
+       -42.0065,
+       -72.5959
+      ],
+      [
+       -42.055,
+       -72.5758
+      ],
+      [
+       -42.2798,
+       -72.8472
+      ],
+      [
+       -42.3177,
+       -72.7879
+      ],
+      [
+       -42.3724,
+       -72.7945
+      ],
+      [
+       -42.5587,
+       -72.604
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Barcaza subsidiada de Transportes Puelche (nave Camahueto) con escala en Ayacara. Pocas salidas semanales; conviene reservar por teléfono (ver web).",
+      "en": "Transportes Puelche's subsidised ferry (ship Camahueto) calling at Ayacara. Few weekly sailings; book by phone in advance (see website).",
+      "pt": "Balsa subsidiada da Transportes Puelche (navio Camahueto) com escala em Ayacara. Poucas saídas semanais; reserve por telefone (ver site)."
+     },
+     "schedule": {
+      "es": "Dic 2026: lun, mar y vie, Pichicolo 15:00 → Caleta Gonzalo; regreso Caleta Gonzalo 09:00 → Pichicolo. Horario del verano 2027 no publicado.",
+      "en": "Dec 2026: Mon, Tue and Fri, Pichicolo 15:00 → Caleta Gonzalo; return Caleta Gonzalo 09:00 → Pichicolo. Summer 2027 timetable not yet published.",
+      "pt": "Dez 2026: seg, ter e sex, Pichicolo 15:00 → Caleta Gonzalo; volta Caleta Gonzalo 09:00 → Pichicolo. Horário do verão 2027 não publicado."
+     },
+     "book": "https://transportespuelche.cl/ruta-pichicolo/",
+     "sources": [
+      "https://transportespuelche.cl/ruta-pichicolo/",
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Los-Lagos-2026v2.pdf"
+     ],
+     "notes": "Alternative leg. Non-resident fares (updated Mar 2025): car CLP 23,600 Ayacara-Pichicolo + 14,150 Ayacara-Caleta Gonzalo; foot passenger 5,850 / 5,650. Other December days only Ayacara-Pichicolo; no sailings on December Saturdays. Page says commercial trips were planned for summer 2025-26; 2026-27 summer schedule unknown. Path follows the OpenStreetMap ferry line, simplified.",
+     "alt": true
+    }
+   ],
+   "icon": "🚗"
+  },
+  {
+   "id": "ferryChaiten",
+   "name": {
+    "es": "Ferry Puerto Montt–Chaitén",
+    "en": "Ferry from Puerto Montt to Chaitén",
+    "pt": "Balsa de Puerto Montt a Chaitén"
+   },
+   "summary": {
+    "es": "Naviera Austral une Puerto Montt y Chaitén en ≈9 h (escala en Ayacara), casi siempre de noche y con autos. Desde Chiloé hay cruces desde Castro y Quellón.",
+    "en": "Naviera Austral links Puerto Montt and Chaitén in ≈9 h (calling at Ayacara), mostly overnight and carrying cars. From Chiloé there are sailings from Castro and Quellón.",
+    "pt": "A Naviera Austral liga Puerto Montt e Chaitén em ≈9 h (escala em Ayacara), quase sempre à noite e com carros. De Chiloé há saídas de Castro e Quellón."
+   },
+   "legs": [
+    {
+     "mode": "ferry",
+     "from": "Puerto Montt (Angelmó)",
+     "to": "Chaitén",
+     "km": 170,
+     "time": {
+      "es": "≈9 h",
+      "en": "≈9 h",
+      "pt": "≈9 h"
+     },
+     "path": [
+      [
+       -41.4849,
+       -72.9595
+      ],
+      [
+       -41.7,
+       -72.85
+      ],
+      [
+       -42.2798,
+       -72.8472
+      ],
+      [
+       -42.3177,
+       -72.7879
+      ],
+      [
+       -42.85,
+       -72.86
+      ],
+      [
+       -42.9117,
+       -72.7194
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Ferry Agios de Naviera Austral para pasajeros y vehículos. Embarque en Angelmó 2187 (Puerto Montt); llegada a la rampa de Chaitén. Escala en Ayacara.",
+      "en": "Naviera Austral's ferry Agios for passengers and vehicles. Boarding at Angelmó 2187 (Puerto Montt); arrives at the Chaitén ramp. Calls at Ayacara.",
+      "pt": "Balsa Agios da Naviera Austral para passageiros e veículos. Embarque em Angelmó 2187 (Puerto Montt); chegada à rampa de Chaitén. Escala em Ayacara."
+     },
+     "schedule": {
+      "es": "Pto. Montt→Chaitén: lun 12:00; mar a sáb 23:00. Chaitén→Pto. Montt: lun 01:00 y 23:00; mié a sáb 11:00. Duración 9 h.",
+      "en": "Puerto Montt→Chaitén: Mon 12:00; Tue–Sat 23:00. Chaitén→Puerto Montt: Mon 01:00 and 23:00; Wed–Sat 11:00. Duration 9 h.",
+      "pt": "Puerto Montt→Chaitén: seg 12:00; ter a sáb 23:00. Chaitén→Puerto Montt: seg 01:00 e 23:00; qua a sáb 11:00. Duração 9 h."
+     },
+     "book": "https://www.navieraustral.cl/puertomontt-chaiten/",
+     "sources": [
+      "https://www.navieraustral.cl/puertomontt-chaiten/",
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Los-Lagos-2026v2.pdf",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Tue/Thu/Fri southbound and Mon 23:00/Thu/Fri northbound are state-subsidised sailings (cheaper fares). The page shows no validity dates; fares exclude boarding tax. Official Aysén guide: 8-12 h depending on ship and weather. Sea path and km approximate."
+    },
+    {
+     "mode": "ferry",
+     "from": "Castro (Chiloé)",
+     "to": "Chaitén",
+     "km": 98,
+     "time": {
+      "es": "≈6 h",
+      "en": "≈6 h",
+      "pt": "≈6 h"
+     },
+     "path": [
+      [
+       -42.4815,
+       -73.7583
+      ],
+      [
+       -42.6,
+       -73.4
+      ],
+      [
+       -42.85,
+       -72.86
+      ],
+      [
+       -42.9117,
+       -72.7194
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Desde Chiloé: ferry Agios de Naviera Austral desde la costanera de Castro (Eusebio Lillo). Preséntate 2 h antes del zarpe.",
+      "en": "From Chiloé: Naviera Austral's ferry Agios from Castro's waterfront (Eusebio Lillo). Be there 2 h before departure.",
+      "pt": "De Chiloé: balsa Agios da Naviera Austral saindo da orla de Castro (Eusebio Lillo). Chegue 2 h antes da saída."
+     },
+     "schedule": {
+      "es": "Solo domingos: Castro 17:00 → Chaitén; Chaitén 09:00 → Castro. Duración ≈6 h.",
+      "en": "Sundays only: Castro 17:00 → Chaitén; Chaitén 09:00 → Castro. About 6 h.",
+      "pt": "Só aos domingos: Castro 17:00 → Chaitén; Chaitén 09:00 → Castro. Cerca de 6 h."
+     },
+     "book": "https://www.navieraustral.cl/castro-chaiten/",
+     "sources": [
+      "https://www.navieraustral.cl/castro-chaiten/",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Alternative leg. No validity dates on the page. Castro pier coordinates and sea path approximate.",
+     "alt": true
+    },
+    {
+     "mode": "ferry",
+     "from": "Quellón (Chiloé)",
+     "to": "Chaitén",
+     "km": 84,
+     "time": {
+      "es": "≈4 h 30 min",
+      "en": "≈4 h 30 min",
+      "pt": "≈4 h 30 min"
+     },
+     "path": [
+      [
+       -43.1222,
+       -73.6214
+      ],
+      [
+       -43.1397,
+       -73.5094
+      ],
+      [
+       -43.1734,
+       -73.4908
+      ],
+      [
+       -43.1737,
+       -73.4654
+      ],
+      [
+       -42.9228,
+       -72.8496
+      ],
+      [
+       -42.9117,
+       -72.7194
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Desde el sur de Chiloé: naves Jacaf y Queulat de Naviera Austral desde el Muelle Fiscal de Quellón hasta la rampa de Chaitén. Preséntate 2 h antes.",
+      "en": "From southern Chiloé: Naviera Austral's Jacaf and Queulat from Quellón's Muelle Fiscal to the Chaitén ramp. Be there 2 h before departure.",
+      "pt": "Do sul de Chiloé: navios Jacaf e Queulat da Naviera Austral do Muelle Fiscal de Quellón até a rampa de Chaitén. Chegue 2 h antes."
+     },
+     "schedule": {
+      "es": "Desde ene 2027: Quellón→Chaitén mar 01:00, mié 10:00, sáb 01:00; Chaitén→Quellón mar 08:00, mié 16:00, sáb 08:00.",
+      "en": "From Jan 2027: Quellón→Chaitén Tue 01:00, Wed 10:00, Sat 01:00; Chaitén→Quellón Tue 08:00, Wed 16:00, Sat 08:00.",
+      "pt": "A partir de jan 2027: Quellón→Chaitén ter 01:00, qua 10:00, sáb 01:00; Chaitén→Quellón ter 08:00, qua 16:00, sáb 08:00."
+     },
+     "book": "https://www.navieraustral.cl/quellon-chaiten/",
+     "sources": [
+      "https://www.navieraustral.cl/quellon-chaiten/"
+     ],
+     "notes": "Alternative leg. The page is labelled 'Disponible Enero 2027'; December 2026 sailings not confirmed. Quellón pier coordinates approximate; sea path follows the OpenStreetMap ferry line.",
+     "alt": true
+    }
+   ],
+   "icon": "⛴️"
+  },
+  {
+   "id": "ferryChacabuco",
+   "name": {
+    "es": "Ferry a Puerto Chacabuco (vía Chiloé)",
+    "en": "Ferry to Puerto Chacabuco (via Chiloé)",
+    "pt": "Balsa até Puerto Chacabuco (via Chiloé)"
+   },
+   "summary": {
+    "es": "No hay ferry Puerto Montt–Chacabuco anunciado esta temporada (Navimag solo vende Puerto Natales). Se cruza a Chiloé y se toma la Ruta Cordillera en Quellón (≈28 h).",
+    "en": "No Puerto Montt–Chacabuco ferry is advertised this season (Navimag only sells Puerto Natales). Cross to Chiloé and take the Ruta Cordillera from Quellón (≈28 h).",
+    "pt": "Não há balsa Puerto Montt–Chacabuco anunciada nesta temporada (a Navimag só vende Puerto Natales). Cruze para Chiloé e pegue a Rota Cordillera em Quellón (≈28 h)."
+   },
+   "legs": [
+    {
+     "mode": "car",
+     "from": "Puerto Montt",
+     "to": "Pargua",
+     "km": 60,
+     "time": {
+      "es": "≈1 h",
+      "en": "≈1 h",
+      "pt": "≈1 h"
+     },
+     "path": [
+      [
+       -41.4693,
+       -72.9424
+      ],
+      [
+       -41.4641,
+       -72.9804
+      ],
+      [
+       -41.6044,
+       -73.2616
+      ],
+      [
+       -41.7489,
+       -73.3976
+      ],
+      [
+       -41.7928,
+       -73.459
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 5 Sur desde Puerto Montt hasta la rampa de Pargua, en el canal de Chacao.",
+      "en": "Route 5 south from Puerto Montt to the Pargua ramp on the Chacao Channel.",
+      "pt": "Rota 5 Sul de Puerto Montt até a rampa de Pargua, no canal de Chacao."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.transmarchilay.cl/",
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing (59.6 km)."
+    },
+    {
+     "mode": "ferry",
+     "from": "Pargua",
+     "to": "Chacao",
+     "km": 4,
+     "time": {
+      "es": "≈30 min",
+      "en": "≈30 min",
+      "pt": "≈30 min"
+     },
+     "path": [
+      [
+       -41.7928,
+       -73.459
+      ],
+      [
+       -41.8291,
+       -73.5156
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Transbordadores del canal de Chacao (Transmarchilay, 24 h todo el año, y Cruz del Sur). Sin reserva: se embarca por orden de llegada.",
+      "en": "Chacao Channel ferries (Transmarchilay, 24 h all year, and Cruz del Sur). No booking: first come, first served.",
+      "pt": "Balsas do canal de Chacao (Transmarchilay, 24 h o ano todo, e Cruz del Sur). Sem reserva: embarque por ordem de chegada."
+     },
+     "schedule": {
+      "es": "Servicio continuo 24/7; cruce de ≈30 min.",
+      "en": "Continuous 24/7 service; ≈30 min crossing.",
+      "pt": "Serviço contínuo 24/7; travessia de ≈30 min."
+     },
+     "book": null,
+     "sources": [
+      "https://www.transmarchilay.cl/",
+      "https://g5noticias.cl/?p=936763"
+     ],
+     "notes": "Transmarchilay summer fares 15 Dec 2026-28 Feb 2027: sedan CLP 22,000, SUV 23,500, motorcycle 16,000, bicycle 5,500. Cruz del Sur fares/hours not verified (its site redirects to another domain)."
+    },
+    {
+     "mode": "car",
+     "from": "Chacao",
+     "to": "Quellón",
+     "km": 191,
+     "time": {
+      "es": "≈3 h 15 min",
+      "en": "≈3 h 15 min",
+      "pt": "≈3 h 15 min"
+     },
+     "path": [
+      [
+       -41.8291,
+       -73.5156
+      ],
+      [
+       -41.9353,
+       -73.8317
+      ],
+      [
+       -42.2566,
+       -73.7029
+      ],
+      [
+       -42.5369,
+       -73.8302
+      ],
+      [
+       -42.779,
+       -73.7884
+      ],
+      [
+       -43.1222,
+       -73.6214
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Ruta 5 de norte a sur por Chiloé, vía Castro, hasta Quellón, puerto de salida de la Ruta Cordillera.",
+      "en": "Route 5 north to south across Chiloé, via Castro, to Quellón, departure port of the Ruta Cordillera.",
+      "pt": "Rota 5 de norte a sul por Chiloé, via Castro, até Quellón, porto de saída da Rota Cordillera."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.navieraustral.cl/ruta-cordillera/",
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing (191 km). Quellón pier coordinates approximate."
+    },
+    {
+     "mode": "ferry",
+     "from": "Quellón (Chiloé)",
+     "to": "Puerto Chacabuco",
+     "km": 410,
+     "time": {
+      "es": "≈28 h",
+      "en": "≈28 h",
+      "pt": "≈28 h"
+     },
+     "path": [
+      [
+       -43.1222,
+       -73.6214
+      ],
+      [
+       -43.8975,
+       -73.7464
+      ],
+      [
+       -43.7771,
+       -72.9521
+      ],
+      [
+       -44.7273,
+       -72.6805
+      ],
+      [
+       -45.1642,
+       -73.5223
+      ],
+      [
+       -45.4644,
+       -72.8252
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Ruta Cordillera de Naviera Austral (nave Queulat, subsidiada) con escalas en Melinka, Raúl Marín Balmaceda, Puerto Cisnes, Puerto Aguirre y otras caletas.",
+      "en": "Naviera Austral's subsidised Ruta Cordillera (ship Queulat) calling at Melinka, Raúl Marín Balmaceda, Puerto Cisnes, Puerto Aguirre and other ports.",
+      "pt": "Rota Cordillera da Naviera Austral (navio Queulat, subsidiada) com escalas em Melinka, Raúl Marín Balmaceda, Puerto Cisnes, Puerto Aguirre e outros portos."
+     },
+     "schedule": {
+      "es": "Quellón (Muelle Fiscal) mié y sáb 23:00. Regreso desde Chacabuco (Puerto Oxxean) lun 18:00 y vie 12:00. Duración ≈28 h.",
+      "en": "Quellón (Muelle Fiscal) Wed and Sat 23:00. Return from Chacabuco (Puerto Oxxean) Mon 18:00 and Fri 12:00. About 28 h.",
+      "pt": "Quellón (Muelle Fiscal) qua e sáb 23:00. Volta de Chacabuco (Puerto Oxxean) seg 18:00 e sex 12:00. Cerca de 28 h."
+     },
+     "book": "https://www.navieraustral.cl/ruta-cordillera/",
+     "sources": [
+      "https://www.navieraustral.cl/ruta-cordillera/",
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Aysen-2026V2.pdf",
+      "https://www.navimag.com/"
+     ],
+     "notes": "No validity dates on the operator page; listed as subsidised in DTPR's 2026 Aysén sheet. Full stop list: Melinka, Raúl Marín Balmaceda, Santo Domingo, Melimoyu, Puerto Gala, Puerto Cisnes, Puerto Gaviota, Puerto Aguirre. Navimag's site (season Oct 2026-Mar 2027) only sells Puerto Montt-Puerto Natales; no Puerto Montt-Puerto Chacabuco passenger service found. The official Aysén guide (2024) lists ~8 h for this route, inconsistent with the operator's 28 h. Sea path and km approximate (drawn through ports of call)."
+    },
+    {
+     "mode": "car",
+     "from": "Puerto Chacabuco",
+     "to": "Coyhaique",
+     "km": 81,
+     "time": {
+      "es": "≈1 h 15 min",
+      "en": "≈1 h 15 min",
+      "pt": "≈1 h 15 min"
+     },
+     "path": [
+      [
+       -45.4644,
+       -72.8252
+      ],
+      [
+       -45.3781,
+       -72.6046
+      ],
+      [
+       -45.3961,
+       -72.4787
+      ],
+      [
+       -45.4581,
+       -72.3787
+      ],
+      [
+       -45.505,
+       -72.1117
+      ],
+      [
+       -45.5712,
+       -72.0685
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Camino vía Puerto Aysén hasta Coyhaique, la capital regional, donde empieza el tramo piloto de la app.",
+      "en": "Road via Puerto Aysén to Coyhaique, the regional capital, where the app's pilot stretch begins.",
+      "pt": "Estrada via Puerto Aysén até Coyhaique, a capital regional, onde começa o trecho piloto do app."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://project-osrm.org/"
+     ],
+     "notes": "81 km per the official Aysén guide; OSRM gives 78 km, ~1 h 20 min."
+    }
+   ],
+   "icon": "🚢"
+  },
+  {
+   "id": "plane",
+   "name": {
+    "es": "En avión a Balmaceda (Coyhaique)",
+    "en": "Fly to Balmaceda (Coyhaique)",
+    "pt": "De avião até Balmaceda (Coyhaique)"
+   },
+   "summary": {
+    "es": "Lo más rápido: vuelo directo a Balmaceda (BBA), a 55 km de Coyhaique, y transfer o auto de arriendo. Para el norte de la ruta hay avionetas Puerto Montt–Chaitén.",
+    "en": "Fastest: a direct flight to Balmaceda (BBA), 55 km from Coyhaique, then a shuttle or rental car. For the northern section, small planes fly Puerto Montt–Chaitén.",
+    "pt": "O mais rápido: voo direto a Balmaceda (BBA), a 55 km de Coyhaique, e transfer ou carro alugado. Para o norte da rota há aviões pequenos Puerto Montt–Chaitén."
+   },
+   "legs": [
+    {
+     "mode": "plane",
+     "from": "Santiago (SCL)",
+     "to": "Balmaceda (BBA)",
+     "km": 1395,
+     "time": {
+      "es": "≈2 h–2 h 20 min",
+      "en": "≈2 h–2 h 20 min",
+      "pt": "≈2 h–2 h 20 min"
+     },
+     "path": [
+      [
+       -33.3893,
+       -70.79
+      ],
+      [
+       -45.9164,
+       -71.6866
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Vuelos directos de LATAM y Sky desde Santiago al aeropuerto de Balmaceda, que estrenó terminal nuevo en octubre de 2026.",
+      "en": "Direct LATAM and Sky flights from Santiago to Balmaceda airport, which opened a new terminal in October 2026.",
+      "pt": "Voos diretos da LATAM e da Sky de Santiago ao aeroporto de Balmaceda, que inaugurou um novo terminal em outubro de 2026."
+     },
+     "schedule": {
+      "es": "Diario. Sky agrega Santiago–Temuco–Balmaceda los viernes y domingos del 1 de enero al 14 de marzo de 2027.",
+      "en": "Daily. Sky adds Santiago–Temuco–Balmaceda on Fridays and Sundays from 1 January to 14 March 2027.",
+      "pt": "Diário. A Sky acrescenta Santiago–Temuco–Balmaceda às sextas e domingos de 1º de janeiro a 14 de março de 2027."
+     },
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://en.wikipedia.org/wiki/Balmaceda_Airport",
+      "https://www.aeroroutes.com/eng/260917-h21q27zcobba",
+      "https://www.emol.com/noticias/Economia/2026/10/13/1213952/apuesta-aysen-aeropuerto-balmaceda.html"
+     ],
+     "notes": "Flight time: official Aysén guide ~2 h; airline/other sources ~2 h 20 min. Exact daily frequencies not verified. JetSMART appears in some sources but Balmaceda is not among destinations on its Chilean site: unconfirmed. km = great-circle distance."
+    },
+    {
+     "mode": "plane",
+     "from": "Puerto Montt (PMC)",
+     "to": "Balmaceda (BBA)",
+     "km": 510,
+     "time": {
+      "es": "≈1 h",
+      "en": "≈1 h",
+      "pt": "≈1 h"
+     },
+     "path": [
+      [
+       -41.4436,
+       -73.0945
+      ],
+      [
+       -45.9164,
+       -71.6866
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Desde Puerto Montt (aeropuerto El Tepual) LATAM y Sky vuelan directo a Balmaceda; útil para ir por tierra y volver en avión.",
+      "en": "From Puerto Montt (El Tepual airport) LATAM and Sky fly direct to Balmaceda; handy for driving one way and flying the other.",
+      "pt": "De Puerto Montt (aeroporto El Tepual) LATAM e Sky voam direto a Balmaceda; útil para ir por terra e voltar de avião."
+     },
+     "schedule": {
+      "es": "Vuelos diarios; p. ej. el 16–17 dic 2026 salían de El Tepual Sky H2 1623 a las 11:28 y LATAM LA 285 a las 13:38.",
+      "en": "Daily flights; e.g. on 16–17 Dec 2026 Sky H2 1623 left El Tepual at 11:28 and LATAM LA 285 at 13:38.",
+      "pt": "Voos diários; ex.: em 16–17 dez 2026 saíam de El Tepual o Sky H2 1623 às 11:28 e o LATAM LA 285 às 13:38."
+     },
+     "book": null,
+     "sources": [
+      "https://aeropuertodepuertomontt.cl/en/vuelos",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Alternative origin. Times are a snapshot of the airport's live board, not a published timetable. km = great-circle distance.",
+     "alt": true
+    },
+    {
+     "mode": "bus",
+     "from": "Balmaceda (BBA)",
+     "to": "Coyhaique",
+     "km": 56,
+     "time": {
+      "es": "≈50 min",
+      "en": "≈50 min",
+      "pt": "≈50 min"
+     },
+     "path": [
+      [
+       -45.9164,
+       -71.6866
+      ],
+      [
+       -45.8336,
+       -71.8847
+      ],
+      [
+       -45.7829,
+       -71.9332
+      ],
+      [
+       -45.721,
+       -72.0447
+      ],
+      [
+       -45.6175,
+       -72.1034
+      ],
+      [
+       -45.5712,
+       -72.0685
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Transfer (minibús) o auto de arriendo en el aeropuerto; 56 km de camino pavimentado hasta Coyhaique.",
+      "en": "Shuttle minibus or rental car at the airport; 56 km of paved road to Coyhaique.",
+      "pt": "Transfer (micro-ônibus) ou carro alugado no aeroporto; 56 km de estrada asfaltada até Coyhaique."
+     },
+     "schedule": {
+      "es": "Transfers en el aeropuerto; ≈ $9.000 según la guía oficial de Aysén (2024), confirma el precio.",
+      "en": "Shuttles at the airport; ≈ CLP 9,000 per the official Aysén guide (2024), check the current price.",
+      "pt": "Transfers no aeroporto; ≈ CLP 9.000 segundo o guia oficial de Aysén (2024), confirme o preço."
+     },
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://concesiones.mop.gob.cl/uploads/sites/4/2026/08/Informe-Ejecutivo_Red-Aeroportuaria-Austral-junio2026.pdf"
+     ],
+     "notes": "MOP: airport 55 km SE of Coyhaique; Aysén guide: 56 km, 50 min, paved. Transfer price is from a 2024 guide."
+    },
+    {
+     "mode": "plane",
+     "from": "Puerto Montt (La Paloma)",
+     "to": "Chaitén (aeródromo)",
+     "km": 148,
+     "time": {
+      "es": "35–45 min",
+      "en": "35–45 min",
+      "pt": "35–45 min"
+     },
+     "path": [
+      [
+       -41.4545,
+       -72.9193
+      ],
+      [
+       -42.7819,
+       -72.8347
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Avionetas de Aerocord y Pewen desde el aeródromo La Paloma (Marcel Marchant) al aeródromo Nuevo Chaitén, 18 km al noroeste del pueblo. Cupos limitados.",
+      "en": "Small planes by Aerocord and Pewen from La Paloma (Marcel Marchant) aerodrome to Nuevo Chaitén aerodrome, 18 km northwest of town. Limited seats.",
+      "pt": "Aviões pequenos da Aerocord e da Pewen do aeródromo La Paloma (Marcel Marchant) ao aeródromo Nuevo Chaitén, 18 km a noroeste da cidade. Vagas limitadas."
+     },
+     "schedule": {
+      "es": "Aerocord: salidas diarias todo el año (horarios a consultar). Equipaje 15 kg; preséntate 1 h antes.",
+      "en": "Aerocord: daily departures all year (times on request). 15 kg baggage; check in 1 h before.",
+      "pt": "Aerocord: saídas diárias o ano todo (horários sob consulta). Bagagem de 15 kg; apresente-se 1 h antes."
+     },
+     "book": "https://ventasweb.aerocord.cl/index.html",
+     "sources": [
+      "https://www.aerocor.cl/vuelos-regulares",
+      "https://chile.travel/atractivos/chaiten/",
+      "https://en.wikipedia.org/wiki/Nuevo_Chait%C3%A9n_Airport",
+      "https://www.df.cl/regiones/los-lagos/empresas/nos-encontramos-con-deudas-heredadas-no-informadas-gobierno-salda-pago"
+     ],
+     "notes": "Alternative for the northern end of the route. Pewen's own schedule/website not found. Wikipedia: up to 12 flights/day in summer (both airlines). In June 2026 the MTT paid overdue subsidies to Pewen, Aerocord, Archipiélagos and Aereoregional and flagged continuity concerns. Arrival airfield (Nuevo Chaitén) not stated on airline sites. km = great-circle distance.",
+     "alt": true
+    }
+   ],
+   "icon": "✈️"
+  },
+  {
+   "id": "argentina",
+   "name": {
+    "es": "En auto por Argentina (sin barcazas)",
+    "en": "By car via Argentina (no ferries)",
+    "pt": "De carro pela Argentina (sem balsas)"
+   },
+   "summary": {
+    "es": "≈790 km de Puerto Montt a Villa Santa Lucía por Samoré, Bariloche, Esquel y Futaleufú, sin barcazas. Exige trámites de aduana, seguro para Argentina y respetar horarios de pasos.",
+    "en": "≈790 km from Puerto Montt to Villa Santa Lucía via Samoré, Bariloche, Esquel and Futaleufú, with no ferries. Needs customs paperwork, Argentine insurance and border opening hours.",
+    "pt": "≈790 km de Puerto Montt a Villa Santa Lucía por Samoré, Bariloche, Esquel e Futaleufú, sem balsas. Exige trâmites aduaneiros, seguro para a Argentina e horários de fronteira."
+   },
+   "legs": [
+    {
+     "mode": "car",
+     "from": "Puerto Montt",
+     "to": "Osorno",
+     "km": 109,
+     "time": {
+      "es": "≈1 h 20 min",
+      "en": "≈1 h 20 min",
+      "pt": "≈1 h 20 min"
+     },
+     "path": [
+      [
+       -41.4693,
+       -72.9424
+      ],
+      [
+       -41.1888,
+       -73.0709
+      ],
+      [
+       -41.1172,
+       -73.0632
+      ],
+      [
+       -40.8344,
+       -73.1729
+      ],
+      [
+       -40.5902,
+       -73.0978
+      ],
+      [
+       -40.5737,
+       -73.1358
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 5 hacia el norte, de Puerto Montt a Osorno.",
+      "en": "Route 5 north from Puerto Montt to Osorno.",
+      "pt": "Rota 5 rumo ao norte, de Puerto Montt a Osorno."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "Osorno",
+     "to": "Paso Cardenal Samoré (control Chile, Pajaritos)",
+     "km": 99,
+     "time": {
+      "es": "≈1 h 30 min",
+      "en": "≈1 h 30 min",
+      "pt": "≈1 h 30 min"
+     },
+     "path": [
+      [
+       -40.5737,
+       -73.1358
+      ],
+      [
+       -40.6295,
+       -72.697
+      ],
+      [
+       -40.7298,
+       -72.4743
+      ],
+      [
+       -40.7041,
+       -72.315
+      ],
+      [
+       -40.6547,
+       -72.2389
+      ],
+      [
+       -40.6617,
+       -72.1264
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 215 por Entre Lagos y el lago Puyehue hasta el complejo fronterizo chileno de Pajaritos. Paso apto para todo vehículo, a 1.305 m.",
+      "en": "Route 215 via Entre Lagos and Lake Puyehue to the Chilean border post at Pajaritos. Pass open to all vehicles, at 1,305 m.",
+      "pt": "Rota 215 por Entre Lagos e o lago Puyehue até o posto fronteiriço chileno de Pajaritos. Passo para todo tipo de veículo, a 1.305 m."
+     },
+     "schedule": {
+      "es": "Paso Cardenal Samoré: 08:00–19:00 desde el 6 sep 2026 (Centro de Frontera AR). Puede cerrar por nieve.",
+      "en": "Cardenal Samoré pass: 08:00–19:00 since 6 Sep 2026 (Argentine border centre). May close for snow.",
+      "pt": "Passo Cardenal Samoré: 08:00–19:00 desde 6 set 2026 (Centro de Fronteira AR). Pode fechar por neve."
+     },
+     "book": "https://www.aduana.cl/solicitud-de-permiso-para-ingreso-o-salida-temporal-de-vehiculo-desde-y/aduana/2019-08-05/123824.html",
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/loslagos/paso-cardenal-samore/",
+      "https://www.argentina.gob.ar/interior/centros-de-frontera/cardenal-samore",
+      "https://www.anbariloche.com.ar/noticias/2026/09/04/116201-el-paso-cardenal-samore-modifica-su-horario-desde-este-domingo",
+      "https://www.aduana.cl/solicitud-de-permiso-para-ingreso-o-salida-temporal-de-vehiculo-desde-y/aduana/2019-08-05/123824.html",
+      "https://www.aduana.cl/autorizacion-aduanera-para-la-salida-temporal-de-vehiculos-renta-car/aduana/2019-08-05/171421.html",
+      "https://www.pasosfronterizos.gob.cl/preguntas-frecuentes/",
+      "https://www.sag.gob.cl/ambitos-de-accion/declaracion-jurada-sag-de-ingreso-chile"
+     ],
+     "notes": "Paperwork, Chilean-plated car: ID/passport, ownership papers (padrón), third-party liability insurance valid in Argentina, and the free Aduanas 'Formulario Único' (pre-register online at aduana.cl; valid 90 days). Driver not the owner: notarised authorisation from the owner. Rental car: the rental company must issue Aduanas' 'FU rent a car' (rental contract + valid international insurance + notarised authorisation if the owner is not the rental company); arrange days ahead. Foreigners: valid passport; on re-entering Chile everyone files the SAG-Aduana sworn declaration (www.ingresoachile.cl or paper). Hours: Argentine Migraciones' list still shows 9-18 h (undated); the Argentine border-centre page and press give 8-19 h."
+    },
+    {
+     "mode": "car",
+     "from": "Paso Cardenal Samoré",
+     "to": "San Carlos de Bariloche",
+     "km": 147,
+     "time": {
+      "es": "≈2 h 30 min más trámites",
+      "en": "≈2 h 30 min plus border formalities",
+      "pt": "≈2 h 30 min mais trâmites"
+     },
+     "path": [
+      [
+       -40.6617,
+       -72.1264
+      ],
+      [
+       -40.7486,
+       -71.8708
+      ],
+      [
+       -40.6887,
+       -71.6994
+      ],
+      [
+       -41.025,
+       -71.3333
+      ],
+      [
+       -41.0325,
+       -71.1532
+      ],
+      [
+       -41.1335,
+       -71.3102
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Cruce del paso y control argentino; bajada a Villa La Angostura por la RN 231 y luego a Bariloche bordeando el lago Nahuel Huapi.",
+      "en": "Cross the pass and Argentine control; descend to Villa La Angostura on RN 231, then around Lake Nahuel Huapi to Bariloche.",
+      "pt": "Cruze o passo e o controle argentino; desça a Villa La Angostura pela RN 231 e siga contornando o lago Nahuel Huapi até Bariloche."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.argentina.gob.ar/interior/centros-de-frontera/cardenal-samore",
+      "https://project-osrm.org/"
+     ],
+     "notes": "Path and distance from OSRM routing. Argentine control at about -40.729, -71.809; the summit/border at -40.712, -71.944 (Argentine border-centre page)."
+    },
+    {
+     "mode": "car",
+     "from": "San Carlos de Bariloche",
+     "to": "El Bolsón",
+     "km": 121,
+     "time": {
+      "es": "≈1 h 45 min",
+      "en": "≈1 h 45 min",
+      "pt": "≈1 h 45 min"
+     },
+     "path": [
+      [
+       -41.1335,
+       -71.3102
+      ],
+      [
+       -41.2694,
+       -71.497
+      ],
+      [
+       -41.6997,
+       -71.4346
+      ],
+      [
+       -41.7447,
+       -71.4766
+      ],
+      [
+       -41.8385,
+       -71.4192
+      ],
+      [
+       -41.9649,
+       -71.5348
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta Nacional 40 hacia el sur hasta El Bolsón.",
+      "en": "National Route 40 south to El Bolsón.",
+      "pt": "Rota Nacional 40 rumo ao sul até El Bolsón."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "El Bolsón",
+     "to": "Esquel",
+     "km": 164,
+     "time": {
+      "es": "≈2 h",
+      "en": "≈2 h",
+      "pt": "≈2 h"
+     },
+     "path": [
+      [
+       -41.9649,
+       -71.5348
+      ],
+      [
+       -42.2919,
+       -71.3534
+      ],
+      [
+       -42.3487,
+       -71.1087
+      ],
+      [
+       -42.6972,
+       -71.0095
+      ],
+      [
+       -42.9275,
+       -71.1681
+      ],
+      [
+       -42.9136,
+       -71.3136
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Sigue por la Ruta Nacional 40 hasta Esquel.",
+      "en": "Continue on National Route 40 to Esquel.",
+      "pt": "Siga pela Rota Nacional 40 até Esquel."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "Esquel",
+     "to": "Trevelin",
+     "km": 25,
+     "time": {
+      "es": "≈25 min",
+      "en": "≈25 min",
+      "pt": "≈25 min"
+     },
+     "path": [
+      [
+       -42.9136,
+       -71.3136
+      ],
+      [
+       -42.946,
+       -71.3833
+      ],
+      [
+       -43.0792,
+       -71.4641
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Tramo corto hasta Trevelin, último pueblo argentino antes del paso Futaleufú.",
+      "en": "Short drive to Trevelin, the last Argentine town before the Futaleufú pass.",
+      "pt": "Trecho curto até Trevelin, última cidade argentina antes do passo Futaleufú."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance/time from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "Trevelin",
+     "to": "Paso Futaleufú",
+     "km": 40,
+     "time": {
+      "es": "≈50 min",
+      "en": "≈50 min",
+      "pt": "≈50 min"
+     },
+     "path": [
+      [
+       -43.0792,
+       -71.4641
+      ],
+      [
+       -43.1109,
+       -71.4638
+      ],
+      [
+       -43.1342,
+       -71.4342
+      ],
+      [
+       -43.2009,
+       -71.5598
+      ],
+      [
+       -43.1808,
+       -71.6176
+      ],
+      [
+       -43.1766,
+       -71.7577
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Camino al paso Futaleufú (solo vehículos menores y buses, a 335 m); control chileno en El Límite.",
+      "en": "Road to the Futaleufú pass (cars and buses only, at 335 m); Chilean control at El Límite.",
+      "pt": "Estrada até o passo Futaleufú (só veículos leves e ônibus, a 335 m); controle chileno em El Límite."
+     },
+     "schedule": {
+      "es": "Horario no confirmado: Migraciones AR indica 8–18 h; otras fuentes 9–20 h. Verifica antes de viajar.",
+      "en": "Hours unconfirmed: Argentine Migraciones lists 8–18 h; other sources 9–20 h. Check before travelling.",
+      "pt": "Horário não confirmado: Migraciones AR indica 8–18 h; outras fontes 9–20 h. Verifique antes de viajar."
+     },
+     "book": null,
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/loslagos/paso-futaleufu/",
+      "https://www.argentina.gob.ar/interior/migraciones/pasos-internacionales"
+     ],
+     "notes": "Same paperwork as at Samoré. Interpatagonia/Ruta0 show 09:00-20:00 (undated). Distance/time from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "Paso Futaleufú",
+     "to": "Futaleufú",
+     "km": 10,
+     "time": {
+      "es": "≈15 min",
+      "en": "≈15 min",
+      "pt": "≈15 min"
+     },
+     "path": [
+      [
+       -43.1766,
+       -71.7577
+      ],
+      [
+       -43.1926,
+       -71.8216
+      ],
+      [
+       -43.1858,
+       -71.8667
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Del complejo fronterizo al pueblo de Futaleufú por la Ruta 231.",
+      "en": "From the border post to Futaleufú town on Route 231.",
+      "pt": "Do posto de fronteira à cidade de Futaleufú pela Rota 231."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/loslagos/paso-futaleufu/",
+      "https://project-osrm.org/"
+     ],
+     "notes": "Distance from OSRM routing."
+    },
+    {
+     "mode": "car",
+     "from": "Futaleufú",
+     "to": "Villa Santa Lucía",
+     "km": 76,
+     "time": {
+      "es": "≈1 h 30 min–2 h",
+      "en": "≈1 h 30 min–2 h",
+      "pt": "≈1 h 30 min–2 h"
+     },
+     "path": [
+      [
+       -43.1858,
+       -71.8667
+      ],
+      [
+       -43.201,
+       -71.9101
+      ],
+      [
+       -43.3804,
+       -72.0899
+      ],
+      [
+       -43.4857,
+       -72.1081
+      ],
+      [
+       -43.3826,
+       -72.283
+      ],
+      [
+       -43.4131,
+       -72.3663
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Ruta 231 (ripio consolidado y asfalto) hasta la Carretera Austral en Villa Santa Lucía; desde ahí, Ruta 7 al norte (Chaitén) o al sur (Coyhaique).",
+      "en": "Route 231 (consolidated gravel and asphalt) to the Carretera Austral at Villa Santa Lucía; then Route 7 north (Chaitén) or south (Coyhaique).",
+      "pt": "Rota 231 (cascalho consolidado e asfalto) até a Carretera Austral em Villa Santa Lucía; dali, Rota 7 ao norte (Chaitén) ou ao sul (Coyhaique)."
+     },
+     "schedule": null,
+     "book": null,
+     "sources": [
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://project-osrm.org/"
+     ],
+     "notes": "Surface per the official Aysén guide (Futaleufú access). OSRM: 76 km, ~1 h 36 min. Whole drive Puerto Montt-Coyhaique via this route ~1,090 km (OSRM)."
+    },
+    {
+     "mode": "car",
+     "from": "Paso Huemules",
+     "to": "Coyhaique",
+     "km": 57,
+     "time": {
+      "es": "≈1 h",
+      "en": "≈1 h",
+      "pt": "≈1 h"
+     },
+     "path": [
+      [
+       -45.9108,
+       -71.6866
+      ],
+      [
+       -45.8336,
+       -71.8847
+      ],
+      [
+       -45.7829,
+       -71.9332
+      ],
+      [
+       -45.721,
+       -72.0447
+      ],
+      [
+       -45.6175,
+       -72.1034
+      ],
+      [
+       -45.5712,
+       -72.0685
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Entrada desde Argentina directo a Coyhaique: complejo Huemules junto a Balmaceda y luego asfalto hasta la ciudad.",
+      "en": "Entry from Argentina straight to Coyhaique: Huemules border post next to Balmaceda, then asphalt to the city.",
+      "pt": "Entrada da Argentina direto a Coyhaique: posto Huemules junto a Balmaceda e depois asfalto até a cidade."
+     },
+     "schedule": {
+      "es": "08:00–21:00 (SAG Aysén, dic 2026; Migraciones AR también 8–21 h). Apto para todo tipo de vehículos.",
+      "en": "08:00–21:00 (SAG Aysén, Dec 2026; Argentine Migraciones also 8–21 h). Open to all vehicle types.",
+      "pt": "08:00–21:00 (SAG Aysén, dez 2026; Migraciones AR também 8–21 h). Para todo tipo de veículo."
+     },
+     "book": null,
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/aysen/paso-huemules/",
+      "https://cholilaonline.ar/2026/12/nuevos-horarios-pasos-fronterizos-chile-viajeros-chubut.html",
+      "https://www.argentina.gob.ar/interior/migraciones/pasos-internacionales",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Alternative entry. Official coordinates from pasosfronterizos.gob.cl. Same paperwork as at Samoré. Guide: 55 km, asphalt, ~1 h.",
+     "alt": true
+    },
+    {
+     "mode": "car",
+     "from": "Paso Coyhaique (Coyhaique Alto)",
+     "to": "Coyhaique",
+     "km": 43,
+     "time": {
+      "es": "≈1 h 30 min",
+      "en": "≈1 h 30 min",
+      "pt": "≈1 h 30 min"
+     },
+     "path": [
+      [
+       -45.4808,
+       -71.6037
+      ],
+      [
+       -45.5132,
+       -71.7392
+      ],
+      [
+       -45.5255,
+       -71.8713
+      ],
+      [
+       -45.5652,
+       -71.9617
+      ],
+      [
+       -45.5712,
+       -72.0685
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Entrada por el complejo Coyhaique Alto, 45 km al este de Coyhaique, por camino de ripio consolidado.",
+      "en": "Entry via the Coyhaique Alto border post, 45 km east of Coyhaique, on consolidated gravel road.",
+      "pt": "Entrada pelo posto Coyhaique Alto, 45 km a leste de Coyhaique, por estrada de cascalho consolidado."
+     },
+     "schedule": {
+      "es": "08:00–21:00 (SAG Aysén, dic 2026). Apto para todo tipo de vehículos.",
+      "en": "08:00–21:00 (SAG Aysén, Dec 2026). Open to all vehicle types.",
+      "pt": "08:00–21:00 (SAG Aysén, dez 2026). Para todo tipo de veículo."
+     },
+     "book": null,
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/aysen/paso-coyhaique/",
+      "https://cholilaonline.ar/2026/12/nuevos-horarios-pasos-fronterizos-chile-viajeros-chubut.html",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Alternative entry. Guide: 45 km, gravel, ~1.5 h; OSRM 42.6 km. Hours reported by an Argentine outlet citing SAG Aysén; no start/end date.",
+     "alt": true
+    },
+    {
+     "mode": "car",
+     "from": "Los Antiguos (AR)",
+     "to": "Chile Chico (Paso Río Jeinimeni)",
+     "km": 15,
+     "time": {
+      "es": "≈20 min más trámites",
+      "en": "≈20 min plus border formalities",
+      "pt": "≈20 min mais trâmites"
+     },
+     "path": [
+      [
+       -46.5503,
+       -71.6268
+      ],
+      [
+       -46.5596,
+       -71.6547
+      ],
+      [
+       -46.5868,
+       -71.6668
+      ],
+      [
+       -46.5639,
+       -71.6714
+      ],
+      [
+       -46.5397,
+       -71.7246
+      ]
+     ],
+     "approx": false,
+     "text": {
+      "es": "Entrada por el sur: paso Río Jeinimeni, a 4 km de Chile Chico; luego Ruta 265 por el lago General Carrera o barcaza a Puerto Ibáñez.",
+      "en": "Southern entry: Río Jeinimeni pass, 4 km from Chile Chico; then Route 265 around Lake General Carrera or the ferry to Puerto Ibáñez.",
+      "pt": "Entrada pelo sul: passo Río Jeinimeni, a 4 km de Chile Chico; depois a Rota 265 pelo lago General Carrera ou a balsa até Puerto Ibáñez."
+     },
+     "schedule": {
+      "es": "08:00–20:00 (SAG Aysén, dic 2026; Migraciones AR indica 9–20 h).",
+      "en": "08:00–20:00 (SAG Aysén, Dec 2026; Argentine Migraciones lists 9–20 h).",
+      "pt": "08:00–20:00 (SAG Aysén, dez 2026; Migraciones AR indica 9–20 h)."
+     },
+     "book": null,
+     "sources": [
+      "https://www.pasosfronterizos.gob.cl/complejos-fronterizos/aysen/paso-rio-jeinemeni/",
+      "https://cholilaonline.ar/2026/12/nuevos-horarios-pasos-fronterizos-chile-viajeros-chubut.html",
+      "https://www.argentina.gob.ar/interior/migraciones/pasos-internacionales",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf",
+      "https://www.navieraustral.cl/lago-general-carrera/"
+     ],
+     "notes": "Alternative entry. Chilean post coordinates are official. Chile Chico-Puerto Ibáñez ferry is listed by Naviera Austral ('Lago General Carrera'); its timetable was not checked.",
+     "alt": true
+    }
+   ],
+   "icon": "🇦🇷"
+  },
+  {
+   "id": "bus",
+   "name": {
+    "es": "En bus",
+    "en": "By bus",
+    "pt": "De ônibus"
+   },
+   "summary": {
+    "es": "Bus subsidiado Puerto Montt–Chaitén con las barcazas de la Ruta Bimodal, o buses de temporada a Coyhaique por Argentina. Confirma horarios en el terminal.",
+    "en": "Subsidised Puerto Montt–Chaitén bus using the Ruta Bimodal ferries, or seasonal buses to Coyhaique via Argentina. Confirm times at the bus station.",
+    "pt": "Ônibus subsidiado Puerto Montt–Chaitén com as balsas da Rota Bimodal, ou ônibus de temporada a Coyhaique pela Argentina. Confirme horários no terminal."
+   },
+   "legs": [
+    {
+     "mode": "bus",
+     "from": "Puerto Montt (terminal de buses)",
+     "to": "Chaitén",
+     "km": 205,
+     "time": {
+      "es": "≈10–12 h",
+      "en": "≈10–12 h",
+      "pt": "≈10–12 h"
+     },
+     "path": [
+      [
+       -41.4771,
+       -72.9494
+      ],
+      [
+       -41.6913,
+       -72.6421
+      ],
+      [
+       -41.9716,
+       -72.4715
+      ],
+      [
+       -42.4886,
+       -72.4365
+      ],
+      [
+       -42.5587,
+       -72.604
+      ],
+      [
+       -42.9165,
+       -72.7084
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Servicio terrestre subsidiado Chaitén–Puerto Montt (contrato histórico de Kemel Bus) que cruza en las barcazas de La Arena y de la Ruta Bimodal.",
+      "en": "Subsidised Chaitén–Puerto Montt land service (historically contracted to Kemel Bus) that crosses on the La Arena and Ruta Bimodal ferries.",
+      "pt": "Serviço terrestre subsidiado Chaitén–Puerto Montt (contrato histórico da Kemel Bus) que cruza nas balsas de La Arena e da Rota Bimodal."
+     },
+     "schedule": {
+      "es": "Horario 2026-27 no confirmado (la web de Kemelbus no mostraba datos). Guías antiguas: un bus diario, ≈07:00, 10–12 h.",
+      "en": "2026-27 timetable unconfirmed (Kemelbus website showed no data). Older guides: one bus daily, ≈07:00, 10–12 h.",
+      "pt": "Horário 2026-27 não confirmado (o site da Kemelbus não mostrava dados). Guias antigos: um ônibus diário, ≈07:00, 10–12 h."
+     },
+     "book": null,
+     "sources": [
+      "https://dtpr.gob.cl/wp-content/uploads/2026/04/Ficha-Los-Lagos-2026v2.pdf",
+      "https://www.interior.gob.cl/transparencia/doc/ActosTerceros/1/1296931.pdf",
+      "https://www.barcazas.cl/informacion-de-ruta/",
+      "https://www.moontravelguides.com/travel/planning/getting-to-puerto-montt-air-land-sea/",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "DTPR's 2026 Los Lagos sheet lists a subsidised land service 'Chaitén - Puerto Montt' (CTA0318) without naming the operator; a 2013 Intendencia resolution names Kemel Bus Ltda. Somarco fares do not apply to passengers of subsidised buses. 205 km = official Puerto Montt-Chaitén distance. Moon: 12 h; another guide (Sygic): 10 h, 07:00. Path drawn through La Arena, Hornopirén, Leptepú and Caleta Gonzalo. Ask at Puerto Montt bus terminal (Av. Diego Portales)."
+    },
+    {
+     "mode": "bus",
+     "from": "Puerto Montt",
+     "to": "Coyhaique (vía Argentina)",
+     "km": 1090,
+     "time": {
+      "es": "20 h o más",
+      "en": "20 h or more",
+      "pt": "20 h ou mais"
+     },
+     "path": [
+      [
+       -41.4771,
+       -72.9494
+      ],
+      [
+       -40.5737,
+       -73.1358
+      ],
+      [
+       -41.1335,
+       -71.3102
+      ],
+      [
+       -42.9136,
+       -71.3136
+      ],
+      [
+       -45.5712,
+       -72.0685
+      ]
+     ],
+     "approx": true,
+     "text": {
+      "es": "Buses de baja frecuencia que cruzan por Argentina. En ene–feb 2026 Pullman Austral operó Punta Arenas–Coyhaique–Puerto Montt; no confirmado para 2026-27.",
+      "en": "Low-frequency buses crossing through Argentina. In Jan–Feb 2026 Pullman Austral ran Punta Arenas–Coyhaique–Puerto Montt; not confirmed for 2026-27.",
+      "pt": "Ônibus de baixa frequência que cruzam pela Argentina. Em jan–fev 2026 a Pullman Austral operou Punta Arenas–Coyhaique–Puerto Montt; não confirmado para 2026-27."
+     },
+     "schedule": {
+      "es": "Sin horario confirmado para 2026-27; consulta en los terminales de buses de Puerto Montt y Coyhaique.",
+      "en": "No confirmed 2026-27 timetable; ask at the Puerto Montt and Coyhaique bus terminals.",
+      "pt": "Sem horário confirmado para 2026-27; consulte nos terminais de ônibus de Puerto Montt e Coyhaique."
+     },
+     "book": null,
+     "sources": [
+      "https://www.diarioregionalaysen.cl/noticia/actualidad/2026/01/empresa-de-buses-anuncia-nueva-ruta-que-conectara-coyhaique-punta-arenas-y-puerto-montt",
+      "https://portalpatagonia.cl/coyhaique",
+      "https://www.moontravelguides.com/travel/planning/getting-to-puerto-montt-air-land-sea/",
+      "https://mantenedores.aysenpatagonia.cl/uploads/biblioteca/6748d4696d174.pdf"
+     ],
+     "notes": "Pullman Austral (Jan 2026): semi-cama, CLP 85,000, 'trayecto completo hasta Puerto Montt' ~32 h, stop at Caleta Olivia (AR), ran through February 2026. Moon (undated): Trans Austral Sunday 11:00 via Argentina (~21 h); Queilen Bus Mon/Wed/Fri noon (~22 h) - Coyhaique is not on Queilen's current website. Border crossing used not confirmed; km is a road-routing estimate via Samoré-Bariloche-Esquel-Futaleufú. Path approximate.",
+     "alt": true
+    }
+   ],
+   "icon": "🚌"
+  }
+ ],
  "tips": {
-  "es": [],
-  "en": [],
-  "pt": []
+  "es": [
+   "En enero y febrero compra con anticipación la Ruta Bimodal (barcazas.cl) y los ferries de Naviera Austral; en Hornopirén preséntate 2 h antes. La barcaza La Arena–Puelche no se reserva.",
+   "Carga combustible en Puerto Montt, Hornopirén o Chaitén: hay pocas estaciones de servicio. Lleva al menos un neumático de repuesto.",
+   "Lleva efectivo: hay cajeros en Hornopirén y Chaitén, pero no en Caleta Gonzalo.",
+   "Gran parte de la Carretera Austral es de ripio: maneja despacio. Se recomienda 4x4; con 4x2, extrema precauciones, sobre todo en invierno.",
+   "¿Cruzas a Argentina? Lleva seguro de responsabilidad civil válido allá y el formulario de Aduanas; con auto arrendado, pide el permiso a la rentadora con días de anticipación.",
+   "En diciembre y enero en Coyhaique hay luz de ~06:00 a ~21:30, pero planifica llegar de día: barcazas y vuelos dependen del clima."
+  ],
+  "en": [
+   "In January and February buy the Ruta Bimodal (barcazas.cl) and Naviera Austral ferries in advance; be at Hornopirén 2 h early. The La Arena–Puelche ferry takes no bookings.",
+   "Refuel in Puerto Montt, Hornopirén or Chaitén: filling stations are scarce. Carry at least one spare tyre.",
+   "Carry cash: there are ATMs in Hornopirén and Chaitén, but none at Caleta Gonzalo.",
+   "Much of the Carretera Austral is gravel: drive slowly. A 4x4 is recommended; with a 4x2 take extra care, especially in winter.",
+   "Crossing into Argentina? Bring liability insurance valid there and the customs form; for a rental car, ask the company for the permit several days ahead.",
+   "In December and January Coyhaique has light from ~06:00 to ~21:30, but plan to arrive in daylight: ferries and flights depend on the weather."
+  ],
+  "pt": [
+   "Em janeiro e fevereiro compre com antecedência a Rota Bimodal (barcazas.cl) e as balsas da Naviera Austral; em Hornopirén chegue 2 h antes. A balsa La Arena–Puelche não tem reserva.",
+   "Abasteça em Puerto Montt, Hornopirén ou Chaitén: há poucos postos. Leve pelo menos um pneu sobressalente.",
+   "Leve dinheiro em espécie: há caixas eletrônicos em Hornopirén e Chaitén, mas não em Caleta Gonzalo.",
+   "Grande parte da Carretera Austral é de cascalho: dirija devagar. Recomenda-se 4x4; com 4x2, redobre o cuidado, sobretudo no inverno.",
+   "Vai cruzar para a Argentina? Leve seguro de responsabilidade civil válido lá e o formulário da Aduana; com carro alugado, peça a autorização à locadora com dias de antecedência.",
+   "Em dezembro e janeiro Coyhaique tem luz das ~06:00 às ~21:30, mas planeje chegar de dia: balsas e voos dependem do clima."
+  ]
  },
  "videos": [
   {

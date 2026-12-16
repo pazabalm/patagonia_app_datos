@@ -1,0 +1,245 @@
+{
+ "updated": "2026-12-16T20:30:00Z",
+ "ui": {
+  "es": {
+   "menu": "Pesca",
+   "hello": "Pesca en la Patagonia",
+   "t1": "Explora la",
+   "t2": "mejor",
+   "t3": "pesca",
+   "spots": "Mejores lugares",
+   "viewAll": "Ver en el mapa",
+   "map": "Mapa de pesca",
+   "species": "Especies",
+   "gear": "Moscas y señuelos",
+   "rules": "Temporada, licencia y reglas",
+   "licence": "Sacar la licencia de pesca",
+   "videos": "Videos de pesca",
+   "river": "Río",
+   "lake": "Lago",
+   "months": "Mejor época",
+   "access": "Acceso",
+   "spotRules": "Reglas del lugar",
+   "techniques": "Técnicas",
+   "tech": {
+    "fly": "Mosca",
+    "spinning": "Spinning",
+    "trolling": "Curricán"
+   },
+   "origin": {
+    "native": "Nativa",
+    "introduced": "Introducida"
+   },
+   "pending": "Estamos verificando lugares, especies, temporada y reglas de pesca con Sernapesca y otras fuentes oficiales. Aparecerán aquí en la próxima actualización.",
+   "note": "Reglas y temporada según Sernapesca y Subpesca; cambian entre temporadas: confírmalas antes de pescar.",
+   "kind": {
+    "dry": "Mosca seca",
+    "nymph": "Ninfa",
+    "streamer": "Streamer",
+    "lure": "Señuelo"
+   }
+  },
+  "en": {
+   "menu": "Fishing",
+   "hello": "Fishing in Patagonia",
+   "t1": "Explore the",
+   "t2": "best",
+   "t3": "fishing",
+   "spots": "Best spots",
+   "viewAll": "See on the map",
+   "map": "Fishing map",
+   "species": "Species",
+   "gear": "Flies and lures",
+   "rules": "Season, licence and rules",
+   "licence": "Get the fishing licence",
+   "videos": "Fishing videos",
+   "river": "River",
+   "lake": "Lake",
+   "months": "Best time",
+   "access": "Access",
+   "spotRules": "Local rules",
+   "techniques": "Techniques",
+   "tech": {
+    "fly": "Fly",
+    "spinning": "Spinning",
+    "trolling": "Trolling"
+   },
+   "origin": {
+    "native": "Native",
+    "introduced": "Introduced"
+   },
+   "pending": "We are checking spots, species, season and fishing rules with Sernapesca and other official sources. They will appear here in the next update.",
+   "note": "Rules and season from Sernapesca and Subpesca; they change between seasons: check them before you fish.",
+   "kind": {
+    "dry": "Dry fly",
+    "nymph": "Nymph",
+    "streamer": "Streamer",
+    "lure": "Lure"
+   }
+  },
+  "pt": {
+   "menu": "Pesca",
+   "hello": "Pesca na Patagônia",
+   "t1": "Explore a",
+   "t2": "melhor",
+   "t3": "pesca",
+   "spots": "Melhores lugares",
+   "viewAll": "Ver no mapa",
+   "map": "Mapa de pesca",
+   "species": "Espécies",
+   "gear": "Moscas e iscas",
+   "rules": "Temporada, licença e regras",
+   "licence": "Tirar a licença de pesca",
+   "videos": "Vídeos de pesca",
+   "river": "Rio",
+   "lake": "Lago",
+   "months": "Melhor época",
+   "access": "Acesso",
+   "spotRules": "Regras do lugar",
+   "techniques": "Técnicas",
+   "tech": {
+    "fly": "Fly",
+    "spinning": "Spinning",
+    "trolling": "Corrico"
+   },
+   "origin": {
+    "native": "Nativa",
+    "introduced": "Introduzida"
+   },
+   "pending": "Estamos verificando lugares, espécies, temporada e regras de pesca com o Sernapesca e outras fontes oficiais. Vão aparecer aqui na próxima atualização.",
+   "note": "Regras e temporada segundo Sernapesca e Subpesca; mudam entre temporadas: confirme antes de pescar.",
+   "kind": {
+    "dry": "Mosca seca",
+    "nymph": "Ninfa",
+    "streamer": "Streamer",
+    "lure": "Isca"
+   }
+  }
+ },
+ "spots": [],
+ "species": [],
+ "gear": [],
+ "rules": null,
+ "videos": [
+  {
+   "id": "HSOnHtXltf8",
+   "title": "Chile Mejores Lugares Pesca con Mosca Patagonia Futalelfú Coyhaique Cochrane Aysén Aguas Arriba",
+   "channel": "Aguas Arriba ESPN",
+   "topic": "overview",
+   "spot": null,
+   "about": {
+    "es": "Recopilación del programa Aguas Arriba (ESPN) con los mejores destinos de pesca con mosca de su gira por Futaleufú, Coyhaique, Cochrane y Aysén.",
+    "en": "A compilation from ESPN's Aguas Arriba showing the best fly-fishing spots from its tour of Futaleufú, Coyhaique, Cochrane and Aysén.",
+    "pt": "Compilação do programa Aguas Arriba (ESPN) com os melhores destinos de pesca com mosca da sua viagem por Futaleufú, Coyhaique, Cochrane e Aysén."
+   }
+  },
+  {
+   "id": "qVlErVCiB6E",
+   "title": "¡Obtén tu licencia para pesca recreativa! #ChileAtiende #Shorts",
+   "channel": "ChileAtiende",
+   "topic": "licence",
+   "spot": null,
+   "about": {
+    "es": "Video corto oficial de ChileAtiende que explica cómo obtener la licencia de pesca recreativa.",
+    "en": "A short official ChileAtiende video on how to get the recreational fishing licence.",
+    "pt": "Vídeo curto oficial do ChileAtiende sobre como obter a licença de pesca recreativa."
+   }
+  },
+  {
+   "id": "-XXfFbb9Gcg",
+   "title": "Alto Al Didymo",
+   "channel": "Sernapesca",
+   "topic": "didymo",
+   "spot": null,
+   "about": {
+    "es": "Video oficial de Sernapesca: quita los restos de alga, desinfecta tu equipo y sécalo 48 horas para frenar el didymo.",
+    "en": "Official Sernapesca video: remove any algae, disinfect your gear and dry it for 48 hours to stop didymo spreading.",
+    "pt": "Vídeo oficial do Sernapesca: remova restos de alga, desinfete o equipamento e seque-o por 48 horas para conter o didymo."
+   }
+  },
+  {
+   "id": "0tpy3RJeZS0",
+   "title": "Yelcho Chile FlyfishingTour pescando “El límite” del Río Futaleufu junto a Matapiojo Lodge T:15 E:5",
+   "channel": "Aguas Arriba ESPN",
+   "topic": "futaleufu-palena",
+   "spot": "Río Futaleufú",
+   "about": {
+    "es": "Pesca con mosca en el sector El Límite del río Futaleufú, junto a la frontera, con Matapiojo Lodge.",
+    "en": "Fly fishing the El Límite stretch of the Futaleufú River, by the border, with Matapiojo Lodge.",
+    "pt": "Pesca com mosca no trecho El Límite do rio Futaleufú, junto à fronteira, com o Matapiojo Lodge."
+   }
+  },
+  {
+   "id": "uoVV2f-HCcQ",
+   "title": "Pesca en Lago Yelcho Fly Fishing Tour Patagonia Chile junto a Matapiojo Lodge Aguas Arriba ESPN",
+   "channel": "Aguas Arriba ESPN",
+   "topic": "futaleufu-palena",
+   "spot": "Lago Yelcho",
+   "about": {
+    "es": "Navegando por el río Yelcho hacia el lago Yelcho en noviembre, pescando truchas que comen escarabajos.",
+    "en": "Boating down the Yelcho River to Lake Yelcho in November, fishing for trout that are eating beetles.",
+    "pt": "Navegando pelo rio Yelcho até o lago Yelcho em novembro, pescando trutas que comem besouros."
+   }
+  },
+  {
+   "id": "kbYNP032dXE",
+   "title": "Mañihuales Ecolodge | Puerta norte de la pesca con mosca en Aysén",
+   "channel": "Emerger del Pescador",
+   "topic": "overview",
+   "spot": "Río Mañihuales",
+   "about": {
+    "es": "Comienzo de temporada en un glamping a orillas del río Mañihuales, la puerta norte de la pesca con mosca en Aysén.",
+    "en": "Opening the season at a glamping lodge on the Mañihuales River, the northern gateway to fly fishing in Aysén.",
+    "pt": "Abertura da temporada num glamping às margens do rio Mañihuales, a porta norte da pesca com mosca em Aysén."
+   }
+  },
+  {
+   "id": "nyrYN6phSP8",
+   "title": "Gran dia de Pesca Otoñal en el río Simpson // Patagonia 2023",
+   "channel": "Saltomiko Flyfishing",
+   "topic": "simpson",
+   "spot": "Río Simpson",
+   "about": {
+    "es": "Un día de pesca con mosca en otoño en la parte baja del río Simpson, cerca de Coyhaique, con el río crecido por las lluvias.",
+    "en": "An autumn day of fly fishing on the lower Simpson River near Coyhaique, with the river high after rain.",
+    "pt": "Um dia de pesca com mosca no outono no baixo rio Simpson, perto de Coyhaique, com o rio cheio pelas chuvas."
+   }
+  },
+  {
+   "id": "qcNpogDLyXk",
+   "title": "Pesca con Mosca en Río Baker Dropper / Ninfa Aysén Chile Green Baker Lodge Aguas Arriba ESPN",
+   "channel": "Aguas Arriba ESPN",
+   "topic": "baker",
+   "spot": "Río Baker",
+   "about": {
+    "es": "Pesca con mosca seca y ninfa en el río Baker, el más caudaloso de Chile, junto a Green Baker Lodge.",
+    "en": "Dry-fly and nymph fishing on the Baker, Chile's highest-volume river, with Green Baker Lodge.",
+    "pt": "Pesca com mosca seca e ninfa no rio Baker, o mais caudaloso do Chile, com o Green Baker Lodge."
+   }
+  },
+  {
+   "id": "0Ymsf-jd7Rc",
+   "title": "Trophy Trout Fly Fishing in Chile at Patagonia Baker Lodge | Montana Angler",
+   "channel": "Montana Angler Fly Fishing",
+   "topic": "baker",
+   "spot": "Río Baker",
+   "about": {
+    "es": "Video breve de truchas trofeo en el río Baker, desde un lodge a orillas del río en la provincia de Aysén.",
+    "en": "A short film about trophy trout on the Baker River, made at a lodge on its banks in Aysén.",
+    "pt": "Vídeo curto de trutas troféu no rio Baker, feito num lodge à beira do rio em Aysén."
+   }
+  },
+  {
+   "id": "kJtIlFWrNBM",
+   "title": "Rio Cochrane Chile Pesca con Mosca Secas FlyfishingTour con Green Baker Lodge Aguas Arriba T:15E:6",
+   "channel": "Aguas Arriba ESPN",
+   "topic": "general-carrera",
+   "spot": "Río Cochrane",
+   "about": {
+    "es": "Pesca con mosca seca a pez visto en el río Cochrane, de aguas cristalinas y uno de los más bellos para ver truchas comer en superficie.",
+    "en": "Sight fishing with dry flies on the crystal-clear Cochrane River, one of the most beautiful places to watch trout rise.",
+    "pt": "Pesca com mosca seca a peixe visto no cristalino rio Cochrane, um dos mais belos para ver trutas comendo na superfície."
+   }
+  }
+ ]
+}
