@@ -7,6 +7,8 @@ Datos públicos de **Recorre Carretera Austral**, la audioguía por GPS de la Ca
 | `data/events.json` | Calendario de fiestas costumbristas de los pueblos de la ruta, con fechas, descripción y fuentes, en español, inglés y portugués. |
 | `data/services.json` | Servicios clave por categoría (combustible, hospitales, CESFAM y postas, farmacias, Carabineros, cajeros, talleres y barcazas), con coordenadas, teléfono y fuentes. |
 | `data/howto.json` | «¿Cómo llego a la Carretera Austral?»: rutas desde Puerto Montt, tramos con horarios y reservas, consejos y videos de YouTube. |
+| `data/fishing.json` | Pesca: ríos y lagos con especies, temporada, acceso y reglas; especies, moscas y señuelos, reglas de Sernapesca y videos. Las fotos (`photos`) son archivos que ya trae la app en `img/`. |
+| `data/trekking.json` | Trekking: senderos con distancia, duración, dificultad, horarios y cuidados según CONAF; equipamiento, reglas y videos. Las fotos también vienen en la app. |
 | `tools/` | Actualizador de fiestas y revisor de fuentes y videos (Node, sin dependencias) y sus pruebas. |
 
 ## Cómo se mantienen al día

@@ -1,0 +1,1096 @@
+{
+ "updated": "2026-12-16T21:30:23Z",
+ "ui": {
+  "es": {
+   "menu": "Trekking",
+   "icon": "🥾",
+   "hello": "Trekking en la Patagonia",
+   "t1": "Camina la",
+   "t2": "mejor",
+   "t3": "Patagonia",
+   "spots": "Mejores senderos",
+   "viewAll": "Ver en el mapa",
+   "map": "Mapa de senderos",
+   "species": "",
+   "gear": "Equipamiento",
+   "rules": "Cuidados y reglas",
+   "licence": "Comprar entrada en Pases Parques",
+   "videos": "Videos de trekking",
+   "day": "Por el día",
+   "multi": "Varios días",
+   "km": "Distancia",
+   "duration": "Duración",
+   "difficulty": "Dificultad",
+   "climb": "Desnivel",
+   "months": "Temporada",
+   "access": "Acceso",
+   "spotRules": "Antes de ir",
+   "diff": {
+    "easy": "Fácil",
+    "medium": "Media",
+    "hard": "Exigente"
+   },
+   "kind": {
+    "wear": "Ropa",
+    "pack": "En la mochila",
+    "safety": "Seguridad"
+   },
+   "pending": "Estamos verificando los senderos con CONAF y otras fuentes oficiales. Aparecerán aquí en la próxima actualización.",
+   "note": "Horarios, cierres y reglas según CONAF; cambian con la temporada y el clima: confírmalos antes de salir."
+  },
+  "en": {
+   "menu": "Trekking",
+   "icon": "🥾",
+   "hello": "Hiking in Patagonia",
+   "t1": "Walk the",
+   "t2": "best of",
+   "t3": "Patagonia",
+   "spots": "Best trails",
+   "viewAll": "See on the map",
+   "map": "Trail map",
+   "species": "",
+   "gear": "Gear",
+   "rules": "Safety and rules",
+   "licence": "Buy tickets on Pases Parques",
+   "videos": "Hiking videos",
+   "day": "Day hike",
+   "multi": "Multi-day",
+   "km": "Distance",
+   "duration": "Time",
+   "difficulty": "Difficulty",
+   "climb": "Elevation gain",
+   "months": "Season",
+   "access": "Access",
+   "spotRules": "Before you go",
+   "diff": {
+    "easy": "Easy",
+    "medium": "Moderate",
+    "hard": "Hard"
+   },
+   "kind": {
+    "wear": "Clothing",
+    "pack": "In your pack",
+    "safety": "Safety"
+   },
+   "pending": "We are checking the trails with CONAF and other official sources. They will appear here in the next update.",
+   "note": "Times, closures and rules from CONAF; they change with the season and the weather: confirm before you set off."
+  },
+  "pt": {
+   "menu": "Trekking",
+   "icon": "🥾",
+   "hello": "Trekking na Patagônia",
+   "t1": "Caminhe pela",
+   "t2": "melhor",
+   "t3": "Patagônia",
+   "spots": "Melhores trilhas",
+   "viewAll": "Ver no mapa",
+   "map": "Mapa de trilhas",
+   "species": "",
+   "gear": "Equipamento",
+   "rules": "Cuidados e regras",
+   "licence": "Comprar entrada no Pases Parques",
+   "videos": "Vídeos de trekking",
+   "day": "Um dia",
+   "multi": "Vários dias",
+   "km": "Distância",
+   "duration": "Duração",
+   "difficulty": "Dificuldade",
+   "climb": "Desnível",
+   "months": "Temporada",
+   "access": "Acesso",
+   "spotRules": "Antes de ir",
+   "diff": {
+    "easy": "Fácil",
+    "medium": "Média",
+    "hard": "Exigente"
+   },
+   "kind": {
+    "wear": "Roupa",
+    "pack": "Na mochila",
+    "safety": "Segurança"
+   },
+   "pending": "Estamos verificando as trilhas com a CONAF e outras fontes oficiais. Elas aparecerão aqui na próxima atualização.",
+   "note": "Horários, fechamentos e regras segundo a CONAF; mudam com a temporada e o clima: confirme antes de sair."
+  }
+ },
+ "spots": [
+  {
+   "id": "t-alerces",
+   "name": "Sendero Los Alerces",
+   "town": "Caleta Gonzalo (Pumalín)",
+   "type": "day",
+   "lat": -42.655,
+   "lng": -72.595,
+   "approx": true,
+   "km": 1.4,
+   "duration": {
+    "es": "40 min ida y vuelta",
+    "en": "40 min out and back",
+    "pt": "40 min ida e volta"
+   },
+   "difficulty": "easy",
+   "months": "todo el año",
+   "desc": {
+    "es": "Paseo corto entre alerces milenarios, uno de los árboles más longevos del mundo. Ideal para todas las edades.",
+    "en": "Short walk among ancient alerce trees, among the longest-lived trees on Earth. Fine for all ages.",
+    "pt": "Passeio curto entre alerces milenares, uma das árvores mais longevas do mundo. Bom para todas as idades."
+   },
+   "access": {
+    "es": "Junto a la Carretera Austral, unos 13 km al sur de Caleta Gonzalo.",
+    "en": "Beside the Carretera Austral, about 13 km south of Caleta Gonzalo.",
+    "pt": "Junto à Carretera Austral, cerca de 13 km ao sul de Caleta Gonzalo."
+   },
+   "rules": {
+    "es": "Parque Nacional Pumalín Douglas Tompkins: ingreso a senderos solo hasta las 14:00. No hay señal de celular.",
+    "en": "Pumalín Douglas Tompkins National Park: trail entry only until 14:00. There is no mobile signal.",
+    "pt": "Parque Nacional Pumalín Douglas Tompkins: entrada nas trilhas só até as 14:00. Não há sinal de celular."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=67",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/"
+   ]
+  },
+  {
+   "id": "t-cascadas-escondidas",
+   "name": "Cascadas Escondidas",
+   "town": "Caleta Gonzalo (Pumalín)",
+   "type": "day",
+   "lat": -42.665,
+   "lng": -72.6,
+   "approx": true,
+   "km": 3.5,
+   "duration": {
+    "es": "2 h ida y vuelta",
+    "en": "2 h out and back",
+    "pt": "2 h ida e volta"
+   },
+   "difficulty": "medium",
+   "months": "oct–abr",
+   "desc": {
+    "es": "Sube por bosque lluvioso con escaleras y pasarelas de madera hasta varias cascadas escondidas en la selva.",
+    "en": "Climbs through rainforest on wooden stairs and boardwalks to a series of waterfalls hidden in the jungle.",
+    "pt": "Sobe pela floresta chuvosa por escadas e passarelas de madeira até várias cascatas escondidas na mata."
+   },
+   "access": {
+    "es": "Parte en el camping Cascadas Escondidas, unos 14 km al sur de Caleta Gonzalo.",
+    "en": "Starts at the Cascadas Escondidas campsite, about 14 km south of Caleta Gonzalo.",
+    "pt": "Começa no camping Cascadas Escondidas, cerca de 14 km ao sul de Caleta Gonzalo."
+   },
+   "rules": {
+    "es": "Ingreso a senderos hasta las 14:00. Tramos con barro y raíces resbalosas: usa calzado con buen agarre.",
+    "en": "Trail entry until 14:00. Muddy stretches and slippery roots: wear shoes with good grip.",
+    "pt": "Entrada nas trilhas até as 14:00. Trechos com lama e raízes escorregadias: use calçado com boa aderência."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=67",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/"
+   ]
+  },
+  {
+   "id": "t-volcan-chaiten",
+   "name": "Volcán Chaitén",
+   "town": "Chaitén (Pumalín)",
+   "type": "day",
+   "lat": -42.8,
+   "lng": -72.61,
+   "approx": true,
+   "km": 4.4,
+   "duration": {
+    "es": "2,5–3 h ida y vuelta",
+    "en": "2.5–3 h out and back",
+    "pt": "2,5–3 h ida e volta"
+   },
+   "difficulty": "hard",
+   "months": "nov–mar",
+   "desc": {
+    "es": "Subida constante hasta el borde del cráter del volcán que hizo erupción en 2008. Arriba se ven el domo humeante y las lagunas del cráter.",
+    "en": "A steady climb to the crater rim of the volcano that erupted in 2008. From the top you see the steaming dome and the crater lagoons.",
+    "pt": "Subida constante até a borda da cratera do vulcão que entrou em erupção em 2008. Lá de cima se veem o domo fumegante e as lagoas da cratera."
+   },
+   "access": {
+    "es": "Desde la Carretera Austral, en el puente Los Gigios, al norte de Chaitén.",
+    "en": "From the Carretera Austral at the Los Gigios bridge, north of Chaitén.",
+    "pt": "Pela Carretera Austral, na ponte Los Gigios, ao norte de Chaitén."
+   },
+   "rules": {
+    "es": "Terreno volcánico inestable: no salgas de la huella marcada. Ingreso hasta las 14:00.",
+    "en": "Unstable volcanic ground: do not leave the marked path. Entry until 14:00.",
+    "pt": "Terreno vulcânico instável: não saia da trilha marcada. Entrada até as 14:00."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/chaiten/volcan-chaiten-sendero-al-crater.html",
+    "https://www.rutadelosparques.org/en/?p=67"
+   ]
+  },
+  {
+   "id": "t-ventisquero-amarillo",
+   "name": "Sendero El Ventisquero (Michinmahuida)",
+   "town": "El Amarillo (Pumalín)",
+   "type": "day",
+   "lat": -42.98,
+   "lng": -72.42,
+   "approx": true,
+   "km": 20,
+   "duration": {
+    "es": "6 h ida y vuelta",
+    "en": "6 h out and back",
+    "pt": "6 h ida e volta"
+   },
+   "difficulty": "medium",
+   "months": "nov–mar",
+   "desc": {
+    "es": "Camina por el valle del río Amarillo hasta la lengua del glaciar del volcán Michinmahuida.",
+    "en": "Walks up the Amarillo river valley to the tongue of the Michinmahuida volcano's glacier.",
+    "pt": "Caminha pelo vale do rio Amarillo até a língua da geleira do vulcão Michinmahuida."
+   },
+   "access": {
+    "es": "Desde el camping Ventisquero, sector El Amarillo, unos 25 km al sur de Chaitén.",
+    "en": "From the Ventisquero campsite in the El Amarillo sector, about 25 km south of Chaitén.",
+    "pt": "Do camping Ventisquero, setor El Amarillo, cerca de 25 km ao sul de Chaitén."
+   },
+   "rules": {
+    "es": "Sale temprano: ingreso a senderos hasta las 14:00. Administración El Amarillo: 08:30–13:00 y 14:00–17:30.",
+    "en": "Start early: trail entry until 14:00. El Amarillo office: 08:30–13:00 and 14:00–17:30.",
+    "pt": "Saia cedo: entrada nas trilhas até as 14:00. Administração El Amarillo: 08:30–13:00 e 14:00–17:30."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=67",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/"
+   ],
+   "photos": [
+    [
+     "trek/t-ventisquero-amarillo-1",
+     "Sam Beebe",
+     "CC BY 2.0",
+     "Glaciar_de_Volcán_Michimahuida.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-piedra-aguila",
+   "name": "Piedra del Águila",
+   "town": "Futaleufú",
+   "type": "day",
+   "lat": -43.17,
+   "lng": -71.85,
+   "approx": true,
+   "km": 3,
+   "duration": {
+    "es": "2 h ida y vuelta",
+    "en": "2 h out and back",
+    "pt": "2 h ida e volta"
+   },
+   "difficulty": "medium",
+   "months": "nov–abr",
+   "desc": {
+    "es": "Subida corta a un gran bloque de roca con vista al valle, al pueblo y a los ríos de Futaleufú.",
+    "en": "A short climb to a huge rock with views over the valley, the town and the Futaleufú rivers.",
+    "pt": "Subida curta até uma grande rocha com vista para o vale, a vila e os rios de Futaleufú."
+   },
+   "access": {
+    "es": "A pocos kilómetros al este del pueblo, con señalización desde el camino. Pregunta en la oficina de turismo de Futaleufú.",
+    "en": "A few kilometres east of town, signposted from the road. Ask at the Futaleufú tourist office.",
+    "pt": "A poucos quilômetros a leste da vila, com sinalização desde a estrada. Pergunte no escritório de turismo de Futaleufú."
+   },
+   "rules": {
+    "es": "El tramo final sobre la roca es expuesto: no subas con viento fuerte ni con roca mojada.",
+    "en": "The final section on the rock is exposed: don't go up in strong wind or when the rock is wet.",
+    "pt": "O trecho final sobre a rocha é exposto: não suba com vento forte nem com a rocha molhada."
+   },
+   "sources": [
+    "https://chile.travel/atractivos/futaleufu/"
+   ]
+  },
+  {
+   "id": "t-ventisquero-colgante",
+   "name": "Mirador Ventisquero Colgante",
+   "town": "Puyuhuapi (Queulat)",
+   "type": "day",
+   "lat": -44.46,
+   "lng": -72.55,
+   "approx": true,
+   "km": 3.4,
+   "duration": {
+    "es": "2 h ida y vuelta",
+    "en": "2 h out and back",
+    "pt": "2 h ida e volta"
+   },
+   "difficulty": "medium",
+   "months": "oct–abr",
+   "desc": {
+    "es": "El sendero más famoso de la Carretera Austral: cruza un puente colgante y sube por bosque hasta el mirador del glaciar que cae sobre la roca. En el mismo sector está el paseo corto a la Laguna Témpanos (600 m).",
+    "en": "The most famous trail on the Carretera Austral: it crosses a suspension bridge and climbs through forest to the viewpoint of the glacier hanging over the cliff. The short walk to Laguna Témpanos (600 m) starts in the same sector.",
+    "pt": "A trilha mais famosa da Carretera Austral: cruza uma ponte pênsil e sobe pela floresta até o mirante da geleira pendurada sobre a rocha. No mesmo setor fica o passeio curto até a Laguna Témpanos (600 m)."
+   },
+   "access": {
+    "es": "Sector Ventisquero del Parque Nacional Queulat, unos 22 km al sur de Puyuhuapi.",
+    "en": "Ventisquero sector of Queulat National Park, about 22 km south of Puyuhuapi.",
+    "pt": "Setor Ventisquero do Parque Nacional Queulat, cerca de 22 km ao sul de Puyuhuapi."
+   },
+   "rules": {
+    "es": "Entrada con Pases Parques (pasesparques.cl). Regístrate con los guardaparques antes de salir.",
+    "en": "Entry with Pases Parques (pasesparques.cl). Register with the rangers before you set off.",
+    "pt": "Entrada com Pases Parques (pasesparques.cl). Registre-se com os guarda-parques antes de sair."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=150",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-queulat/"
+   ],
+   "photos": [
+    [
+     "trek/t-ventisquero-colgante-1",
+     "Huincul",
+     "CC BY-SA 4.0",
+     "Ventisquero_colgante_Queulat._Parque_nacional_Queulat_(Chile).jpg"
+    ],
+    [
+     "trek/t-ventisquero-colgante-2",
+     "Lin linao",
+     "CC BY-SA 4.0",
+     "Ventisquero_Queulat_desde_la_laguna_Témpanos.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-bosque-encantado",
+   "name": "Bosque Encantado",
+   "town": "Queulat (sector Portezuelo)",
+   "type": "day",
+   "lat": -44.58,
+   "lng": -72.43,
+   "approx": true,
+   "km": 4,
+   "duration": {
+    "es": "2–3 h ida y vuelta",
+    "en": "2–3 h out and back",
+    "pt": "2–3 h ida e volta"
+   },
+   "difficulty": "medium",
+   "months": "nov–mar",
+   "desc": {
+    "es": "Bosque cubierto de musgo junto a un río cristalino que termina en una laguna alimentada por el ventisquero El Gnomo.",
+    "en": "Moss-covered forest beside a crystal-clear river, ending at a lagoon fed by the El Gnomo glacier.",
+    "pt": "Floresta coberta de musgo junto a um rio cristalino, que termina numa lagoa alimentada pela geleira El Gnomo."
+   },
+   "access": {
+    "es": "Al pie de la cuesta Queulat, en la Carretera Austral entre Puyuhuapi y Villa Amengual.",
+    "en": "At the foot of the Queulat pass, on the Carretera Austral between Puyuhuapi and Villa Amengual.",
+    "pt": "Ao pé da subida de Queulat, na Carretera Austral entre Puyuhuapi e Villa Amengual."
+   },
+   "rules": {
+    "es": "Mucho barro y cruces de agua: lleva botas impermeables. Consulta el estado del sendero en Pases Parques.",
+    "en": "Lots of mud and stream crossings: wear waterproof boots. Check the trail status on Pases Parques.",
+    "pt": "Muita lama e travessias de água: use botas impermeáveis. Consulte o estado da trilha no Pases Parques."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/puerto-cisnes/bosque-encantado-parque-nacional-queulat.html",
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-queulat/"
+   ],
+   "photos": [
+    [
+     "trek/t-bosque-encantado-1",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Bosque_Encantado_2_Parque_Nacional_Queulat.jpg"
+    ],
+    [
+     "trek/t-bosque-encantado-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Bosque_Encantado_Parque_Nacional_Queulat.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-las-piedras",
+   "name": "Reserva Coyhaique: Las Piedras",
+   "town": "Coyhaique",
+   "type": "day",
+   "lat": -45.53,
+   "lng": -72.03,
+   "approx": true,
+   "km": 6.6,
+   "duration": {
+    "es": "5 h",
+    "en": "5 h",
+    "pt": "5 h"
+   },
+   "difficulty": "medium",
+   "months": "oct–abr",
+   "desc": {
+    "es": "A minutos de la ciudad: bosque de lenga y miradores sobre Coyhaique y el valle del río Simpson. La reserva tiene además senderos cortos, como Laguna Verde (1,2 km).",
+    "en": "Minutes from town: lenga forest and viewpoints over Coyhaique and the Simpson river valley. The reserve also has short trails such as Laguna Verde (1.2 km).",
+    "pt": "A minutos da cidade: floresta de lenga e mirantes sobre Coyhaique e o vale do rio Simpson. A reserva também tem trilhas curtas, como Laguna Verde (1,2 km)."
+   },
+   "access": {
+    "es": "Entrada a unos 5 km del centro de Coyhaique por el camino a Puerto Aysén.",
+    "en": "Entrance about 5 km from central Coyhaique on the road to Puerto Aysén.",
+    "pt": "Entrada a cerca de 5 km do centro de Coyhaique pela estrada para Puerto Aysén."
+   },
+   "rules": {
+    "es": "Cerrado de mayo a septiembre. Avisa en la caseta de entrada al salir y al volver. Hay jabalíes. Emergencias de la reserva: +56 9 7432 1684.",
+    "en": "Closed May to September. Tell the entrance booth when you leave and when you return. Wild boar live here. Reserve emergencies: +56 9 7432 1684.",
+    "pt": "Fechado de maio a setembro. Avise na guarita de entrada ao sair e ao voltar. Há javalis. Emergências da reserva: +56 9 7432 1684."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/reserva-nacional-coyhaique/"
+   ],
+   "photos": [
+    [
+     "trek/t-las-piedras-1",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Reserva_Nacional_Coyhaique_05.jpg"
+    ],
+    [
+     "trek/t-las-piedras-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Senderos_Reserva_Nacional_Coyhaique_09.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-laguna-chiguay",
+   "name": "Laguna Chiguay",
+   "town": "Cerro Castillo (sector Bellavista)",
+   "type": "day",
+   "lat": -45.93,
+   "lng": -71.88,
+   "approx": true,
+   "km": 2.5,
+   "duration": {
+    "es": "2 h",
+    "en": "2 h",
+    "pt": "2 h"
+   },
+   "difficulty": "easy",
+   "months": "todo el año",
+   "desc": {
+    "es": "Paseo fácil por bosque de lenga alrededor de la laguna, junto a la administración del parque.",
+    "en": "An easy walk through lenga forest around the lagoon, next to the park office.",
+    "pt": "Passeio fácil pela floresta de lenga ao redor da lagoa, junto à administração do parque."
+   },
+   "access": {
+    "es": "Km 57 de la Ruta 7 al sur de Coyhaique, en la administración del Parque Nacional Cerro Castillo.",
+    "en": "Km 57 of Route 7 south of Coyhaique, at the Cerro Castillo National Park office.",
+    "pt": "Km 57 da Rota 7 ao sul de Coyhaique, na administração do Parque Nacional Cerro Castillo."
+   },
+   "rules": {
+    "es": "Sector Bellavista: autoguiado, de 8:00 a 18:00.",
+    "en": "Bellavista sector: self-guided, 8:00 to 18:00.",
+    "pt": "Setor Bellavista: autoguiado, das 8:00 às 18:00."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-cerro-castillo/"
+   ]
+  },
+  {
+   "id": "t-laguna-castillo",
+   "name": "Mirador Laguna Cerro Castillo",
+   "town": "Villa Cerro Castillo",
+   "type": "day",
+   "lat": -46.1,
+   "lng": -72.17,
+   "approx": true,
+   "km": 14,
+   "duration": {
+    "es": "8 h",
+    "en": "8 h",
+    "pt": "8 h"
+   },
+   "difficulty": "medium",
+   "months": "oct–abr",
+   "desc": {
+    "es": "El trekking más popular de Aysén: sube por bosque y morrena hasta la laguna turquesa a los pies de las agujas y glaciares del cerro Castillo.",
+    "en": "Aysén's most popular hike: it climbs through forest and moraine to the turquoise lagoon beneath the spires and glaciers of Cerro Castillo.",
+    "pt": "O trekking mais popular de Aysén: sobe por floresta e morena até a lagoa turquesa aos pés das agulhas e geleiras do cerro Castillo."
+   },
+   "access": {
+    "es": "Desde Villa Cerro Castillo, junto a la Carretera Austral.",
+    "en": "From Villa Cerro Castillo, beside the Carretera Austral.",
+    "pt": "Desde Villa Cerro Castillo, junto à Carretera Austral."
+   },
+   "rules": {
+    "es": "Ingreso de 8:00 a 12:00; cerrado de mayo a septiembre. Regístrate antes en la administración. Según la temporada, CONAF exige ir con guía certificado: confírmalo con los guardaparques antes de ir.",
+    "en": "Entry 8:00 to 12:00; closed May to September. Register first at the park office. Depending on the season, CONAF requires a certified guide: confirm with the rangers before you go.",
+    "pt": "Entrada das 8:00 às 12:00; fechado de maio a setembro. Registre-se antes na administração. Conforme a temporada, a CONAF exige guia certificado: confirme com os guarda-parques antes de ir."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-cerro-castillo/",
+    "https://www.patagoniatourism.org/hiking-patagonia-without-guide/"
+   ],
+   "photos": [
+    [
+     "trek/t-laguna-castillo-1",
+     "Fotogalilea",
+     "CC BY-SA 4.0",
+     "Laguna_Cerro_Castillo.jpg"
+    ],
+    [
+     "trek/t-laguna-castillo-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Laguna_del_Castillo_Parque_Nacional_Cerro_Castillo_11.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-las-horquetas",
+   "name": "Travesía Las Horquetas",
+   "town": "Cerro Castillo",
+   "type": "multi",
+   "lat": -46,
+   "lng": -71.9,
+   "approx": true,
+   "km": 53.5,
+   "duration": {
+    "es": "3–5 días",
+    "en": "3–5 days",
+    "pt": "3–5 dias"
+   },
+   "difficulty": "medium",
+   "months": "nov–mar",
+   "desc": {
+    "es": "Travesía de montaña alrededor del macizo del cerro Castillo, con pasos de altura, glaciares y lagunas. Termina en Villa Cerro Castillo.",
+    "en": "A mountain traverse around the Cerro Castillo massif, with high passes, glaciers and lagoons. It ends at Villa Cerro Castillo.",
+    "pt": "Travessia de montanha ao redor do maciço do cerro Castillo, com passos altos, geleiras e lagoas. Termina em Villa Cerro Castillo."
+   },
+   "access": {
+    "es": "Inicio en el sector Las Horquetas, en la Ruta 7 al sur de la administración del parque.",
+    "en": "Starts at the Las Horquetas sector on Route 7, south of the park office.",
+    "pt": "Começa no setor Las Horquetas, na Rota 7, ao sul da administração do parque."
+   },
+   "rules": {
+    "es": "Ingreso de 8:00 a 15:00; cerrado de mayo a septiembre. Lleva equipo completo para varios días. Puede nevar en verano. En 2026 hay avisos de que CONAF solo la habilita con guía certificado: confírmalo antes de ir.",
+    "en": "Entry 8:00 to 15:00; closed May to September. Carry full gear for several days. It can snow in summer. In 2026 there are reports that CONAF only allows it with a certified guide: confirm before you go.",
+    "pt": "Entrada das 8:00 às 15:00; fechado de maio a setembro. Leve equipamento completo para vários dias. Pode nevar no verão. Em 2026 há avisos de que a CONAF só a libera com guia certificado: confirme antes de ir."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-cerro-castillo/",
+    "https://www.patagoniatourism.org/hiking-patagonia-without-guide/"
+   ],
+   "photos": [
+    [
+     "reserva-cerro-castillo-3",
+     "Yiyo Zamorano",
+     "CC BY-SA 4.0",
+     "Otoño_en_Cerro_Castillo.jpg"
+    ],
+    [
+     "reserva-cerro-castillo-4",
+     "Javillanten",
+     "CC BY-SA 4.0",
+     "Glaciares_en_reserva_Cerro_Castillo.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-laguna-esmeralda",
+   "name": "Laguna Esmeralda (Jeinimeni)",
+   "town": "Chile Chico",
+   "type": "day",
+   "lat": -46.85,
+   "lng": -71.98,
+   "approx": true,
+   "km": 5.8,
+   "duration": {
+    "es": "3 h",
+    "en": "3 h",
+    "pt": "3 h"
+   },
+   "difficulty": "easy",
+   "months": "nov–mar",
+   "desc": {
+    "es": "Camino entre estepa y cerros de colores hasta una laguna de color esmeralda, en el sector Jeinimeni del Parque Nacional Patagonia.",
+    "en": "A walk through steppe and coloured hills to an emerald-green lagoon in the Jeinimeni sector of Patagonia National Park.",
+    "pt": "Caminhada entre estepe e morros coloridos até uma lagoa cor de esmeralda, no setor Jeinimeni do Parque Nacional Patagonia."
+   },
+   "access": {
+    "es": "Unos 60 km al sur de Chile Chico por camino de ripio con vados: mejor en vehículo alto.",
+    "en": "About 60 km south of Chile Chico on a gravel road with fords: a high-clearance vehicle is best.",
+    "pt": "Cerca de 60 km ao sul de Chile Chico por estrada de cascalho com vaus: melhor em veículo alto."
+   },
+   "rules": {
+    "es": "Sector Jeinimeni: solo visitas por el día. Regístrate en la administración.",
+    "en": "Jeinimeni sector: day visits only. Register at the park office.",
+    "pt": "Setor Jeinimeni: só visitas de um dia. Registre-se na administração."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-patagonia/"
+   ]
+  },
+  {
+   "id": "t-lagunas-altas",
+   "name": "Lagunas Altas",
+   "town": "Valle Chacabuco (Cochrane)",
+   "type": "day",
+   "lat": -47.13,
+   "lng": -72.48,
+   "approx": true,
+   "km": 21,
+   "duration": {
+    "es": "7 h",
+    "en": "7 h",
+    "pt": "7 h"
+   },
+   "difficulty": "medium",
+   "months": "oct–may",
+   "desc": {
+    "es": "Circuito por lagunas de altura con vistas a todo el valle Chacabuco. Es común ver guanacos y cóndores.",
+    "en": "A loop past high lagoons with views over the whole Chacabuco valley. Guanacos and condors are common.",
+    "pt": "Circuito por lagoas de altitude com vista para todo o vale Chacabuco. É comum ver guanacos e condores."
+   },
+   "access": {
+    "es": "Parte en el camping West Wind, sector Chacabuco del Parque Nacional Patagonia, al norte de Cochrane.",
+    "en": "Starts at the West Wind campsite in the Chacabuco sector of Patagonia National Park, north of Cochrane.",
+    "pt": "Começa no camping West Wind, setor Chacabuco do Parque Nacional Patagonia, ao norte de Cochrane."
+   },
+   "rules": {
+    "es": "Cerrado de junio a septiembre. Muy expuesto al sol y al viento: lleva agua de sobra. Hay pumas y perros asilvestrados: no camines solo al anochecer.",
+    "en": "Closed June to September. Very exposed to sun and wind: carry plenty of water. Pumas and feral dogs live here: don't walk alone at dusk.",
+    "pt": "Fechado de junho a setembro. Muito exposto ao sol e ao vento: leve água de sobra. Há pumas e cães asselvajados: não caminhe sozinho ao anoitecer."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-patagonia/"
+   ],
+   "photos": [
+    [
+     "trek/t-lagunas-altas-1",
+     "ZedPlusIxe",
+     "CC BY-SA 4.0",
+     "Guanacos_in_Chacabuco_valley_Chilean_Patagonia.jpg"
+    ],
+    [
+     "trek/t-lagunas-altas-2",
+     "Gonzalo Lastra",
+     "CC BY-SA 4.0",
+     "Valle_de_Chacabuco,_Parque_Patagonia.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-tamango",
+   "name": "Tamango: sendero Los Huemules",
+   "town": "Cochrane",
+   "type": "day",
+   "lat": -47.23,
+   "lng": -72.55,
+   "approx": true,
+   "km": 6.8,
+   "duration": {
+    "es": "2,5 h",
+    "en": "2.5 h",
+    "pt": "2,5 h"
+   },
+   "difficulty": "medium",
+   "months": "oct–abr",
+   "desc": {
+    "es": "A pasos de Cochrane, entre lengas y ñirres junto al lago Cochrane. Es uno de los mejores lugares para ver huemules, el ciervo en peligro de extinción.",
+    "en": "Right next to Cochrane, through lenga and ñirre forest beside Lago Cochrane. One of the best places to see the endangered huemul deer.",
+    "pt": "Ao lado de Cochrane, entre lengas e ñirres junto ao lago Cochrane. Um dos melhores lugares para ver o huemul, cervo ameaçado de extinção."
+   },
+   "access": {
+    "es": "Sector Tamango del Parque Nacional Patagonia, unos 5 km al noreste de Cochrane.",
+    "en": "Tamango sector of Patagonia National Park, about 5 km north-east of Cochrane.",
+    "pt": "Setor Tamango do Parque Nacional Patagonia, cerca de 5 km a nordeste de Cochrane."
+   },
+   "rules": {
+    "es": "Si ves huemules, mantén distancia y silencio; no los sigas. Regístrate en la administración del sector.",
+    "en": "If you see huemul, keep your distance and stay quiet; don't follow them. Register at the sector office.",
+    "pt": "Se vir huemules, mantenha distância e silêncio; não os siga. Registre-se na administração do setor."
+   },
+   "sources": [
+    "https://www.conaf.cl/parque_nacionales/parque-nacional-patagonia/"
+   ],
+   "photos": [
+    [
+     "trek/t-tamango-1",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Cerro_Tamango_Reserva_Nacional_Lago_Cochrane_05.jpg"
+    ],
+    [
+     "trek/t-tamango-2",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Reserva_Nacional_Lago_Cochrane_11.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "t-tortel",
+   "name": "Pasarelas y Cerro Vigía",
+   "town": "Caleta Tortel",
+   "type": "day",
+   "lat": -47.8,
+   "lng": -73.53,
+   "approx": true,
+   "km": 2.65,
+   "duration": {
+    "es": "3 h",
+    "en": "3 h",
+    "pt": "3 h"
+   },
+   "difficulty": "medium",
+   "months": "todo el año",
+   "desc": {
+    "es": "Circuito por las pasarelas de ciprés del pueblo y subida al cerro Vigía, con cinco miradores sobre el río Baker y el fiordo. Las pasarelas solas son un paseo fácil de unos 4 km.",
+    "en": "A loop along the village's cypress boardwalks and up Cerro Vigía, with five viewpoints over the Baker river and the fjord. The boardwalks alone are an easy walk of about 4 km.",
+    "pt": "Circuito pelas passarelas de cipreste do vilarejo e subida ao cerro Vigía, com cinco mirantes sobre o rio Baker e o fiorde. Só as passarelas são um passeio fácil de cerca de 4 km."
+   },
+   "access": {
+    "es": "Empieza en la Rotonda del pueblo; se deja el auto en los estacionamientos de la entrada.",
+    "en": "Starts at the village Rotonda; leave the car in the parking areas at the entrance.",
+    "pt": "Começa na Rotonda do vilarejo; deixe o carro nos estacionamentos da entrada."
+   },
+   "rules": {
+    "es": "Las pasarelas se ponen resbalosas con lluvia. No salgas del sendero: las turberas son frágiles. Arriba no hay servicios.",
+    "en": "The boardwalks get slippery in the rain. Stay on the path: the peat bogs are fragile. There are no services at the top.",
+    "pt": "As passarelas ficam escorregadias com chuva. Não saia da trilha: as turfeiras são frágeis. Lá em cima não há serviços."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/tortel/cerro-vigia-miradores-de-caleta-tortel.html",
+    "https://chile.travel/itinerarios/ruta-patrimonial-3-dias-para-descubrir-caleta-tortel/"
+   ],
+   "photos": [
+    [
+     "trek/t-tortel-1",
+     "Julian Moggia",
+     "CC BY-SA 3.0",
+     "Pasarelas_de_Caleta_Tortel_2.jpg"
+    ],
+    [
+     "trek/t-tortel-2",
+     "Valerie Beraud",
+     "CC BY-SA 4.0",
+     "Caleta_Tortel_3.JPG"
+    ]
+   ]
+  }
+ ],
+ "species": [],
+ "gear": [
+  {
+   "name": {
+    "es": "Chaqueta y pantalón impermeables",
+    "en": "Waterproof jacket and trousers",
+    "pt": "Jaqueta e calça impermeáveis"
+   },
+   "kind": "wear",
+   "when": {
+    "es": "Siempre, incluso en verano: CONAF lo pide en Pumalín y llueve en cualquier época.",
+    "en": "Always, even in summer: CONAF asks for them in Pumalín and it rains in every season.",
+    "pt": "Sempre, mesmo no verão: a CONAF pede em Pumalín e chove em qualquer época."
+   }
+  },
+  {
+   "name": {
+    "es": "Ropa en capas, sin algodón",
+    "en": "Layers, no cotton",
+    "pt": "Roupa em camadas, sem algodão"
+   },
+   "kind": "wear",
+   "when": {
+    "es": "Primera capa térmica, polar y cortaviento. La temperatura puede ir de −15 °C a 25 °C y nevar en verano.",
+    "en": "Thermal base layer, fleece and windproof. Temperatures can range from −15 °C to 25 °C and it can snow in summer.",
+    "pt": "Primeira camada térmica, fleece e corta-vento. A temperatura pode ir de −15 °C a 25 °C e nevar no verão."
+   }
+  },
+  {
+   "name": {
+    "es": "Botas de trekking impermeables",
+    "en": "Waterproof hiking boots",
+    "pt": "Botas de trekking impermeáveis"
+   },
+   "kind": "wear",
+   "when": {
+    "es": "Ya usadas antes del viaje. Indispensables en el barro de Queulat y Pumalín.",
+    "en": "Broken in before the trip. Essential in the mud of Queulat and Pumalín.",
+    "pt": "Já amaciadas antes da viagem. Indispensáveis na lama de Queulat e Pumalín."
+   }
+  },
+  {
+   "name": {
+    "es": "Gorro, guantes, lentes de sol y bloqueador",
+    "en": "Hat, gloves, sunglasses and sunscreen",
+    "pt": "Gorro, luvas, óculos de sol e protetor solar"
+   },
+   "kind": "wear",
+   "when": {
+    "es": "El viento y el sol pegan fuerte en la estepa (Chacabuco, Jeinimeni) y en la alta montaña.",
+    "en": "Wind and sun are strong on the steppe (Chacabuco, Jeinimeni) and in the high mountains.",
+    "pt": "O vento e o sol são fortes na estepe (Chacabuco, Jeinimeni) e na alta montanha."
+   }
+  },
+  {
+   "name": {
+    "es": "Bastones de trekking",
+    "en": "Trekking poles",
+    "pt": "Bastões de caminhada"
+   },
+   "kind": "pack",
+   "when": {
+    "es": "CONAF los recomienda en caminatas largas y para bajar por morrenas y barro.",
+    "en": "CONAF recommends them on long hikes and for descending moraine and mud.",
+    "pt": "A CONAF recomenda em caminhadas longas e para descer morenas e lama."
+   }
+  },
+  {
+   "name": {
+    "es": "Agua y comida para todo el día",
+    "en": "Water and food for the whole day",
+    "pt": "Água e comida para o dia todo"
+   },
+   "kind": "pack",
+   "when": {
+    "es": "En los senderos no hay servicios. Lleva filtro o pastillas para tratar el agua.",
+    "en": "There are no services on the trails. Carry a filter or tablets to treat water.",
+    "pt": "Nas trilhas não há serviços. Leve filtro ou pastilhas para tratar a água."
+   }
+  },
+  {
+   "name": {
+    "es": "Mapa sin conexión y linterna frontal",
+    "en": "Offline map and headlamp",
+    "pt": "Mapa offline e lanterna de cabeça"
+   },
+   "kind": "safety",
+   "when": {
+    "es": "No hay señal de celular en Pumalín, Queulat ni en la mayoría de los senderos. Descarga el mapa antes de salir.",
+    "en": "There is no mobile signal in Pumalín, Queulat or on most trails. Download the map before you go.",
+    "pt": "Não há sinal de celular em Pumalín, Queulat nem na maioria das trilhas. Baixe o mapa antes de sair."
+   }
+  },
+  {
+   "name": {
+    "es": "Botiquín y manta térmica",
+    "en": "First-aid kit and emergency blanket",
+    "pt": "Kit de primeiros socorros e manta térmica"
+   },
+   "kind": "safety",
+   "when": {
+    "es": "Para ampollas, torceduras y frío. La ayuda puede tardar horas en llegar.",
+    "en": "For blisters, sprains and cold. Help can take hours to arrive.",
+    "pt": "Para bolhas, torções e frio. A ajuda pode levar horas para chegar."
+   }
+  },
+  {
+   "name": {
+    "es": "Bolsas para la basura",
+    "en": "Rubbish bags",
+    "pt": "Sacos para o lixo"
+   },
+   "kind": "pack",
+   "when": {
+    "es": "Todo lo que entra, sale contigo: los parques no tienen basureros en los senderos.",
+    "en": "Everything you bring in leaves with you: parks have no bins on the trails.",
+    "pt": "Tudo o que entra sai com você: os parques não têm lixeiras nas trilhas."
+   }
+  },
+  {
+   "name": {
+    "es": "Carpa para viento y saco bajo cero",
+    "en": "Windproof tent and sub-zero sleeping bag",
+    "pt": "Barraca para vento e saco abaixo de zero"
+   },
+   "kind": "pack",
+   "when": {
+    "es": "Solo para travesías de varios días como Las Horquetas. Acampa solo en lugares habilitados.",
+    "en": "Only for multi-day treks such as Las Horquetas. Camp only at designated sites.",
+    "pt": "Só para travessias de vários dias como Las Horquetas. Acampe só em locais habilitados."
+   }
+  }
+ ],
+ "rules": {
+  "licence": {
+   "es": "Entradas: los parques de CONAF se pagan y reservan en Pases Parques, con cupos limitados en algunos sectores. Regístrate con los guardaparques antes de iniciar un sendero y avisa al volver.\nCada parque tiene horario de ingreso a los senderos: por ejemplo, Cerro Castillo de 8:00 a 12:00 (Las Horquetas hasta las 15:00) y Pumalín hasta las 14:00.",
+   "en": "Tickets: CONAF parks are paid and booked on Pases Parques, with limited places in some sectors. Register with the rangers before starting a trail and check out when you return.\nEach park sets trail entry times: for example, Cerro Castillo 8:00 to 12:00 (Las Horquetas until 15:00) and Pumalín until 14:00.",
+   "pt": "Entradas: os parques da CONAF são pagos e reservados no Pases Parques, com vagas limitadas em alguns setores. Registre-se com os guarda-parques antes de iniciar uma trilha e avise ao voltar.\nCada parque tem horário de entrada nas trilhas: por exemplo, Cerro Castillo das 8:00 às 12:00 (Las Horquetas até as 15:00) e Pumalín até as 14:00."
+  },
+  "weather": {
+   "es": "El clima cambia en minutos: lluvia, viento fuerte y nieve incluso en verano. Los parques cierran senderos con mal tiempo y muchos cierran de mayo a septiembre.\nRevisa el pronóstico, sal temprano y vuélvete si el tiempo empeora.",
+   "en": "The weather changes in minutes: rain, strong wind and snow even in summer. Parks close trails in bad weather and many close from May to September.\nCheck the forecast, start early and turn back if the weather gets worse.",
+   "pt": "O tempo muda em minutos: chuva, vento forte e neve mesmo no verão. Os parques fecham trilhas com mau tempo e muitos fecham de maio a setembro.\nConfira a previsão, saia cedo e volte se o tempo piorar."
+  },
+  "fire": {
+   "es": "Prohibido encender cualquier fuego o fuente de calor en los parques: fogatas, parrillas, cocinillas y cigarros (Ley 20.653). Un incendio en la Patagonia destruye bosques que tardan siglos en volver.",
+   "en": "Lighting any fire or heat source is banned in the parks: campfires, grills, camping stoves and cigarettes (Law 20.653). A fire in Patagonia destroys forests that take centuries to recover.",
+   "pt": "É proibido acender qualquer fogo ou fonte de calor nos parques: fogueiras, churrasqueiras, fogareiros e cigarros (Lei 20.653). Um incêndio na Patagônia destrói florestas que levam séculos para voltar."
+  },
+  "hanta": {
+   "es": "Hantavirus: lo transmite el ratón colilargo. Acampa solo en lugares habilitados, mantén la carpa cerrada y la comida en envases herméticos, y ventila 30 minutos los refugios o cabañas cerrados antes de entrar. No toques roedores.\nSi tienes fiebre o síntomas de gripe hasta 6 semanas después, consulta de inmediato y di que estuviste en zona rural.",
+   "en": "Hantavirus: it is spread by the long-tailed rice rat. Camp only at designated sites, keep your tent closed and food in airtight containers, and air closed shelters or cabins for 30 minutes before going in. Don't touch rodents.\nIf you get a fever or flu-like symptoms within 6 weeks, see a doctor at once and say you were in a rural area.",
+   "pt": "Hantavírus: é transmitido pelo rato-colilargo. Acampe só em locais habilitados, mantenha a barraca fechada e a comida em recipientes herméticos, e ventile por 30 minutos refúgios ou cabanas fechados antes de entrar. Não toque em roedores.\nSe tiver febre ou sintomas de gripe até 6 semanas depois, procure um médico na hora e diga que esteve em zona rural."
+  },
+  "wildlife": {
+   "es": "No alimentes ni persigas a la fauna. En el Parque Patagonia hay pumas y perros asilvestrados, y en la Reserva Coyhaique, jabalíes: camina en grupo y no al anochecer. Al huemul obsérvalo de lejos y en silencio.\nNo se permiten mascotas en los parques.",
+   "en": "Don't feed or chase wildlife. Patagonia National Park has pumas and feral dogs, and Coyhaique Reserve has wild boar: walk in a group and not at dusk. Watch huemul from afar and quietly.\nPets are not allowed in the parks.",
+   "pt": "Não alimente nem persiga a fauna. No Parque Patagonia há pumas e cães asselvajados, e na Reserva Coyhaique, javalis: caminhe em grupo e não ao anoitecer. Observe o huemul de longe e em silêncio.\nNão são permitidos animais de estimação nos parques."
+  },
+  "other": {
+   "es": "No salgas del sendero, no saques plantas ni piedras y lleva toda tu basura de vuelta. Prohibidos los drones sin autorización de CONAF, el alcohol y la música fuerte.\nAvisa a alguien qué ruta harás y a qué hora vuelves: no hay señal en la mayoría de los senderos.",
+   "en": "Stay on the path, don't take plants or rocks, and carry all your rubbish out. Drones without CONAF permission, alcohol and loud music are banned.\nTell someone your route and when you'll be back: most trails have no signal.",
+   "pt": "Não saia da trilha, não leve plantas nem pedras e traga todo o seu lixo de volta. São proibidos drones sem autorização da CONAF, álcool e música alta.\nAvise alguém sobre a rota e o horário de volta: a maioria das trilhas não tem sinal."
+  },
+  "emergency": {
+   "es": "Emergencias: 131 ambulancia (SAMU), 133 Carabineros, 132 Bomberos. Si te pierdes, quédate donde estás y busca un lugar visible.",
+   "en": "Emergencies: 131 ambulance (SAMU), 133 police (Carabineros), 132 fire brigade. If you get lost, stay where you are and find a visible spot.",
+   "pt": "Emergências: 131 ambulância (SAMU), 133 polícia (Carabineros), 132 bombeiros. Se se perder, fique onde está e procure um lugar visível."
+  },
+  "licence_url": "https://www.pasesparques.cl/",
+  "sources": [
+   "https://www.conaf.cl/parque_nacionales/parque-nacional-cerro-castillo/",
+   "https://www.conaf.cl/parque_nacionales/parque-nacional-patagonia/",
+   "https://www.conaf.cl/parque_nacionales/parque-nacional-queulat/",
+   "https://www.conaf.cl/parque_nacionales/reserva-nacional-coyhaique/",
+   "https://www.conaf.cl/parque_nacionales/parque-nacional-pumalin-douglas-tompkins/",
+   "https://www.minsal.cl/virus-hanta/"
+  ]
+ },
+ "videos": [
+  {
+   "id": "6IR2_4Zyygc",
+   "title": "Recomendaciones para una visita segura",
+   "channel": "Corporación Nacional Forestal",
+   "spot": null,
+   "about": {
+    "es": "Video oficial de CONAF con consejos para visitar los parques de forma segura.",
+    "en": "Official CONAF video with tips for a safe visit to the parks.",
+    "pt": "Vídeo oficial da CONAF com dicas para visitar os parques com segurança."
+   }
+  },
+  {
+   "id": "Ed9DLnTvLgk",
+   "title": "Prevención virus Hanta",
+   "channel": "Ministerio de Salud Gobierno de Chile",
+   "spot": null,
+   "about": {
+    "es": "Campaña oficial del Ministerio de Salud para prevenir el hantavirus.",
+    "en": "Official Ministry of Health campaign on preventing hantavirus.",
+    "pt": "Campanha oficial do Ministério da Saúde para prevenir o hantavírus."
+   }
+  },
+  {
+   "id": "9cUHQrYjX8c",
+   "title": "Las preciosas Cascadas Escondidas del Parque Nacional Pumalín",
+   "channel": "Canal13C",
+   "spot": "Cascadas Escondidas",
+   "about": {
+    "es": "Recorrido por el sendero de las Cascadas Escondidas en Pumalín.",
+    "en": "A walk along the Cascadas Escondidas trail in Pumalín.",
+    "pt": "Percurso pela trilha das Cascadas Escondidas em Pumalín."
+   }
+  },
+  {
+   "id": "chFMJAOSQhA",
+   "title": "Subimos al Volcán Chaitén: sigue activo y se ven las fumarolas en el cráter",
+   "channel": "Nomad Expedition",
+   "spot": "Volcán Chaitén",
+   "about": {
+    "es": "Subida completa al cráter del volcán Chaitén.",
+    "en": "The full climb to the crater of Chaitén volcano.",
+    "pt": "Subida completa até a cratera do vulcão Chaitén."
+   }
+  },
+  {
+   "id": "tq1uApNCniE",
+   "title": "Trekking al Ventisquero \"El Amarillo\" - Pumalín",
+   "channel": "Mochicleta",
+   "spot": "Sendero El Ventisquero (Michinmahuida)",
+   "about": {
+    "es": "Caminata hasta el glaciar del Michinmahuida desde El Amarillo.",
+    "en": "Hike to the Michinmahuida glacier from El Amarillo.",
+    "pt": "Caminhada até a geleira do Michinmahuida desde El Amarillo."
+   }
+  },
+  {
+   "id": "joAs0W644vo",
+   "title": "Piedra del Aguila, Futaleufú, Patagonia, Chile, 4K",
+   "channel": "Xavier",
+   "spot": "Piedra del Águila",
+   "about": {
+    "es": "Subida a la Piedra del Águila y vista del valle de Futaleufú.",
+    "en": "Climb to Piedra del Águila and views of the Futaleufú valley.",
+    "pt": "Subida à Piedra del Águila e vista do vale de Futaleufú."
+   }
+  },
+  {
+   "id": "3HRqR3ku7G4",
+   "title": "El Icono de la Carretera Austral | Queulat",
+   "channel": "Benjamín Valenzuela Wallis",
+   "spot": "Mirador Ventisquero Colgante",
+   "about": {
+    "es": "El Parque Nacional Queulat y el sendero al Ventisquero Colgante.",
+    "en": "Queulat National Park and the trail to the Hanging Glacier.",
+    "pt": "O Parque Nacional Queulat e a trilha até o Ventisquero Colgante."
+   }
+  },
+  {
+   "id": "1CE1iJNnC6M",
+   "title": "Reserva Nacional Coyhaique, 100% naturaleza a pocos pasos de la ciudad",
+   "channel": "Patagonia por Descubrir",
+   "spot": "Reserva Coyhaique: Las Piedras",
+   "about": {
+    "es": "Senderos de la Reserva Nacional Coyhaique, junto a la ciudad.",
+    "en": "Trails in Coyhaique National Reserve, right by the city.",
+    "pt": "Trilhas da Reserva Nacional Coyhaique, junto à cidade."
+   }
+  },
+  {
+   "id": "xtesxM3C6do",
+   "title": "Trekking a Laguna Cerro Castillo (Carretera Austral)",
+   "channel": "Los Buenos Viajes",
+   "spot": "Mirador Laguna Cerro Castillo",
+   "about": {
+    "es": "Resumen del trekking a la laguna del cerro Castillo.",
+    "en": "Summary of the hike to the Cerro Castillo lagoon.",
+    "pt": "Resumo do trekking até a lagoa do cerro Castillo."
+   }
+  },
+  {
+   "id": "Dxf-nbqHqpE",
+   "title": "Travesía Cerro Castillo (Las Horquetas) [4K] Parte 1/4",
+   "channel": "Natural Trekking",
+   "spot": "Travesía Las Horquetas",
+   "about": {
+    "es": "Primer día de la travesía Las Horquetas.",
+    "en": "Day one of the Las Horquetas traverse.",
+    "pt": "Primeiro dia da travessia Las Horquetas."
+   }
+  },
+  {
+   "id": "OCaj8GtpzLk",
+   "title": "Trekking Patagonia | Lagunas Altas, Parque Patagonia",
+   "channel": "Los Viajeros del Sur",
+   "spot": "Lagunas Altas",
+   "about": {
+    "es": "El circuito Lagunas Altas en el valle Chacabuco.",
+    "en": "The Lagunas Altas loop in the Chacabuco valley.",
+    "pt": "O circuito Lagunas Altas no vale Chacabuco."
+   }
+  },
+  {
+   "id": "B2ms0HzGRlI",
+   "title": "Trekking en Parque Nacional Patagonia sector Tamango",
+   "channel": "DIEGO BACKPACKER",
+   "spot": "Tamango: sendero Los Huemules",
+   "about": {
+    "es": "Senderos del sector Tamango, junto a Cochrane.",
+    "en": "Trails in the Tamango sector, by Cochrane.",
+    "pt": "Trilhas do setor Tamango, junto a Cochrane."
+   }
+  },
+  {
+   "id": "9MhOoaprPEM",
+   "title": "Caleta Tortel: el pueblo de pasarelas de madera en la Patagonia",
+   "channel": "Marca Chile",
+   "spot": "Pasarelas y Cerro Vigía",
+   "about": {
+    "es": "Caleta Tortel y sus pasarelas de madera, por Marca Chile.",
+    "en": "Caleta Tortel and its wooden boardwalks, by Marca Chile.",
+    "pt": "Caleta Tortel e suas passarelas de madeira, pela Marca Chile."
+   }
+  }
+ ]
+}

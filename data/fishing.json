@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:30:00Z",
+ "updated": "2026-12-16T21:30:23Z",
  "ui": {
   "es": {
    "menu": "Pesca",
@@ -116,10 +116,1306 @@
    }
   }
  },
- "spots": [],
- "species": [],
- "gear": [],
- "rules": null,
+ "spots": [
+  {
+   "id": "futaleufu",
+   "name": "Río Futaleufú",
+   "town": "Futaleufú",
+   "type": "river",
+   "lat": -43.19,
+   "lng": -71.87,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café",
+    "trucha de arroyo",
+    "salmón chinook"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Río grande y rápido: lo más seguro es con guía y bote o balsa. Hay acceso de orilla en puentes y caminos públicos cerca del pueblo.",
+    "en": "Big, fast river: safest with a guide and a drift boat or raft. There is bank access at bridges and public roads near town.",
+    "pt": "Rio grande e rápido: o mais seguro é com guia e barco ou bote. Há acesso pela margem em pontes e estradas públicas perto da vila."
+   },
+   "rules": {
+    "es": "Provincia de Palena (Los Lagos): solo señuelo artificial con un anzuelo simple sin rebarba. Desde la frontera hasta el sector Sofía (43°15'42\" S 71°53'26\" O) hay que devolver todos los salmónidos. Prohibido pescar desde puentes y de 22:00 a 06:00.",
+    "en": "Palena province (Los Lagos): artificial lures only, with one single barbless hook. From the border down to the Sofía sector (43°15'42\" S 71°53'26\" W) all salmonids must be released. No fishing from bridges or between 22:00 and 06:00.",
+    "pt": "Província de Palena (Los Lagos): só isca artificial com um anzol simples sem farpa. Da fronteira até o setor Sofía (43°15'42\" S 71°53'26\" O) todos os salmonídeos devem ser soltos. Proibido pescar de pontes e das 22:00 às 06:00."
+   },
+   "desc": {
+    "es": "Famoso por su agua turquesa y sus rápidos, baja desde Argentina hasta el lago Yelcho. Tiene truchas arcoíris y marrones durante toda la temporada.",
+    "en": "Famous for its turquoise water and rapids, it flows from Argentina into Lago Yelcho. It holds rainbow and brown trout all season.",
+    "pt": "Famoso pela água turquesa e pelas corredeiras, desce da Argentina até o lago Yelcho. Tem trutas arco-íris e marrons durante toda a temporada."
+   },
+   "sources": [
+    "https://chile.travel/blog/los-mejores-lugares-de-chile-para-la-pesca-con-mosca/",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ],
+   "photos": [
+    [
+     "fish/futaleufu-1",
+     "Kaaty.7",
+     "CC BY-SA 3.0",
+     "Río_Futaleufú_-_Chile.JPG"
+    ],
+    [
+     "fish/futaleufu-2",
+     "Ignacio Mendía",
+     "CC BY-SA 4.0",
+     "Futaleufu_River_in_Reserva_nacional_Futaleufú.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "espolon",
+   "name": "Lago Espolón",
+   "town": "Futaleufú",
+   "type": "lake",
+   "lat": -43.22,
+   "lng": -71.93,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "A unos 9 km de Futaleufú, camino a Chaitén. Se puede pescar desde la orilla en playas y campings; con bote se llega a más lugares.",
+    "en": "About 9 km from Futaleufú on the road to Chaitén. You can fish from the shore at beaches and campsites; a boat reaches more water.",
+    "pt": "A cerca de 9 km de Futaleufú, na estrada para Chaitén. Dá para pescar da margem em praias e campings; de barco se alcançam mais pontos."
+   },
+   "rules": {
+    "es": "Rigen las normas de la provincia de Palena: anzuelo simple sin rebarba y devolución de las truchas.",
+    "en": "Palena province rules apply: single barbless hook, and trout must be released.",
+    "pt": "Valem as regras da província de Palena: anzol simples sem farpa e devolução das trutas."
+   },
+   "desc": {
+    "es": "Lago tranquilo de 178 ha cerca de Futaleufú, con abundantes truchas arcoíris y marrones. Sirve tanto para principiantes como para expertos.",
+    "en": "A calm 178 ha lake near Futaleufú with plenty of rainbow and brown trout. Good for beginners and experts alike.",
+    "pt": "Lago tranquilo de 178 ha perto de Futaleufú, com muitas trutas arco-íris e marrons. Bom para iniciantes e experientes."
+   },
+   "sources": [
+    "https://chile.travel/blog/los-mejores-lugares-de-chile-para-la-pesca-con-mosca/"
+   ],
+   "photos": [
+    [
+     "fish/espolon-1",
+     "OutCrow",
+     "CC BY-SA 3.0",
+     "Lago_Espolón.JPG"
+    ]
+   ]
+  },
+  {
+   "id": "lago-yelcho",
+   "name": "Lago Yelcho",
+   "town": "Puerto Cárdenas",
+   "type": "lake",
+   "lat": -43.16,
+   "lng": -72.43,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris",
+    "trucha de arroyo"
+   ],
+   "months": "dic–mar",
+   "techniques": [
+    "fly",
+    "spinning",
+    "trolling"
+   ],
+   "access": {
+    "es": "Puerto Cárdenas está en la Carretera Austral, a unos 45 km de Chaitén. Para pescar bien hace falta bote; hay lodges y guías.",
+    "en": "Puerto Cárdenas is on the Carretera Austral, about 45 km from Chaitén. You need a boat to fish it well; there are lodges and guides.",
+    "pt": "Puerto Cárdenas fica na Carretera Austral, a uns 45 km de Chaitén. Para pescar bem é preciso barco; há lodges e guias."
+   },
+   "rules": {
+    "es": "Rigen las normas de la provincia de Palena: anzuelo simple sin rebarba y devolución de las truchas.",
+    "en": "Palena province rules apply: single barbless hook, and trout must be released.",
+    "pt": "Valem as regras da província de Palena: anzol simples sem farpa e devolução das trutas."
+   },
+   "desc": {
+    "es": "Lago grande y verde donde, en los juncales, se ven truchas grandes comiendo libélulas y caballitos del diablo. Es ideal para pescar al ojo desde un bote.",
+    "en": "A large green lake where big trout feed on dragonflies and damselflies in the reed beds. Great for sight fishing from a boat.",
+    "pt": "Lago grande e verde onde, nos juncais, trutas grandes comem libélulas e donzelinhas. Ótimo para pescar à vista de barco."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=972",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.hatchmag.com/articles/deep-and-green/7714425"
+   ],
+   "photos": [
+    [
+     "fish/lago-yelcho-1",
+     "An American in Chile",
+     "CC BY-SA 4.0",
+     "Lago_yelcho_wikipedia.jpg"
+    ],
+    [
+     "fish/lago-yelcho-2",
+     "Daniel P. Gauer from Porto Alegre, Brasil",
+     "CC BY 2.0",
+     "Lago_Yelcho_-_Pt.Piedra_(3582832153).jpg"
+    ]
+   ]
+  },
+  {
+   "id": "rio-yelcho",
+   "name": "Río Yelcho",
+   "town": "Puerto Cárdenas",
+   "type": "river",
+   "lat": -43.17,
+   "lng": -72.45,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris",
+    "salmón chinook"
+   ],
+   "months": "dic–mar",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Es el desagüe del lago, en Puerto Cárdenas. Es un río grande que se pesca sobre todo desde bote con guía.",
+    "en": "It is the lake's outlet, at Puerto Cárdenas. It is a big river, fished mostly from a boat with a guide.",
+    "pt": "É o escoadouro do lago, em Puerto Cárdenas. É um rio grande, pescado sobretudo de barco com guia."
+   },
+   "rules": {
+    "es": "Rigen las normas de la provincia de Palena: anzuelo simple sin rebarba, devolución de las truchas y como máximo 1 salmón (salar, coho o chinook) al día.",
+    "en": "Palena province rules apply: single barbless hook, trout released, and at most 1 salmon (Atlantic, coho or chinook) a day.",
+    "pt": "Valem as regras da província de Palena: anzol simples sem farpa, trutas soltas e no máximo 1 salmão (salar, coho ou chinook) por dia."
+   },
+   "desc": {
+    "es": "Río ancho y caudaloso entre el lago Yelcho y el mar. Es la base de los lodges de Puerto Cárdenas.",
+    "en": "A wide, powerful river between Lago Yelcho and the sea. It is the home water of the Puerto Cárdenas lodges.",
+    "pt": "Rio largo e caudaloso entre o lago Yelcho e o mar. É a base dos lodges de Puerto Cárdenas."
+   },
+   "sources": [
+    "https://www.rutadelosparques.org/en/?p=972",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ],
+   "photos": [
+    [
+     "fish/rio-yelcho-1",
+     "Rodrigo Valenzuela Aceval",
+     "Public domain",
+     "Rio_yelcho.JPG"
+    ],
+    [
+     "fish/rio-yelcho-2",
+     "Nicolás from seno de reloncaví, Chile",
+     "CC BY-SA 2.0",
+     "Puente_río_yelcho_(32955402406).jpg"
+    ]
+   ]
+  },
+  {
+   "id": "palena",
+   "name": "Río Palena",
+   "town": "La Junta",
+   "type": "river",
+   "lat": -43.97,
+   "lng": -72.4,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café",
+    "salmón chinook"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning",
+    "trolling"
+   ],
+   "access": {
+    "es": "Se pesca desde la orilla o en bote. Por su tamaño conviene ir con guía de La Junta.",
+    "en": "You can fish from the bank or a boat. Because of its size, a guide from La Junta is advisable.",
+    "pt": "Pesca-se da margem ou de barco. Pelo tamanho, convém ir com guia de La Junta."
+   },
+   "rules": {
+    "es": "El río pasa por dos regiones: aguas arriba, en la comuna de Palena, rigen las normas de Los Lagos; en La Junta y aguas abajo, las de Aysén. Confirma con Sernapesca cuál aplica en tu tramo.",
+    "en": "The river crosses two regions: upstream in Palena commune, Los Lagos rules apply; at La Junta and downstream, Aysén rules apply. Check with Sernapesca which applies to your stretch.",
+    "pt": "O rio passa por duas regiões: rio acima, na comuna de Palena, valem as regras de Los Lagos; em La Junta e rio abaixo, as de Aysén. Confirme com a Sernapesca qual vale no seu trecho."
+   },
+   "desc": {
+    "es": "Gran río de la Patagonia norte, conocido por sus truchas arcoíris y su salmón chinook.",
+    "en": "A large northern-Patagonia river known for rainbow trout and chinook salmon.",
+    "pt": "Grande rio da Patagônia norte, conhecido pelas trutas arco-íris e pelo salmão chinook."
+   },
+   "sources": [
+    "https://chile.travel/blog/los-mejores-lugares-de-chile-para-la-pesca-con-mosca/",
+    "https://www.interpatagonia.com/lajunta/pesca-la-junta.html",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photos": [
+    [
+     "fish/palena-1",
+     "Jmedranoo",
+     "CC BY-SA 3.0",
+     "Rio_Palena_3.JPG"
+    ],
+    [
+     "fish/palena-2",
+     "Jason Hollinger",
+     "CC BY 2.0",
+     "Confluence_of_Rio_Frio_and_Rio_Palena_(3184505589).jpg"
+    ]
+   ]
+  },
+  {
+   "id": "rosselot",
+   "name": "Lago Rosselot",
+   "town": "La Junta",
+   "type": "lake",
+   "lat": -44.05,
+   "lng": -72.36,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Está a unos 8 km de La Junta. Se sale en bote desde la desembocadura del río Rosselot; hay salidas guiadas que incluyen bote y chalecos.",
+    "en": "About 8 km from La Junta. Boats launch where the Rosselot river enters the lake; guided trips include the boat and life jackets.",
+    "pt": "A cerca de 8 km de La Junta. Sai-se de barco na foz do rio Rosselot; há passeios guiados com barco e coletes."
+   },
+   "rules": {
+    "es": "Rigen las normas generales de Aysén (ver la sección Reglas).",
+    "en": "Aysén general rules apply (see the Rules section).",
+    "pt": "Valem as regras gerais de Aysén (veja a seção Regras)."
+   },
+   "desc": {
+    "es": "Lago largo y angosto rodeado de bosque, cerca de La Junta. Es fácil de pescar en un día con guía.",
+    "en": "A long, narrow lake surrounded by forest near La Junta. An easy guided day out.",
+    "pt": "Lago longo e estreito cercado de floresta, perto de La Junta. Fácil de pescar num dia com guia."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/lajunta/pesca-la-junta.html",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photos": [
+    [
+     "fish/rosselot-1",
+     "Otávio Nogueira from Fortaleza, BR",
+     "CC BY 2.0",
+     "Lago_Rosselot_(53599842198).jpg"
+    ],
+    [
+     "fish/rosselot-2",
+     "Otávio Nogueira from Fortaleza, BR",
+     "CC BY 2.0",
+     "Lago_Rosselot_-2_(53600093050).jpg"
+    ]
+   ]
+  },
+  {
+   "id": "cisnes",
+   "name": "Río Cisnes",
+   "town": "Villa Amengual / Puerto Cisnes",
+   "type": "river",
+   "lat": -44.75,
+   "lng": -72.05,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "La Carretera Austral lo cruza cerca de Villa Amengual, y el camino X-25 va por su valle. El tramo final, cerca de Puerto Cisnes, es tranquilo y se puede recorrer en kayak.",
+    "en": "The Carretera Austral crosses it near Villa Amengual, and road X-25 runs up its valley. The lower stretch near Puerto Cisnes is calm and can be paddled by kayak.",
+    "pt": "A Carretera Austral cruza o rio perto de Villa Amengual, e a estrada X-25 segue pelo vale. O trecho final, perto de Puerto Cisnes, é calmo e dá para fazer de caiaque."
+   },
+   "rules": {
+    "es": "Rigen las normas generales de Aysén.",
+    "en": "Aysén general rules apply.",
+    "pt": "Valem as regras gerais de Aysén."
+   },
+   "desc": {
+    "es": "Río largo que nace en la frontera y llega al mar en Puerto Cisnes. Villa Amengual es una parada clásica para pescar con mosca.",
+    "en": "A long river that rises at the border and reaches the sea at Puerto Cisnes. Villa Amengual is a classic fly-fishing stop.",
+    "pt": "Rio longo que nasce na fronteira e chega ao mar em Puerto Cisnes. Villa Amengual é uma parada clássica para pesca com mosca."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/puerto-cisnes/rio-cisnes-kayak-y-pesca.html",
+    "https://www.rutadelosparques.org/en/?p=980",
+    "https://deneki.com/2009/04/chile-west-destinations-part-three-cisnes/"
+   ],
+   "photos": [
+    [
+     "fish/cisnes-1",
+     "Rosario Nieto Chadwick",
+     "CC BY 3.0",
+     "Rio_Cisnes_(93174261).jpeg"
+    ],
+    [
+     "fish/cisnes-2",
+     "OutCrow",
+     "CC BY-SA 3.0",
+     "Valle_del_Cisne.JPG"
+    ]
+   ]
+  },
+  {
+   "id": "manihuales",
+   "name": "Río Mañihuales",
+   "town": "Villa Mañihuales",
+   "type": "river",
+   "lat": -45.17,
+   "lng": -72.15,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris",
+    "salmón chinook"
+   ],
+   "months": "dic–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "La Carretera Austral lo sigue entre Villa Mañihuales y la confluencia con el Simpson. Se pesca desde la orilla en puentes, aunque la mayoría de las salidas son en balsa con guía.",
+    "en": "The Carretera Austral follows it between Villa Mañihuales and its confluence with the Simpson. You can fish from the bank at bridges, but most trips are guided raft floats.",
+    "pt": "A Carretera Austral o acompanha entre Villa Mañihuales e a confluência com o Simpson. Dá para pescar da margem nas pontes, mas a maioria das saídas é de bote com guia."
+   },
+   "rules": {
+    "es": "El sector El Toqui es zona de desove del chinook: ahí está prohibido pescar todo el año, aunque sea con devolución.",
+    "en": "The El Toqui sector is a chinook spawning area: fishing is banned there all year, even catch and release.",
+    "pt": "O setor El Toqui é área de desova do chinook: ali é proibido pescar o ano todo, mesmo com devolução."
+   },
+   "desc": {
+    "es": "Uno de los ríos favoritos de los guías de Coyhaique. Las truchas marrones de más de 50 cm son frecuentes.",
+    "en": "One of the Coyhaique guides' favourite rivers. Brown trout over 50 cm are common.",
+    "pt": "Um dos rios favoritos dos guias de Coyhaique. Trutas marrons de mais de 50 cm são comuns."
+   },
+   "sources": [
+    "https://farbank.com/blogs/fly-water-travel/coyhaique-river-lodge-news-article",
+    "https://tailwatersflyfishing.com/pages/fish-cinco-rios",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ],
+   "photos": [
+    [
+     "fish/manihuales-1",
+     "LBM1948",
+     "CC BY-SA 4.0",
+     "Mañihuales_6.jpg"
+    ],
+    [
+     "fish/manihuales-2",
+     "LBM1948",
+     "CC BY-SA 4.0",
+     "Mañihuales_4.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "nirehuao",
+   "name": "Río Ñirehuao",
+   "town": "Villa Ñirehuao / Villa Mañihuales",
+   "type": "river",
+   "lat": -45.2,
+   "lng": -71.8,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris",
+    "salmón chinook"
+   ],
+   "months": "dic–abr",
+   "techniques": [
+    "fly"
+   ],
+   "access": {
+    "es": "Río de estepa al que se llega por caminos de ripio al noreste de Coyhaique. Gran parte de sus orillas son privadas, así que se recomienda ir con guía.",
+    "en": "A steppe river reached on gravel roads northeast of Coyhaique. Much of the bank is private land, so a guide is recommended.",
+    "pt": "Rio de estepe acessado por estradas de cascalho a nordeste de Coyhaique. Grande parte das margens é privada, por isso se recomenda ir com guia."
+   },
+   "rules": {
+    "es": "El sector Mañihuales es zona de desove del chinook: ahí está prohibido pescar todo el año, aunque sea con devolución.",
+    "en": "The Mañihuales sector is a chinook spawning area: fishing is banned there all year, even catch and release.",
+    "pt": "O setor Mañihuales é área de desova do chinook: ali é proibido pescar o ano todo, mesmo com devolução."
+   },
+   "desc": {
+    "es": "Río de pradera con meandros, quizás el más famoso de la zona de Coyhaique. Es ideal para pescar con mosca seca y terrestres.",
+    "en": "A meandering meadow river, perhaps the most famous around Coyhaique. Ideal for dry flies and terrestrials.",
+    "pt": "Rio de pradaria com meandros, talvez o mais famoso da região de Coyhaique. Ideal para mosca seca e terrestres."
+   },
+   "sources": [
+    "https://farbank.com/blogs/fly-water-travel/coyhaique-river-lodge-news-article",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ]
+  },
+  {
+   "id": "simpson",
+   "name": "Río Simpson",
+   "town": "Coyhaique",
+   "type": "river",
+   "lat": -45.55,
+   "lng": -72.2,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris",
+    "salmón coho",
+    "salmón chinook"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Corre junto a la ruta Coyhaique–Puerto Aysén (Reserva Nacional Río Simpson). Hay acceso público, sobre todo en los puentes, pero pocas rampas para botes.",
+    "en": "It runs alongside the Coyhaique–Puerto Aysén road (Río Simpson National Reserve). There is public access, especially at bridges, but few boat ramps.",
+    "pt": "Corre ao lado da estrada Coyhaique–Puerto Aysén (Reserva Nacional Río Simpson). Há acesso público, sobretudo nas pontes, mas poucas rampas para barcos."
+   },
+   "rules": {
+    "es": "Rigen las normas generales de Aysén.",
+    "en": "Aysén general rules apply.",
+    "pt": "Valem as regras gerais de Aysén."
+   },
+   "desc": {
+    "es": "Río de piedras al estilo de Montana, con buenas eclosiones de tricópteros y efímeras. Sus truchas suelen medir 35–55 cm.",
+    "en": "A Montana-style freestone river with strong caddis and mayfly hatches. Its trout typically run 35–55 cm.",
+    "pt": "Rio de pedras no estilo de Montana, com boas eclosões de tricópteros e efemerópteros. As trutas costumam medir 35–55 cm."
+   },
+   "sources": [
+    "https://www.gochile.cl/en/articles/the-enigmatic-simpson-river.amp",
+    "https://farbank.com/blogs/fly-water-travel/coyhaique-river-lodge-news-article",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ],
+   "photos": [
+    [
+     "fish/simpson-1",
+     "Hayleen E. Cid A",
+     "CC BY-SA 3.0",
+     "Río_Simpson.jpg"
+    ],
+    [
+     "fish/simpson-2",
+     "Lin linao",
+     "CC BY-SA 3.0",
+     "Río_Simpson_en_Coyhaique.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "elizalde",
+   "name": "Lago Elizalde",
+   "town": "Coyhaique",
+   "type": "lake",
+   "lat": -45.75,
+   "lng": -72.33,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning",
+    "trolling"
+   ],
+   "access": {
+    "es": "Está a unos 33 km al sur de Coyhaique por camino de ripio. Hay acceso desde la orilla, y el corto río Desagüe sale del lago.",
+    "en": "About 33 km south of Coyhaique on a gravel road. There is shore access, and the short Desagüe river flows out of the lake.",
+    "pt": "A cerca de 33 km ao sul de Coyhaique por estrada de cascalho. Há acesso pela margem, e o curto rio Desagüe sai do lago."
+   },
+   "rules": {
+    "es": "En los lagos de Aysén la devolución es obligatoria del 12 oct al 9 nov y del 2 abr al 6 may.",
+    "en": "In Aysén lakes, catch and release is mandatory from 12 Oct to 9 Nov and from 2 Apr to 6 May.",
+    "pt": "Nos lagos de Aysén a devolução é obrigatória de 12 out a 9 nov e de 2 abr a 6 mai."
+   },
+   "desc": {
+    "es": "Lago de montaña rodeado de bosque. En su desagüe hay truchas de 43–58 cm.",
+    "en": "A mountain lake ringed by forest. Its outlet river holds trout of 43–58 cm.",
+    "pt": "Lago de montanha cercado de floresta. No escoadouro há trutas de 43–58 cm."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://farbank.com/blogs/fly-water-travel/coyhaique-river-lodge-news-article"
+   ],
+   "photos": [
+    [
+     "fish/elizalde-1",
+     "Brunomassri",
+     "CC BY-SA 4.0",
+     "Lago_Elizalde.jpg"
+    ],
+    [
+     "fish/elizalde-2",
+     "Manolitolaserena",
+     "CC BY-SA 4.0",
+     "Lago.elizalde_chile_aysen.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "pollux",
+   "name": "Lago Pollux",
+   "town": "Coyhaique",
+   "type": "lake",
+   "lat": -45.68,
+   "lng": -71.88,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café"
+   ],
+   "months": "dic–mar",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Está a unos 20 km al sureste de Coyhaique. Muchos accesos cruzan campos privados, así que pide permiso o ve con guía.",
+    "en": "About 20 km southeast of Coyhaique. Many access points cross private land, so ask permission or go with a guide.",
+    "pt": "A cerca de 20 km a sudeste de Coyhaique. Muitos acessos cruzam terras privadas, então peça permissão ou vá com guia."
+   },
+   "rules": {
+    "es": "El desagüe del lago es zona de desove de la trucha arcoíris: ahí está prohibido pescar todo el año, aunque sea con devolución.",
+    "en": "The lake's outlet is a rainbow trout spawning area: fishing is banned there all year, even catch and release.",
+    "pt": "O escoadouro do lago é área de desova da truta arco-íris: ali é proibido pescar o ano todo, mesmo com devolução."
+   },
+   "desc": {
+    "es": "Lago de estepa cerca de Coyhaique, conocido por sus truchas arcoíris grandes.",
+    "en": "A steppe lake near Coyhaique known for large rainbow trout.",
+    "pt": "Lago de estepe perto de Coyhaique, conhecido pelas trutas arco-íris grandes."
+   },
+   "sources": [
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx",
+    "https://de.slideshare.net/pigeon_racer/chilean-patagonia-part-2-the-fishing-1227023651433199-91"
+   ]
+  },
+  {
+   "id": "frio",
+   "name": "Lago Frío",
+   "town": "Coyhaique",
+   "type": "lake",
+   "lat": -45.66,
+   "lng": -71.93,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café"
+   ],
+   "months": "dic–mar",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Está a unos 20 minutos de Coyhaique. Varios lodges y guías locales lo usan; algunos accesos son privados.",
+    "en": "About 20 minutes from Coyhaique. Several lodges and local guides fish it; some access points are private.",
+    "pt": "A cerca de 20 minutos de Coyhaique. Vários lodges e guias locais o usam; alguns acessos são privados."
+   },
+   "rules": {
+    "es": "El desagüe del lago es zona de desove de la trucha arcoíris: ahí está prohibido pescar todo el año, aunque sea con devolución.",
+    "en": "The lake's outlet is a rainbow trout spawning area: fishing is banned there all year, even catch and release.",
+    "pt": "O escoadouro do lago é área de desova da truta arco-íris: ali é proibido pescar o ano todo, mesmo com devolução."
+   },
+   "desc": {
+    "es": "Lago pequeño de aguas claras cerca de Coyhaique, bueno para pescar truchas desde la orilla.",
+    "en": "A small clear-water lake near Coyhaique, good for trout from the shore.",
+    "pt": "Lago pequeno de águas claras perto de Coyhaique, bom para trutas da margem."
+   },
+   "sources": [
+    "https://www.pressreader.com/chile/patagon-journal/20210201/283845806143408",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ]
+  },
+  {
+   "id": "paloma",
+   "name": "Río Paloma",
+   "town": "Coyhaique",
+   "type": "river",
+   "lat": -45.84,
+   "lng": -72.39,
+   "approx": true,
+   "species": [
+    "trucha arcoíris",
+    "trucha café"
+   ],
+   "months": "oct–may",
+   "techniques": [
+    "fly"
+   ],
+   "access": {
+    "es": "Río pequeño al sur de Coyhaique. Conviene ir con guía local por los accesos y los caminos.",
+    "en": "A small river south of Coyhaique. A local guide is advisable for access and roads.",
+    "pt": "Rio pequeno ao sul de Coyhaique. Convém ir com guia local por causa dos acessos e das estradas."
+   },
+   "rules": {
+    "es": "Devolución obligatoria de todas las truchas durante toda la temporada (12 oct–6 may).",
+    "en": "All trout must be released for the whole season (12 Oct–6 May).",
+    "pt": "Devolução obrigatória de todas as trutas durante toda a temporada (12 out–6 mai)."
+   },
+   "desc": {
+    "es": "Uno de los ríos emblemáticos de Coyhaique. Es solo para pescar con devolución.",
+    "en": "One of Coyhaique's iconic rivers, and catch and release only.",
+    "pt": "Um dos rios emblemáticos de Coyhaique. É só para pesca com devolução."
+   },
+   "sources": [
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/",
+    "https://fishbrain.com/fishing-waters/VjGAYV8c/rio-la-paloma"
+   ]
+  },
+  {
+   "id": "aysen",
+   "name": "Río Aysén",
+   "town": "Puerto Aysén",
+   "type": "river",
+   "lat": -45.4,
+   "lng": -72.69,
+   "approx": true,
+   "species": [
+    "salmón chinook",
+    "trucha café",
+    "trucha arcoíris",
+    "salmón coho"
+   ],
+   "months": "nov–ene (chinook)",
+   "techniques": [
+    "spinning",
+    "trolling",
+    "fly"
+   ],
+   "access": {
+    "es": "Río ancho de estuario en Puerto Aysén. Se pesca desde la orilla en la ciudad o en bote, con guía, entre la desembocadura (La Barra) y la confluencia con el río Blanco.",
+    "en": "A wide estuary river at Puerto Aysén. Fish from the bank in town, or by boat with a guide between the mouth (La Barra) and the Río Blanco confluence.",
+    "pt": "Rio largo de estuário em Puerto Aysén. Pesca-se da margem na cidade ou de barco, com guia, entre a foz (La Barra) e a confluência com o rio Blanco."
+   },
+   "rules": {
+    "es": "Chinook: del 12 oct al 15 ene, 2 ejemplares por día. En 2025–26 hubo una extensión hasta el 28 feb entre La Barra y el río Blanco; no está confirmada para 2026–27.",
+    "en": "Chinook: 12 Oct–15 Jan, 2 fish a day. In 2025–26 there was an extension to 28 Feb between La Barra and the Río Blanco; it is not confirmed for 2026–27.",
+    "pt": "Chinook: de 12 out a 15 jan, 2 exemplares por dia. Em 2025–26 houve extensão até 28 fev entre La Barra e o rio Blanco; não está confirmada para 2026–27."
+   },
+   "desc": {
+    "es": "El principal río para pescar salmón chinook en Aysén, justo en la ciudad de Puerto Aysén.",
+    "en": "Aysén's main chinook salmon river, right in the town of Puerto Aysén.",
+    "pt": "O principal rio para pescar salmão chinook em Aysén, bem na cidade de Puerto Aysén."
+   },
+   "sources": [
+    "https://source.subpesca.cl/portal/615/articles-128480_documento.pdf",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ],
+   "photos": [
+    [
+     "fish/aysen-1",
+     "Lin linao",
+     "CC BY-SA 3.0",
+     "Río_Aysén_desde_el_puente.JPG"
+    ],
+    [
+     "fish/aysen-2",
+     "Hayleen E. Cid A",
+     "CC BY-SA 3.0",
+     "El_Río_de_Aysén.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "general-carrera",
+   "name": "Lago General Carrera",
+   "town": "Puerto Río Tranquilo / Puerto Guadal",
+   "type": "lake",
+   "lat": -46.84,
+   "lng": -72.7,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "spinning",
+    "trolling",
+    "fly"
+   ],
+   "access": {
+    "es": "Hay playas públicas en Puerto Guadal y en Bahía Mansa (a 5 km de Puerto Río Tranquilo). El desagüe del lago está a unos 18 km de Guadal. Cuidado con el viento si sales en bote.",
+    "en": "There are public beaches at Puerto Guadal and Bahía Mansa (5 km from Puerto Río Tranquilo). The lake outlet is about 18 km from Guadal. Beware of wind if you go out in a boat.",
+    "pt": "Há praias públicas em Puerto Guadal e em Bahía Mansa (a 5 km de Puerto Río Tranquilo). O escoadouro do lago fica a uns 18 km de Guadal. Cuidado com o vento se sair de barco."
+   },
+   "rules": {
+    "es": "En los lagos de Aysén la devolución es obligatoria del 12 oct al 9 nov y del 2 abr al 6 may.",
+    "en": "In Aysén lakes, catch and release is mandatory from 12 Oct to 9 Nov and from 2 Apr to 6 May.",
+    "pt": "Nos lagos de Aysén a devolução é obrigatória de 12 out a 9 nov e de 2 abr a 6 mai."
+   },
+   "desc": {
+    "es": "El lago más grande de Chile, de color turquesa, con truchas de lago grandes. Lanzar cucharas desde la orilla funciona bien.",
+    "en": "Chile's largest lake, turquoise in colour, with big lake trout. Casting spoons from the shore works well.",
+    "pt": "O maior lago do Chile, de cor turquesa, com trutas de lago grandes. Lançar colheres da margem funciona bem."
+   },
+   "sources": [
+    "https://www.interpatagonia.com/chilechico-puertoibanez/lago-carrera-puerto-guadal.html",
+    "https://www.interpatagonia.com/puerto-tranquilo/lago-general-carrera-a-partir-de-puerto-rio-tranquilo.html",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photos": [
+    [
+     "fish/general-carrera-1",
+     "Daniel P. Gauer from Porto Alegre, Brasil",
+     "CC BY 2.0",
+     "Lago_General_Carrera_(3583690334).jpg"
+    ],
+    [
+     "fish/general-carrera-2",
+     "LBM1948",
+     "CC BY-SA 4.0",
+     "Lago_General_Carrera_2.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "bertrand",
+   "name": "Lago Bertrand",
+   "town": "Puerto Bertrand",
+   "type": "lake",
+   "lat": -47,
+   "lng": -72.83,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Puerto Bertrand está en la Carretera Austral y lo conectan los buses Coyhaique–Cochrane. Se pesca desde la orilla y en bote, junto a los acantilados.",
+    "en": "Puerto Bertrand is on the Carretera Austral, served by Coyhaique–Cochrane buses. Fish from the shore or by boat along the cliffs.",
+    "pt": "Puerto Bertrand fica na Carretera Austral, servido pelos ônibus Coyhaique–Cochrane. Pesca-se da margem ou de barco, junto às falésias."
+   },
+   "rules": {
+    "es": "En los lagos de Aysén la devolución es obligatoria del 12 oct al 9 nov y del 2 abr al 6 may.",
+    "en": "In Aysén lakes, catch and release is mandatory from 12 Oct to 9 Nov and from 2 Apr to 6 May.",
+    "pt": "Nos lagos de Aysén a devolução é obrigatória de 12 out a 9 nov e de 2 abr a 6 mai."
+   },
+   "desc": {
+    "es": "Lago turquesa que une el General Carrera con el nacimiento del río Baker.",
+    "en": "A turquoise lake linking General Carrera to the source of the Baker river.",
+    "pt": "Lago turquesa que liga o General Carrera à nascente do rio Baker."
+   },
+   "sources": [
+    "https://hatch.travel/baker",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/patagonia-chile-fly-fishing-trip-report-patagonia-baker-lodge-april-2025",
+    "https://www.rutadelosparques.org/en/?p=948"
+   ],
+   "photos": [
+    [
+     "fish/bertrand-1",
+     "Manxuc",
+     "CC BY-SA 4.0",
+     "Lago_Bertrand_1.jpg"
+    ],
+    [
+     "fish/bertrand-2",
+     "Camila Eyzaguirre",
+     "CC BY-SA 3.0",
+     "Puente_En_Lago_Bertrand_(260731065).jpeg"
+    ]
+   ]
+  },
+  {
+   "id": "baker",
+   "name": "Río Baker",
+   "town": "Puerto Bertrand / Cochrane",
+   "type": "river",
+   "lat": -47.03,
+   "lng": -72.81,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "nov–abr",
+   "techniques": [
+    "fly",
+    "spinning"
+   ],
+   "access": {
+    "es": "Es el río más caudaloso de Chile y tiene rápidos peligrosos: pesca desde la orilla solo en lugares seguros, o con lodges y guías (Green Baker, Patagonia Baker).",
+    "en": "Chile's highest-volume river, with dangerous rapids: fish from the bank only at safe spots, or with lodges and guides (Green Baker, Patagonia Baker).",
+    "pt": "É o rio mais caudaloso do Chile e tem corredeiras perigosas: pesque da margem só em lugares seguros, ou com lodges e guias (Green Baker, Patagonia Baker)."
+   },
+   "rules": {
+    "es": "En los ríos de Aysén la devolución es obligatoria del 12 oct al 30 nov y del 1 mar al 6 may.",
+    "en": "In Aysén rivers, catch and release is mandatory from 12 Oct to 30 Nov and from 1 Mar to 6 May.",
+    "pt": "Nos rios de Aysén a devolução é obrigatória de 12 out a 30 nov e de 1 mar a 6 mai."
+   },
+   "desc": {
+    "es": "Río enorme y turquesa con buenas eclosiones de tricópteros y truchas marrones grandes.",
+    "en": "A huge turquoise river with good caddis hatches and big brown trout.",
+    "pt": "Rio enorme e turquesa com boas eclosões de tricópteros e trutas marrons grandes."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://hatch.travel/baker",
+    "https://www.orvis.com/green-baker-lodge/3FX4.html"
+   ],
+   "photos": [
+    [
+     "fish/baker-1",
+     "Manxuc",
+     "CC BY-SA 4.0",
+     "Río_Baker_llegando_a_Tortel.jpg"
+    ],
+    [
+     "fish/baker-2",
+     "Iñi Papi from Concepción, Chile",
+     "CC BY-SA 2.0",
+     "Río_Baker_-_Flickr_-_Iñi_Piñi.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "rio-cochrane",
+   "name": "Río Cochrane",
+   "town": "Cochrane",
+   "type": "river",
+   "lat": -47.25,
+   "lng": -72.57,
+   "approx": true,
+   "species": [
+    "trucha café",
+    "trucha arcoíris"
+   ],
+   "months": "dic–abr",
+   "techniques": [
+    "fly"
+   ],
+   "access": {
+    "es": "Sale del lago Cochrane junto al pueblo y bordea el sector Tamango del Parque Nacional Patagonia. Hay salidas guiadas en bote desde un muelle.",
+    "en": "It flows out of Lago Cochrane next to town and borders the Tamango sector of Patagonia National Park. Guided boat trips leave from a dock.",
+    "pt": "Sai do lago Cochrane junto à cidade e margeia o setor Tamango do Parque Nacional Patagonia. Há saídas guiadas de barco a partir de um cais."
+   },
+   "rules": {
+    "es": "Rigen las normas de Aysén. En los tramos dentro del parque nacional pueden aplicar reglas extra (ver la sección Reglas).",
+    "en": "Aysén rules apply. Extra rules may apply in stretches inside the national park (see the Rules section).",
+    "pt": "Valem as regras de Aysén. Nos trechos dentro do parque nacional podem valer regras extras (veja a seção Regras)."
+   },
+   "desc": {
+    "es": "Río muy claro y técnico, para pescar al ojo truchas grandes. Lo comparan con los mejores ríos de Nueva Zelanda.",
+    "en": "A very clear, technical river for sight fishing to big trout, often compared to New Zealand's best.",
+    "pt": "Rio muito claro e técnico, para pescar à vista trutas grandes. É comparado aos melhores da Nova Zelândia."
+   },
+   "sources": [
+    "https://www.orvis.com/product/patagonia-baker-lodge/3NKG.html",
+    "https://hatch.travel/baker",
+    "https://www.tur.com/en/cochrane-295/pesca-en-el-rio-cochrane-25360-1516"
+   ],
+   "photos": [
+    [
+     "fish/rio-cochrane-1",
+     "Natalia Reyes Escobar",
+     "CC BY-SA 4.0",
+     "Río_Cochrane_Reserva_Nacional_Lago_Cochrane_02.jpg"
+    ],
+    [
+     "fish/rio-cochrane-2",
+     "Manxuc",
+     "CC BY-SA 4.0",
+     "Río_Cochrane.jpg"
+    ]
+   ]
+  }
+ ],
+ "species": [
+  {
+   "id": "arcoiris",
+   "name": {
+    "es": "Trucha arcoíris",
+    "en": "Rainbow trout",
+    "pt": "Truta arco-íris"
+   },
+   "sci": "Oncorhynchus mykiss",
+   "origin": "introduced",
+   "id_tips": {
+    "es": "Franja rosada a lo largo del costado y muchos puntos negros pequeños, también en la cola. Boca que no pasa del ojo.",
+    "en": "Pink band along the side and many small black spots, including on the tail. Mouth does not reach past the eye.",
+    "pt": "Faixa rosada ao longo do flanco e muitos pontos pretos pequenos, inclusive na cauda. Boca não passa do olho."
+   },
+   "size": "30–55 cm",
+   "where": {
+    "es": "En casi todos los ríos y lagos. Los lagos de estepa (Pollux, Frío) tienen ejemplares grandes. Se pesca de nov a abr.",
+    "en": "In almost every river and lake. Steppe lakes (Pollux, Frío) hold big fish. Fished Nov–Apr.",
+    "pt": "Em quase todos os rios e lagos. Os lagos de estepe (Pollux, Frío) têm exemplares grandes. Pesca-se de nov a abr."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photo": [
+    "fish/arcoiris-1",
+    "Mike Anderson",
+    "CC BY-SA 3.0",
+    "Female_Rainbow_Trout_in_hand.JPG"
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": {
+    "es": "Trucha café (marrón o fario)",
+    "en": "Brown trout",
+    "pt": "Truta marrom"
+   },
+   "sci": "Salmo trutta",
+   "origin": "introduced",
+   "id_tips": {
+    "es": "Cuerpo dorado o café con puntos negros y rojos, a veces con aro claro. Cola casi sin puntos.",
+    "en": "Golden-brown body with black and red spots, often with pale halos. Tail has few or no spots.",
+    "pt": "Corpo dourado ou marrom com pontos pretos e vermelhos, às vezes com halo claro. Cauda quase sem pontos."
+   },
+   "size": "35–65 cm (las de lago y de mar son más grandes)",
+   "where": {
+    "es": "Ríos grandes (Mañihuales, Baker, Yelcho) y lagos. Las más grandes se pescan con streamer en primavera y otoño.",
+    "en": "Big rivers (Mañihuales, Baker, Yelcho) and lakes. The biggest are caught on streamers in spring and autumn.",
+    "pt": "Rios grandes (Mañihuales, Baker, Yelcho) e lagos. As maiores se pescam com streamer na primavera e no outono."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Salmo-trutta.html",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photo": [
+    "fish/cafe-1",
+    "USFWS",
+    "Public domain",
+    "Brown_trout_(Salmo_trutta).png"
+   ]
+  },
+  {
+   "id": "fontinalis",
+   "name": {
+    "es": "Trucha de arroyo (fontinalis)",
+    "en": "Brook trout",
+    "pt": "Truta-de-riacho (fontinalis)"
+   },
+   "sci": "Salvelinus fontinalis",
+   "origin": "introduced",
+   "id_tips": {
+    "es": "Dorso verde oscuro con marcas como gusanos. Puntos rojos con aro azul. Aletas inferiores con borde blanco y negro.",
+    "en": "Dark green back with worm-like markings. Red spots with blue halos. Lower fins edged in white and black.",
+    "pt": "Dorso verde-escuro com marcas como vermes. Pontos vermelhos com halo azul. Nadadeiras inferiores com borda branca e preta."
+   },
+   "size": "20–40 cm",
+   "where": {
+    "es": "Arroyos fríos y lagunas, en la zona de Futaleufú/Yelcho y en Aysén. Se pesca de nov a abr.",
+    "en": "Cold creeks and small lakes, around Futaleufú/Yelcho and in Aysén. Fished Nov–Apr.",
+    "pt": "Riachos frios e lagoas, na região de Futaleufú/Yelcho e em Aysén. Pesca-se de nov a abr."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Salvelinus-fontinalis.html",
+    "https://chile.travel/blog/los-mejores-lugares-de-chile-para-la-pesca-con-mosca/",
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ],
+   "photo": [
+    "fish/fontinalis-1",
+    "Photo by and (C)2007 Derek Ramsey (Ram-Man)",
+    "CC BY-SA 2.5",
+    "Brook_Trout_Salvelinus_fontinalis_2900px.jpg"
+   ]
+  },
+  {
+   "id": "chinook",
+   "name": {
+    "es": "Salmón chinook (rey)",
+    "en": "Chinook (king) salmon",
+    "pt": "Salmão chinook (rei)"
+   },
+   "sci": "Oncorhynchus tshawytscha",
+   "origin": "introduced",
+   "id_tips": {
+    "es": "Muy grande. Encías negras y puntos negros en el dorso y en toda la cola. Al remontar el río se oscurece.",
+    "en": "Very large. Black gums and black spots on the back and the whole tail. Darkens as it moves upriver.",
+    "pt": "Muito grande. Gengivas pretas e pontos pretos no dorso e em toda a cauda. Escurece ao subir o rio."
+   },
+   "size": "70–110 cm (10–25 kg o más)",
+   "where": {
+    "es": "Ríos Aysén, Simpson, Mañihuales/Ñirehuao, Palena y Yelcho. En Aysén se puede retener del 12 oct al 15 ene; las corridas fuertes son dic–feb.",
+    "en": "Aysén, Simpson, Mañihuales/Ñirehuao, Palena and Yelcho rivers. In Aysén it may be kept 12 Oct–15 Jan; the main runs are Dec–Feb.",
+    "pt": "Rios Aysén, Simpson, Mañihuales/Ñirehuao, Palena e Yelcho. Em Aysén pode ser retido de 12 out a 15 jan; as corridas fortes são dez–fev."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Oncorhynchus-tshawytscha.html",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx",
+    "https://www.swoop-patagonia.com/fishing-in-aysen"
+   ],
+   "photo": [
+    "fish/chinook-1",
+    "U.S. Geological Survey",
+    "Public domain",
+    "OncorhynchusTschawytscha2.jpg"
+   ]
+  },
+  {
+   "id": "coho",
+   "name": {
+    "es": "Salmón coho (plateado)",
+    "en": "Coho (silver) salmon",
+    "pt": "Salmão coho (prateado)"
+   },
+   "sci": "Oncorhynchus kisutch",
+   "origin": "introduced",
+   "id_tips": {
+    "es": "Plateado, con puntos solo en el dorso y en la parte alta de la cola. Encías blancas en la base de los dientes.",
+    "en": "Silvery, with spots only on the back and upper tail. White gums at the base of the teeth.",
+    "pt": "Prateado, com pontos só no dorso e na parte de cima da cauda. Gengivas brancas na base dos dentes."
+   },
+   "size": "50–75 cm",
+   "where": {
+    "es": "Ríos que desembocan en fiordos (Simpson/Aysén) y algunos lagos. Muchos vienen de escapes de centros de cultivo.",
+    "en": "Rivers draining to the fjords (Simpson/Aysén) and some lakes. Many are escapees from salmon farms.",
+    "pt": "Rios que desembocam nos fiordes (Simpson/Aysén) e alguns lagos. Muitos vêm de fugas de criações."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Oncorhynchus-kisutch.html",
+    "https://www.gochile.cl/en/articles/the-enigmatic-simpson-river.amp",
+    "https://www.swoop-patagonia.com/fishing-in-aysen"
+   ],
+   "photo": [
+    "fish/coho-1",
+    "Roger Tabor/USFWS",
+    "Public domain",
+    "Coho_salmon_in_Silver_Springs.png"
+   ]
+  },
+  {
+   "id": "percatrucha",
+   "name": {
+    "es": "Perca trucha",
+    "en": "Creole perch (perca trucha)",
+    "pt": "Perca-truta"
+   },
+   "sci": "Percichthys trucha",
+   "origin": "native",
+   "id_tips": {
+    "es": "Cuerpo alto y comprimido de tono oliva o dorado. Dos aletas dorsales unidas, la primera con espinas. Escamas ásperas.",
+    "en": "Deep, compressed olive-gold body. Two joined dorsal fins, the first spiny. Rough scales.",
+    "pt": "Corpo alto e comprimido, oliva ou dourado. Duas nadadeiras dorsais unidas, a primeira com espinhos. Escamas ásperas."
+   },
+   "size": "20–40 cm",
+   "where": {
+    "es": "Lagos y ríos lentos. Su temporada es solo del 1 ene al 15 abr, con máximo 3 ejemplares o 15 kg.",
+    "en": "Lakes and slow rivers. Its season is 1 Jan–15 Apr only, with a maximum of 3 fish or 15 kg.",
+    "pt": "Lagos e rios lentos. A temporada é só de 1 jan a 15 abr, com máximo de 3 exemplares ou 15 kg."
+   },
+   "sources": [
+    "https://www.fishbase.se/summary/Percichthys-trucha.html",
+    "https://www.sernapesca.cl/app/uploads/2026/11/Triptico-de-Pesca-Recreativa-2026.pdf",
+    "https://chile.travel/blog/los-mejores-lugares-de-chile-para-la-pesca-con-mosca/"
+   ],
+   "photo": [
+    "fish/percatrucha-1",
+    "Pablo Reyes Lobao-Tello",
+    "CC BY 3.0",
+    "Percichthys_trucha.png"
+   ]
+  }
+ ],
+ "gear": [
+  {
+   "name": "Chubby Chernobyl (n.º 6–10)",
+   "kind": "dry",
+   "when": {
+    "es": "Ene–mar, cuando las truchas comen insectos terrestres en la superficie. Úsala en orillas de ríos y lagos.",
+    "en": "Jan–Mar, when trout feed on land insects at the surface. Fish it along river and lake banks.",
+    "pt": "Jan–mar, quando as trutas comem insetos terrestres na superfície. Use nas margens de rios e lagos."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.interpatagonia.com/lajunta/pesca-la-junta.html"
+   ]
+  },
+  {
+   "name": "Hopper (saltamontes, p. ej. Moorish Hopper)",
+   "kind": "dry",
+   "when": {
+    "es": "Mar–abr, en días cálidos y con viento, cuando hay muchos saltamontes en la pampa.",
+    "en": "Mar–Apr, on warm windy days when grasshoppers are abundant in the grasslands.",
+    "pt": "Mar–abr, em dias quentes e com vento, quando há muitos gafanhotos no campo."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ]
+  },
+  {
+   "name": "Parachute Adams / Elk Hair Caddis",
+   "kind": "dry",
+   "when": {
+    "es": "Durante eclosiones de efímeras y tricópteros (Simpson, Baker), sobre todo al atardecer.",
+    "en": "During mayfly and caddis hatches (Simpson, Baker), especially in the evening.",
+    "pt": "Durante eclosões de efemerópteros e tricópteros (Simpson, Baker), sobretudo ao entardecer."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ]
+  },
+  {
+   "name": "Libélula / damisela (dragonfly)",
+   "kind": "dry",
+   "when": {
+    "es": "En los juncales de los lagos (Yelcho) en pleno verano, para pescar al ojo truchas que cazan libélulas.",
+    "en": "In lake reed beds (Yelcho) in high summer, sight fishing to trout chasing dragonflies.",
+    "pt": "Nos juncais dos lagos (Yelcho) em pleno verão, pescando à vista trutas que caçam libélulas."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ]
+  },
+  {
+   "name": "Pheasant Tail / Prince con cabeza de bola, Perdigón",
+   "kind": "nymph",
+   "when": {
+    "es": "En pozones y correderas profundas cuando no hay actividad en la superficie, sobre todo al inicio y al final de la temporada.",
+    "en": "In deep pools and runs when nothing is rising, especially early and late in the season.",
+    "pt": "Em poços e corredeiras fundas quando não há atividade na superfície, sobretudo no início e no fim da temporada."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ]
+  },
+  {
+   "name": "Pat's Rubber Legs (n.º 6–14)",
+   "kind": "nymph",
+   "when": {
+    "es": "Imita una ninfa de plecóptero. Sirve en ríos de piedras todo el año, sola o bajo una seca grande.",
+    "en": "A stonefly nymph imitation. Works in freestone rivers all season, alone or under a big dry fly.",
+    "pt": "Imita uma ninfa de plecóptero. Serve em rios de pedras o ano todo, sozinha ou sob uma seca grande."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile"
+   ]
+  },
+  {
+   "name": "Woolly Bugger (cabeza cónica, n.º 2–6)",
+   "kind": "streamer",
+   "when": {
+    "es": "Nov–dic y mar–abr, en lagos y ríos, sobre todo en aguas altas o turbias. Mejor en café, negro u oliva.",
+    "en": "Nov–Dec and Mar–Apr, in lakes and rivers, especially in high or murky water. Best in brown, black or olive.",
+    "pt": "Nov–dez e mar–abr, em lagos e rios, sobretudo em águas altas ou turvas. Melhor em marrom, preto ou oliva."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://www.interpatagonia.com/lajunta/pesca-la-junta.html"
+   ]
+  },
+  {
+   "name": "Sparkle Minnow / Sculpzilla",
+   "kind": "streamer",
+   "when": {
+    "es": "Para truchas marrones grandes cerca de troncos y orillas; se pesca desde la balsa en el Simpson y el Mañihuales.",
+    "en": "For big browns near logs and banks; fished from the raft on the Simpson and Mañihuales.",
+    "pt": "Para trutas marrons grandes perto de troncos e margens; pesca-se do bote no Simpson e no Mañihuales."
+   },
+   "sources": [
+    "https://www.montanaangler.com/montana-fly-fishing-blog/definitive-guide-fly-fishing-chile",
+    "https://community.nrs.com/duct-tape/2026/07/30/coyhaique-chile-a-fishing-destination/"
+   ]
+  },
+  {
+   "name": "Cucharilla giratoria (tipo Mepps Aglia n.º 1–3)",
+   "kind": "lure",
+   "when": {
+    "es": "Spinning en ríos y desde la orilla de lagos. Usa plateado o cobre en agua clara. En Palena y en periodos de devolución, cambia la potera por un anzuelo simple sin rebarba.",
+    "en": "Spinning in rivers and from lake shores. Use silver or copper in clear water. In Palena province and during catch-and-release periods, swap the treble for a single barbless hook.",
+    "pt": "Spinning em rios e da margem de lagos. Use prateado ou cobre em água clara. Em Palena e nos períodos de devolução, troque a garateia por anzol simples sem farpa."
+   },
+   "sources": [
+    "https://www.leurredelapeche.fr/es/articles/154-como-pescar-con-cucharilla-lo-esencial.html",
+    "https://www.welcomeargentina.com/pesca/spinning_i.html",
+    "https://www.sernapesca.cl/app/uploads/2023/11/decreto-103_11-dic-2012.pdf"
+   ]
+  },
+  {
+   "name": "Cuchara ondulante / pez artificial (minnow 5–12 cm)",
+   "kind": "lure",
+   "when": {
+    "es": "Para lanzar lejos en lagos grandes (General Carrera, Yelcho) o hacer curricán para truchas de lago y chinook. La plomada no puede pesar más de 100 g.",
+    "en": "For long casts on big lakes (General Carrera, Yelcho) or trolling for lake trout and chinook. Sinkers may not exceed 100 g.",
+    "pt": "Para lançar longe em lagos grandes (General Carrera, Yelcho) ou fazer corrico para trutas de lago e chinook. O chumbo não pode passar de 100 g."
+   },
+   "sources": [
+    "https://www.welcomeargentina.com/pesca/spinning_i.html",
+    "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx"
+   ]
+  }
+ ],
+ "rules": {
+  "season": {
+   "es": "AYSÉN, salmónidos 2026–27 (Res. Ex. 3004/2024 y 893/2025): veda total del 7 may al 11 oct.\n• Ríos: solo con devolución del 12 oct al 30 nov; puedes retener del 1 dic al 28 feb; solo con devolución del 1 mar al 6 may.\n• Lagos: solo con devolución del 12 oct al 9 nov; puedes retener del 10 nov al 1 abr; solo con devolución del 2 abr al 6 may.\n• Río Paloma: solo con devolución toda la temporada.\n• Chinook: del 12 oct al 15 ene, 2 por día.\nLOS LAGOS, provincia de Palena (Futaleufú, Palena, Chaitén/Yelcho; Res. Ex. 2428/2025): del 1 nov 2026 al 2 may 2027.\nResto de Los Lagos: del 13 nov 2026 al 2 may 2027.\nPerca trucha (todo Chile): del 1 ene al 15 abr.",
+   "en": "AYSÉN, salmonids 2026–27 (Res. Ex. 3004/2024 and 893/2025): fully closed 7 May–11 Oct.\n• Rivers: catch and release only 12 Oct–30 Nov; harvest allowed 1 Dec–28 Feb; catch and release only 1 Mar–6 May.\n• Lakes: catch and release only 12 Oct–9 Nov; harvest allowed 10 Nov–1 Apr; catch and release only 2 Apr–6 May.\n• Río Paloma: catch and release all season.\n• Chinook: 12 Oct–15 Jan, 2 a day.\nLOS LAGOS, Palena province (Futaleufú, Palena, Chaitén/Yelcho; Res. Ex. 2428/2025): 1 Nov 2026–2 May 2027.\nRest of Los Lagos: 13 Nov 2026–2 May 2027.\nPerca trucha (all of Chile): 1 Jan–15 Apr.",
+   "pt": "AYSÉN, salmonídeos 2026–27 (Res. Ex. 3004/2024 e 893/2025): defeso total de 7 mai a 11 out.\n• Rios: só com devolução de 12 out a 30 nov; pode reter de 1 dez a 28 fev; só com devolução de 1 mar a 6 mai.\n• Lagos: só com devolução de 12 out a 9 nov; pode reter de 10 nov a 1 abr; só com devolução de 2 abr a 6 mai.\n• Río Paloma: só com devolução a temporada toda.\n• Chinook: de 12 out a 15 jan, 2 por dia.\nLOS LAGOS, província de Palena (Futaleufú, Palena, Chaitén/Yelcho; Res. Ex. 2428/2025): de 1 nov 2026 a 2 mai 2027.\nResto de Los Lagos: de 13 nov 2026 a 2 mai 2027.\nPerca-truta (todo o Chile): de 1 jan a 15 abr."
+  },
+  "licence": {
+   "es": "Es obligatoria para pescar. Debes llevarla contigo (sirve en el celular) junto con tu cédula o pasaporte.\nEstán exentos los chilenos y extranjeros residentes menores de 12 años, mayores de 65 o inscritos en el Registro Nacional de la Discapacidad.\nPrecios 2026, chilenos y residentes (aguas continentales): semana $4.000, mes $8.000, año $12.000. Marinas y continentales, año: $15.900.\nExtranjeros no residentes (marinas y continentales): semana $19.900, mes $39.800, año $59.600.\nLos precios se fijan en UF y cambian cada 1 de enero.",
+   "en": "A licence is required to fish. Carry it with you (on your phone is fine) along with your ID or passport.\nExempt: Chileans and resident foreigners under 12, over 65 or on the National Disability Registry.\n2026 prices, Chileans and residents (inland waters): week CLP 4,000, month 8,000, year 12,000. Marine plus inland, year: 15,900.\nNon-resident foreigners (marine plus inland): week CLP 19,900, month 39,800, year 59,600.\nPrices are set in UF and change every 1 January.",
+   "pt": "É obrigatória para pescar. Leve-a com você (vale no celular) junto com documento ou passaporte.\nIsentos: chilenos e estrangeiros residentes menores de 12 anos, maiores de 65 ou inscritos no Registro Nacional da Deficiência.\nPreços 2026, chilenos e residentes (águas continentais): semana CLP 4.000, mês 8.000, ano 12.000. Marinhas e continentais, ano: 15.900.\nEstrangeiros não residentes (marinhas e continentais): semana CLP 19.900, mês 39.800, ano 59.600.\nOs preços são fixados em UF e mudam todo 1º de janeiro."
+  },
+  "licence_url": "https://pescarecreativa.sernapesca.cl/",
+  "limits": {
+   "es": "Máximo 3 salmónidos (o perca trucha) por persona y día, o hasta 15 kg; solo en los periodos con retención.\nChinook en Aysén: 2 por día, sin límite de peso.\nProvincia de Palena: solo 1 salmón (salar, coho o chinook) por día, y hay que devolver todas las truchas.\nNo hay talla mínima general publicada.\nEstá prohibido vender lo que pescas.",
+   "en": "Maximum 3 salmonids (or perca trucha) per person per day, or up to 15 kg; only during harvest periods.\nChinook in Aysén: 2 a day, no weight limit.\nPalena province: only 1 salmon (Atlantic, coho or chinook) a day, and all trout must be released.\nNo general minimum size is published.\nSelling your catch is prohibited.",
+   "pt": "Máximo de 3 salmonídeos (ou perca-truta) por pessoa por dia, ou até 15 kg; só nos períodos com retenção.\nChinook em Aysén: 2 por dia, sem limite de peso.\nProvíncia de Palena: só 1 salmão (salar, coho ou chinook) por dia, e todas as trutas devem ser soltas.\nNão há tamanho mínimo geral publicado.\nÉ proibido vender o que você pescar."
+  },
+  "didymo": {
+   "es": "El didymo es un alga invasora presente en cuencas de Aysén y Los Lagos (zonas de plaga según la Res. Ex. 493/2026). Al cambiar de río o lago:\n1) REMOVER todo resto visible de botas, waders, líneas y botes.\n2) LAVAR por al menos 5 minutos con lavalozas al 5% (500 ml en 10 L de agua), cloro al 2% (200 ml en 10 L) o sal al 5% (500 g en 10 L).\n3) SECAR al menos 48 horas antes de usar el equipo en otro río o lago.\nLo ideal es pescar en un solo río o lago por día. Si ves didymo en un lugar nuevo, avisa al 800 320 032.",
+   "en": "Didymo is an invasive alga found in basins of Aysén and Los Lagos (pest areas under Res. Ex. 493/2026). When moving between rivers or lakes:\n1) REMOVE all visible debris from boots, waders, lines and boats.\n2) WASH for at least 5 minutes in 5% dish detergent (500 ml in 10 L of water), 2% bleach (200 ml in 10 L) or 5% salt (500 g in 10 L).\n3) DRY for at least 48 hours before using the gear in another river or lake.\nIdeally, fish only one river or lake per day. If you see didymo somewhere new, report it on 800 320 032.",
+   "pt": "O didymo é uma alga invasora presente em bacias de Aysén e Los Lagos (áreas de praga pela Res. Ex. 493/2026). Ao mudar de rio ou lago:\n1) REMOVER todo resíduo visível de botas, waders, linhas e barcos.\n2) LAVAR por pelo menos 5 minutos com detergente a 5% (500 ml em 10 L de água), cloro a 2% (200 ml em 10 L) ou sal a 5% (500 g em 10 L).\n3) SECAR por pelo menos 48 horas antes de usar o equipamento em outro rio ou lago.\nO ideal é pescar em um só rio ou lago por dia. Se vir didymo em um lugar novo, avise pelo 800 320 032."
+  },
+  "other": {
+   "es": "Para truchas y salmones solo se permiten señuelos artificiales: nada de carnada ni cebo vivo. Puedes usar un anzuelo simple o una potera, y una sola caña a la vez.\n• Anzuelo sin rebarba donde la devolución es obligatoria.\n• Provincia de Palena: siempre un anzuelo simple sin rebarba.\n• Plomada de máximo 100 g. Chinguillo de máximo 100 cm de largo y 70 cm de diámetro.\nEstá prohibido:\n• Pescar de noche desde un bote (21:00–06:00) a menos de 500 m de desembocaduras y desagües. En Palena, toda pesca de 22:00 a 06:00.\n• En Palena: pescar desde puentes, usar ganchos o bicheros y limpiar el pescado en el río.\n• Instalar redes en agua dulce: es delito, con cárcel y multa de 500 a 10.000 UTM.\n• Pescar las 30 especies nativas protegidas (veda hasta 2046).\nZonas cerradas todo el año, incluso con devolución:\n• Río Ñirehuao, sector Mañihuales.\n• Río Mañihuales, sector El Toqui.\n• Desagües de los lagos Pollux y Frío.\n• Pozón Ibáñez, en el río Claro.\nEn los ríos de parques nacionales sin área de pesca declarada no se puede pescar desde bote, y solo se pesca con devolución en lugares habilitados (Ley 20.256).\nMultas: 1–3 UTM por no portar la licencia; 4–10 UTM por pescar sin licencia.",
+   "en": "For trout and salmon only artificial lures are allowed: no bait or live bait. You may use one single or treble hook, and only one rod at a time.\n• Barbless hooks wherever catch and release is mandatory.\n• Palena province: always one single barbless hook.\n• Sinkers up to 100 g. Landing nets up to 100 cm long and 70 cm across.\nProhibited:\n• Night fishing from a boat (21:00–06:00) within 500 m of river mouths and lake outlets. In Palena, all fishing 22:00–06:00.\n• In Palena: fishing from bridges, using gaffs or hooks to land fish, and gutting fish at the river.\n• Setting nets in fresh water: a crime, punishable by prison and a fine of 500–10,000 UTM.\n• Fishing the 30 protected native species (closed until 2046).\nZones closed all year, even for catch and release:\n• Río Ñirehuao, Mañihuales sector.\n• Río Mañihuales, El Toqui sector.\n• Outlets of Lagos Pollux and Frío.\n• Pozón Ibáñez, on the Río Claro.\nIn national-park rivers without a declared fishing area, no boat fishing is allowed, and fishing is catch and release only at designated spots (Law 20.256).\nFines: 1–3 UTM for not carrying your licence; 4–10 UTM for fishing without one.",
+   "pt": "Para trutas e salmões só se permitem iscas artificiais: nada de isca natural nem viva. Pode usar um anzol simples ou uma garateia, e uma só vara por vez.\n• Anzol sem farpa onde a devolução é obrigatória.\n• Província de Palena: sempre um anzol simples sem farpa.\n• Chumbo de no máximo 100 g. Puçá de no máximo 100 cm de comprimento e 70 cm de diâmetro.\nÉ proibido:\n• Pescar à noite de barco (21:00–06:00) a menos de 500 m de fozes e escoadouros. Em Palena, toda pesca das 22:00 às 06:00.\n• Em Palena: pescar de pontes, usar ganchos ou bicheiros e limpar o peixe no rio.\n• Instalar redes em água doce: é crime, com prisão e multa de 500 a 10.000 UTM.\n• Pescar as 30 espécies nativas protegidas (defeso até 2046).\nZonas fechadas o ano todo, mesmo com devolução:\n• Río Ñirehuao, setor Mañihuales.\n• Río Mañihuales, setor El Toqui.\n• Escoadouros dos lagos Pollux e Frío.\n• Pozón Ibáñez, no rio Claro.\nNos rios de parques nacionais sem área de pesca declarada não se pode pescar de barco, e só se pesca com devolução em locais habilitados (Lei 20.256).\nMultas: 1–3 UTM por não portar a licença; 4–10 UTM por pescar sem licença."
+  },
+  "sources": [
+   "https://www.sernapesca.cl/manuales_y_publicaciones/temporadas-de-pesca-recreativa-en-chile/",
+   "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.xlsx",
+   "https://www.sernapesca.cl/app/uploads/2026/11/medidas_de_administracion_de_pesca_recreativa_en_chile_2026-2027_v20261104.pdf",
+   "https://www.sernapesca.cl/app/uploads/2026/11/Triptico-de-Pesca-Recreativa-2026.pdf",
+   "https://www.sernapesca.cl/app/uploads/2018/03/Precios-Licencias-Pesca-Recreativa-2026.pdf",
+   "https://www.sernapesca.cl/informacion-utilidad/obtener-licencia-para-pesca-recreativa/",
+   "https://www.sernapesca.cl/sites/default/files/guia_de_pesca_recreativa_macrozona_sur_y_austral_biobio_a_magallanes_20220117.pdf",
+   "https://www.diariooficial.interior.gob.cl/publicaciones/2025/01/09/44044/01/2592905.pdf",
+   "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/21/44129/01/2633410.pdf",
+   "https://source.subpesca.cl/portal/615/articles-128480_documento.pdf",
+   "https://www.sernapesca.cl/app/uploads/2023/11/decreto-103_11-dic-2012.pdf",
+   "https://www.chileatiende.gob.cl/fichas/4636-licencia-para-pesca-recreativa"
+  ]
+ },
  "videos": [
   {
    "id": "HSOnHtXltf8",

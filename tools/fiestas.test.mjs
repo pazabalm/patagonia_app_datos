@@ -25,12 +25,13 @@ test("lee el JSON-LD y actualiza solo la fiesta del mismo pueblo", () => {
   assert.match(report.join("\n"), /✎ Guadal[\s\S]*Bandeo.*a mano/);
 });
 
-test("reúne las fuentes de fiestas, servicios y rutas sin repetir enlaces", async () => {
+test("reúne las fuentes de fiestas, servicios, rutas y pesca sin repetir enlaces", async () => {
   const { collectSources } = await import("./revisar-fuentes.mjs");
   const out = collectSources(
     { events: [{ name: "Fiesta A", sources: ["https://a.cl"] }] },
     { items: { pharmacy: [{ name: "Farmacia B", sources: ["https://a.cl", "https://b.cl"] }] } },
-    { routes: [{ id: "land", legs: [{ from: "X", to: "Y", sources: ["https://c.cl"], book: "https://reserva.cl" }] }] });
-  assert.deepEqual(Object.keys(out).sort(), ["https://a.cl", "https://b.cl", "https://c.cl", "https://reserva.cl"]);
+    { routes: [{ id: "land", legs: [{ from: "X", to: "Y", sources: ["https://c.cl"], book: "https://reserva.cl" }] }] },
+    { ui: { es: { menu: "Pesca" } }, spots: [{ name: "Río Z", sources: ["https://d.cl"] }], species: [], rules: { sources: ["https://e.cl"], licence_url: "https://e.cl" } });
+  assert.deepEqual(Object.keys(out).sort(), ["https://a.cl", "https://b.cl", "https://c.cl", "https://d.cl", "https://e.cl", "https://reserva.cl"]);
   assert.equal(out["https://a.cl"].length, 2);
 });
