@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:47:53Z",
+ "updated": "2026-12-17T00:15:15Z",
  "ui": {
   "es": {
    "menu": "Caza",
@@ -11,7 +11,7 @@
    "spots": "Dónde tramitar y dónde no cazar",
    "viewAll": "Ver en el mapa",
    "map": "Mapa: SAG y áreas protegidas",
-   "species": "Animales",
+   "species": "✅ Animales que se pueden cazar",
    "gear": "Armas permitidas y métodos",
    "rules": "Permiso, temporada y reglas",
    "licence": "Solicitar el permiso de caza (SAG)",
@@ -32,7 +32,8 @@
     "banned": "Prohibido"
    },
    "pending": "Estamos verificando especies, temporadas y reglas con el SAG. Aparecerán aquí en la próxima actualización.",
-   "note": "Según el Reglamento de la Ley de Caza (texto vigente en la BCN) y el SAG; confirma en el SAG antes de cazar."
+   "note": "Según el Reglamento de la Ley de Caza (texto vigente en la BCN) y el SAG; confirma en el SAG antes de cazar.",
+   "speciesNo": "🚫 Animales protegidos: prohibido cazar"
   },
   "en": {
    "menu": "Hunting",
@@ -44,7 +45,7 @@
    "spots": "Where to apply and where not to hunt",
    "viewAll": "See on the map",
    "map": "Map: SAG and protected areas",
-   "species": "Animals",
+   "species": "✅ Animals you can hunt",
    "gear": "Permitted weapons and methods",
    "rules": "Licence, season and rules",
    "licence": "Apply for a hunting licence (SAG)",
@@ -65,7 +66,8 @@
     "banned": "Banned"
    },
    "pending": "We are checking species, seasons and rules with SAG. They will appear here in the next update.",
-   "note": "Based on the Hunting Law Regulation (current text at the BCN) and SAG; confirm with SAG before hunting."
+   "note": "Based on the Hunting Law Regulation (current text at the BCN) and SAG; confirm with SAG before hunting.",
+   "speciesNo": "🚫 Protected animals: hunting banned"
   },
   "pt": {
    "menu": "Caça",
@@ -77,7 +79,7 @@
    "spots": "Onde tramitar e onde não caçar",
    "viewAll": "Ver no mapa",
    "map": "Mapa: SAG e áreas protegidas",
-   "species": "Animais",
+   "species": "✅ Animais que podem ser caçados",
    "gear": "Armas permitidas e métodos",
    "rules": "Permissão, temporada e regras",
    "licence": "Solicitar a permissão de caça (SAG)",
@@ -98,7 +100,8 @@
     "banned": "Proibido"
    },
    "pending": "Estamos verificando espécies, temporadas e regras com o SAG. Aparecerão aqui na próxima atualização.",
-   "note": "Segundo o Regulamento da Lei de Caça (texto vigente na BCN) e o SAG; confirme no SAG antes de caçar."
+   "note": "Segundo o Regulamento da Lei de Caça (texto vigente na BCN) e o SAG; confirme no SAG antes de caçar.",
+   "speciesNo": "🚫 Animais protegidos: caça proibida"
   }
  },
  "spots": [
