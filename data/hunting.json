@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:15:15Z",
+ "updated": "2026-12-17T00:18:27Z",
  "ui": {
   "es": {
    "menu": "Caza",
@@ -558,6 +558,12 @@
    },
    "sources": [
     "https://www.bcn.cl/leychile/navegar?idNorma=128106"
+   ],
+   "photo": [
+    "hunt/pato-real-1",
+    "Charles J. Sharp",
+    "CC BY-SA 4.0",
+    "Chiloe_wigeon_(Mareca_sibilatrix)_male_Tricao_3.jpg"
    ]
   },
   {
