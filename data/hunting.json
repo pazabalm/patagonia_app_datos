@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:18:27Z",
+ "updated": "2026-12-17T00:20:55Z",
  "ui": {
   "es": {
    "menu": "Caza",
@@ -1235,28 +1235,6 @@
   ]
  },
  "videos": [
-  {
-   "id": "KgDGP0ZwaLw",
-   "title": "Conferencia Ley de Caza - REDAVES y SAG - 1 de junio 2023",
-   "channel": "REDAVES CHILE",
-   "spot": null,
-   "about": {
-    "es": "Charla del SAG sobre la Ley de Caza y sus cambios.",
-    "en": "SAG talk on the Hunting Law and its changes.",
-    "pt": "Palestra do SAG sobre a Lei de Caça e suas mudanças."
-   }
-  },
-  {
-   "id": "Mvv5C4bAlzk",
-   "title": "¿Cómo obtener el permiso de caza menor y mayor en Chile? Prueba de caza SAG",
-   "channel": "Preguntale a Sheylan",
-   "spot": null,
-   "about": {
-    "es": "Explica el trámite y el examen del SAG.",
-    "en": "Explains the SAG application and exam.",
-    "pt": "Explica o trâmite e o exame do SAG."
-   }
-  },
   {
    "id": "TdXPEE_NPHg",
    "title": "El visón: una amenaza",
