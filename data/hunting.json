@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:20:55Z",
+ "updated": "2026-12-18T18:00:00Z",
  "ui": {
   "es": {
    "menu": "Caza",
@@ -1235,39 +1235,6 @@
   ]
  },
  "videos": [
-  {
-   "id": "TdXPEE_NPHg",
-   "title": "El visón: una amenaza",
-   "channel": "sagminagri",
-   "spot": null,
-   "about": {
-    "es": "Video del SAG sobre el visón, especie invasora y dañina.",
-    "en": "SAG video on mink, an invasive pest species.",
-    "pt": "Vídeo do SAG sobre o vison, espécie invasora e nociva."
-   }
-  },
-  {
-   "id": "yz2ehQ2iJ9c",
-   "title": "SAG alerta por visón",
-   "channel": "sagminagri",
-   "spot": null,
-   "about": {
-    "es": "El SAG explica el daño que causa el visón.",
-    "en": "SAG explains the damage mink cause.",
-    "pt": "O SAG explica os danos causados pelo vison."
-   }
-  },
-  {
-   "id": "rPQF17ei0eI",
-   "title": "El jabalí en la Patagonia: una problemática creciente",
-   "channel": "Sur Salvaje",
-   "spot": null,
-   "about": {
-    "es": "Cómo el jabalí invade la Patagonia.",
-    "en": "How wild boar are invading Patagonia.",
-    "pt": "Como o javali invade a Patagônia."
-   }
-  },
   {
    "id": "37cZxkbqsPU",
    "title": "Huemules de Aysén. Recomendaciones para su cuidado.",
